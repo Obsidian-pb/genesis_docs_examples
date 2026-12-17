@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.29">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,10 +10,16 @@
 
 <title>18&nbsp; Задача определения количества подразделений при наилучшей дислокации (LSCP) – genesis docs</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -74,10 +80,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-0815c480559380816a4d1ea211a47e91.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c27fdc8e5b00b532d2d5a75ada188648.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f07248834697d125d844cdaf4174b45d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -121,7 +127,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../400_for_developers.html">Для Разработчиков</a></li><li class="breadcrumb-item"><a href="../pages/450_lscp.html"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Задача определения количества подразделений при наилучшей дислокации (LSCP)</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../400_for_developers.html">Для разработчиков</a></li><li class="breadcrumb-item"><a href="../pages/450_lscp.html"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Задача определения количества подразделений при наилучшей дислокации (LSCP)</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Поиск" onclick="window.quartoOpenSearch();">
@@ -272,7 +278,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/360_lscp_package.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчетов для нескольких населенных пунктов</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчётов для нескольких населённых пунктов</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -286,7 +292,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="../400_for_developers.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Для Разработчиков</span></a>
+ <span class="menu-text">Для разработчиков</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -325,7 +331,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/465_tools.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки используемые в расчетах</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки, используемые в расчётах</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -363,13 +369,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/900_references.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Ссылки</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../999_discussion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Обсуждение (закрытая часть)</span></a>
+ <span class="menu-text">Литературные источники</span></a>
   </div>
 </li>
     </ul>
@@ -382,7 +382,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">Содержание</h2>
    
   <ul>
-  <li><a href="#lscpcommon" id="toc-lscpcommon" class="nav-link active" data-scroll-target="#lscpcommon"><span class="header-section-number">18.1</span> LSCPCommon</a>
+  <li><a href="#lscp_common" id="toc-lscp_common" class="nav-link active" data-scroll-target="#lscp_common"><span class="header-section-number">18.1</span> LSCP_Common</a>
   <ul>
   <li><a href="#область-применения" id="toc-область-применения" class="nav-link" data-scroll-target="#область-применения">Область применения</a></li>
   <li><a href="#конструктор" id="toc-конструктор" class="nav-link" data-scroll-target="#конструктор">Конструктор</a></li>
@@ -401,7 +401,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../400_for_developers.html">Для Разработчиков</a></li><li class="breadcrumb-item"><a href="../pages/450_lscp.html"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Задача определения количества подразделений при наилучшей дислокации (LSCP)</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../400_for_developers.html">Для разработчиков</a></li><li class="breadcrumb-item"><a href="../pages/450_lscp.html"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Задача определения количества подразделений при наилучшей дислокации (LSCP)</span></a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Задача определения количества подразделений при наилучшей дислокации (LSCP)</span></h1>
 </div>
@@ -456,7 +456,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
   blp("**ВЫБОР ДИСЛОКАЦИИ**")
 
-  aim["ЦЕЛЬ РАСЧЕТА"]
+  aim["ЦЕЛЬ РАСЧЁТА"]
 
 
   model --&gt; result
@@ -475,50 +475,50 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<p>Решение задачи определения количества подразделений при наилучшей дислокации в <strong>Генезис</strong> осуществляется на основании двух подходов:</p>
+<p>Решение задачи определения количества подразделений при наилучшей дислокации в <strong>Генезис</strong> осуществляется на основе двух подходов:</p>
 <ol type="1">
 <li>Решение за одну итерацию (единым алгоритмом)</li>
-<li>Решение в несколько итераций решения задачи MCLP - на каждой итерации решается задача MCLP, после чего проверяется достигнута ли цель расчета. Если цель не достигнута, добавляется новая ПСЧ и выполняется следующая итерация MCLP.</li>
+<li>Решение в несколько итераций задачи MCLP — на каждой итерации решается задача MCLP, после чего проверяется, достигнута ли цель расчёта. Если цель не достигнута, добавляется новая ПСЧ и выполняется следующая итерация MCLP.</li>
 </ol>
 <p>В <strong>Генезис</strong> реализованы следующие алгоритмы решения задачи LSCP:</p>
 <ul>
 <li>Рекомендуемый:
 <ul>
-<li><code>genesis.lscp.LSCP_ADD</code> – Алгоритм жадного добавления (ADD) - <em>рекомендуемый</em>, реализующий первый подход</li>
+<li><code>genesis.lscp.LSCP_ADD</code> — алгоритм жадного добавления (ADD), реализующий первый подход</li>
 </ul></li>
 <li>Прочие:
 <ul>
-<li><code>genesis.lscp.LSCP_Common</code> – Общий модульный алгоритм, реализующий второй подход.</li>
+<li><code>genesis.lscp.LSCP_Common</code> — общий модульный алгоритм, реализующий второй подход.</li>
 </ul></li>
 </ul>
-<section id="lscpcommon" class="level2" data-number="18.1">
-<h2 data-number="18.1" class="anchored" data-anchor-id="lscpcommon"><span class="header-section-number">18.1</span> LSCPCommon</h2>
-<p>Наиболее общий модульный алгоритм расчета количества и оптимального размещения узлов для достижения целевой метрики.</p>
+<section id="lscp_common" class="level2" data-number="18.1">
+<h2 data-number="18.1" class="anchored" data-anchor-id="lscp_common"><span class="header-section-number">18.1</span> LSCP_Common</h2>
+<p>Наиболее общий модульный алгоритм расчёта количества и оптимального размещения узлов для достижения целевой метрики.</p>
 <p>Наследуется от <a href="../pages/405_base_classes.html#lscpbase">LSCPBase</a>.</p>
 <section id="область-применения" class="level3">
 <h3 class="anchored" data-anchor-id="область-применения">Область применения</h3>
-<p>Определение размещения требуемого количества подразделений пожарной охраны исходя из цели расчета.</p>
+<p>Определение размещения требуемого количества подразделений пожарной охраны исходя из цели расчёта.</p>
 </section>
 <section id="конструктор" class="level3">
 <h3 class="anchored" data-anchor-id="конструктор">Конструктор</h3>
-<div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>LSCPCommon(</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>LSCP_Common(</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    state_function,</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    metric_function,</span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    <span class="op">**</span>kwargs</span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
-<li><code>mclp_function</code>: <a href="../pages/405_base_classes.html#mclpbase">MCLPBase</a> функция решения задачи MCLP</li>
-<li><code>point_selector</code>: <a href="../pages/405_base_classes.html#pointselectorbase">PointSelectorBase</a> функция выбора узла</li>
-<li><code>stop_case_function</code>: <a href="../pages/405_base_classes.html#stopcasebase">StopCaseBase</a> функция проверки достигнутой цели расчета</li>
-<li><code>metric_function</code>: <a href="../pages/405_base_classes.html#metricbase">MetricBase</a> Функция расчета метрики</li>
-<li><code>names_pattern</code>: <code>str</code> = <code>'{}'</code> Шаблон имен подразделений. Например, <code>'пч-{}'</code>.</li>
+<li><code>mclp_function</code>: <a href="../pages/405_base_classes.html#mclpbase">MCLPBase</a> Функция решения задачи MCLP</li>
+<li><code>point_selector</code>: <a href="../pages/405_base_classes.html#pointselectorbase">PointSelectorBase</a> Функция выбора узла</li>
+<li><code>stop_case_function</code>: <a href="../pages/405_base_classes.html#stopcasebase">StopCaseBase</a> Функция проверки достижения цели расчёта</li>
+<li><code>metric_function</code>: <a href="../pages/405_base_classes.html#metricbase">MetricBase</a> Функция расчёта метрики</li>
+<li><code>names_pattern</code>: <code>str</code> = <code>'{}'</code> Шаблон имён подразделений. Например, <code>'пч-{}'</code>.</li>
 <li><code>start_names_index</code>: <code>int</code> = <code>1</code> Стартовый номер подразделений.</li>
-<li><code>after_mclp_function</code>: <code>callable</code> = <code>None</code> функция выполняемая после выполнения каждой итерации алгоритма. Сигнатура функции: <code>python     after_mclp_function(iteration,                     best_metric,                     current_metric,                     dynamic_nodes,                     static_nodes)</code></li>
+<li><code>after_mclp_function</code>: <code>callable</code> = <code>None</code> Функция, выполняемая после каждой итерации алгоритма. Сигнатура функции: <code>python   after_mclp_function(iteration,                   best_metric,                   current_metric,                   dynamic_nodes,                   static_nodes)</code></li>
 </ul>
 </section>
 <section id="вызов" class="level3">
 <h3 class="anchored" data-anchor-id="вызов">Вызов</h3>
-<div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>best_dynamic_nodes, current_metric <span class="op">=</span> LSCPCommon(...)(env, dynamic_nodes, static_nodes<span class="op">=</span><span class="va">None</span>, area<span class="op">=</span><span class="va">None</span>, nodes_list<span class="op">=</span><span class="va">None</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>best_dynamic_nodes, current_metric <span class="op">=</span> LSCP_Common(...)(env, dynamic_nodes, static_nodes<span class="op">=</span><span class="va">None</span>, area<span class="op">=</span><span class="va">None</span>, nodes_list<span class="op">=</span><span class="va">None</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><code>env</code> (<code>nx.Graph</code>): Граф улично-дорожной сети<br>
 </li>
@@ -526,7 +526,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
 <li><code>static_nodes</code> (<code>list|dict</code>, optional): Список стартовых узлов графа, в которых размещены подразделения, размещение которых не следует изменять<br>
 </li>
-<li><code>area</code> (<code>pd.Series</code>, optional): Маска узлов графа — цели расчета леса Вороного. Если не указана, расчёт производится для всех узлов графа<br>
+<li><code>area</code> (<code>pd.Series</code>, optional): Маска узлов графа — цели расчёта ячеек Вороного. Если не указана, расчёт производится для всех узлов графа<br>
 </li>
 <li><code>nodes_list</code> (<code>set</code>, optional): Множество узлов графа, которые будут рассмотрены в качестве кандидатов. Если не указано, рассматриваются все узлы графа</li>
 </ul>
@@ -539,11 +539,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 Наследуется от <a href="../pages/405_base_classes.html#lscpbase">LSCPBase</a>.</p>
 <section id="область-применения-1" class="level3">
 <h3 class="anchored" data-anchor-id="область-применения-1">Область применения</h3>
-<p>Определение размещения требуемого количества подразделений пожарной охраны исходя из цели расчета.</p>
+<p>Определение размещения требуемого количества подразделений пожарной охраны исходя из цели расчёта.</p>
 </section>
 <section id="конструктор-1" class="level3">
 <h3 class="anchored" data-anchor-id="конструктор-1">Конструктор</h3>
-<div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>LSCP_ADD(</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>LSCP_ADD(</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    state_function,</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>    matrix,</span>
 <span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>    metric_function,</span>
@@ -555,20 +555,20 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>    start_names_index<span class="op">=</span><span class="dv">1</span>,</span>
 <span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>    after_mclp_function<span class="op">=</span><span class="va">None</span>,</span>
 <span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>    <span class="op">**</span>kwargs</span>
-<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><code>state_function</code>: <a href="../pages/405_base_classes.html#statebase">StateBase</a><br>
-Функция расчета состояния узла.<br>
+функция расчёта состояния узла.<br>
 </li>
 <li><code>matrix</code>: <code>pd.DataFrame</code><br>
-Матрица времен прибытия, отражающая время прибытия к каждому из объектов из каждого из узлов.<br>
+Матрица времён прибытия, отражающая время прибытия к каждому из объектов из каждого из узлов.<br>
 </li>
 <li><code>metric_function</code>: <a href="../pages/405_base_classes.html#metricbase">MetricBase</a><br>
-Функция расчета метрики оптимальности размещения подразделений.<br>
+функция расчёта метрики оптимальности размещения подразделений.<br>
 </li>
 <li><code>ip_val</code>: <code>int</code><br>
 Пороговое значение для определения индекса прикрытия.<br>
-Рекомендуется использовать 10 для городских населенных пунктов и 20 для сельских.<br>
+Рекомендуется использовать 10 для городских населённых пунктов и 20 для сельских.<br>
 </li>
 <li><code>mclp_function</code>: <a href="../pages/405_base_classes.html#mclpbase">MCLPBase</a> = <code>None</code><br>
 Реализация алгоритма решения задачи MCLP.<br>
@@ -580,20 +580,20 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 Функция условия остановки. Если не указана, расчёт производится до тех пор, пока не будут удалены все строки в <code>matrix</code>.<br>
 </li>
 <li><code>names_pattern</code>: <code>str</code> = <code>'{}'</code><br>
-Шаблон имен подразделений. Например, <code>'пч-{}'</code>.<br>
+Шаблон имён подразделений. Например, <code>'пч-{}'</code>.<br>
 </li>
 <li><code>start_names_index</code>: <code>int</code> = <code>1</code><br>
 Стартовый номер подразделений.<br>
 </li>
 <li><code>after_mclp_function</code>: <code>callable</code> = <code>None</code><br>
-Функция, выполняемая после выполнения каждой итерации алгоритма.<br>
+Функция, выполняемая после каждой итерации алгоритма.<br>
 Сигнатура функции:<br>
-<code>python     after_mclp_function(         iteration,         best_metric,         current_metric,         dynamic_nodes,         static_nodes     )</code></li>
+<code>python   after_mclp_function(       iteration,       best_metric,       current_metric,       dynamic_nodes,       static_nodes   )</code></li>
 </ul>
 </section>
 <section id="вызов-1" class="level3">
 <h3 class="anchored" data-anchor-id="вызов-1">Вызов</h3>
-<div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>best_dynamic_nodes, best_metric <span class="op">=</span> LSCP_ADD(...)(env<span class="op">=</span><span class="va">None</span>, dynamic_nodes<span class="op">=</span><span class="va">None</span>, static_nodes<span class="op">=</span><span class="va">None</span>, area<span class="op">=</span><span class="va">None</span>, nodes_list<span class="op">=</span><span class="va">None</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>best_dynamic_nodes, best_metric <span class="op">=</span> LSCP_ADD(...)(env<span class="op">=</span><span class="va">None</span>, dynamic_nodes<span class="op">=</span><span class="va">None</span>, static_nodes<span class="op">=</span><span class="va">None</span>, area<span class="op">=</span><span class="va">None</span>, nodes_list<span class="op">=</span><span class="va">None</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><code>env</code> (<code>nx.Graph</code>, optional): Граф улично-дорожной сети<br>
 </li>
@@ -601,7 +601,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
 <li><code>static_nodes</code> (<code>list|dict</code>, optional): Список стартовых узлов графа, в которых размещены подразделения, размещение которых не следует изменять<br>
 </li>
-<li><code>area</code> (<code>pd.Series</code>, optional): Маска узлов графа — цели расчета леса Вороного. Если не указана, расчёт производится для всех узлов графа<br>
+<li><code>area</code> (<code>pd.Series</code>, optional): Маска узлов графа — цели расчёта ячеек Вороного. Если не указана, расчёт производится для всех узлов графа<br>
 </li>
 <li><code>nodes_list</code> (<code>set</code>, optional): Множество узлов графа, которые будут рассмотрены в качестве кандидатов. Если не указано, рассматриваются все узлы графа</li>
 </ul>
@@ -614,14 +614,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="drop_trash_points" class="level2" data-number="18.3">
 <h2 data-number="18.3" class="anchored" data-anchor-id="drop_trash_points"><span class="header-section-number">18.3</span> drop_trash_points</h2>
 <p>Удаление узлов, которые не могут быть достигнуты из других узлов.</p>
-<div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>drop_trash_points(env,</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>drop_trash_points(env,</span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>    state_function: StateBase,</span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>    metric_function: MetricBase,</span>
 <span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>    stop_case_function: StopCaseBase,</span>
 <span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>    dynamic_nodes,</span>
 <span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>    static_nodes<span class="op">=</span><span class="va">None</span>,</span>
-<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>    area<span class="op">=</span><span class="va">None</span>,</span>
-<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>    ):</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>    area<span class="op">=</span><span class="va">None</span></span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>    )</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><code>env</code>: <code>nx.Graph</code></li>
 <li><code>state_function</code>: <a href="../pages/405_base_classes.html#statebase">StateBase</a></li>
@@ -631,7 +631,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
 <li><code>static_nodes</code> (<code>list|dict</code>, optional): Список стартовых узлов графа, в которых размещены подразделения, размещение которых не следует изменять<br>
 </li>
-<li><code>area</code> (<code>pd.Series</code>, optional): Маска узлов графа — цели расчета леса Вороного. Если не указана, расчёт производится для всех узлов графа</li>
+<li><code>area</code> (<code>pd.Series</code>, optional): Маска узлов графа — цели расчёта ячеек Вороного. Если не указана, расчёт производится для всех узлов графа</li>
 </ul>
 
 
@@ -689,13 +689,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy
@@ -1044,8 +1045,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../pages/465_tools.html" class="pagination-link" aria-label="Инструменты обработки используемые в расчетах">
-        <span class="nav-page-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки используемые в расчетах</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../pages/465_tools.html" class="pagination-link" aria-label="Инструменты обработки, используемые в расчётах">
+        <span class="nav-page-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки, используемые в расчётах</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

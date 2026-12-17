@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.29">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,10 +10,16 @@
 
 <title>1&nbsp; Установка – genesis docs</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -74,10 +80,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-0815c480559380816a4d1ea211a47e91.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c27fdc8e5b00b532d2d5a75ada188648.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f07248834697d125d844cdaf4174b45d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -269,7 +275,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/360_lscp_package.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчетов для нескольких населенных пунктов</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчётов для нескольких населённых пунктов</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -283,7 +289,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="../400_for_developers.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Для Разработчиков</span></a>
+ <span class="menu-text">Для разработчиков</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -322,7 +328,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/465_tools.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки используемые в расчетах</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки, используемые в расчётах</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -360,13 +366,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/900_references.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Ссылки</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../999_discussion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Обсуждение (закрытая часть)</span></a>
+ <span class="menu-text">Литературные источники</span></a>
   </div>
 </li>
     </ul>
@@ -381,9 +381,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <ul>
   <li><a href="#установка-anaconda-и-необходимых-библиотек" id="toc-установка-anaconda-и-необходимых-библиотек" class="nav-link active" data-scroll-target="#установка-anaconda-и-необходимых-библиотек"><span class="header-section-number">1.1</span> Установка Anaconda и необходимых библиотек</a>
   <ul>
-  <li><a href="#что-нам-понадобится" id="toc-что-нам-понадобится" class="nav-link" data-scroll-target="#что-нам-понадобится">🧰 Что нам понадобится:</a></li>
+  <li><a href="#что-нам-понадобится" id="toc-что-нам-понадобится" class="nav-link" data-scroll-target="#что-нам-понадобится">Что нам понадобится:</a></li>
   <li><a href="#шаг-1-установите-anaconda" id="toc-шаг-1-установите-anaconda" class="nav-link" data-scroll-target="#шаг-1-установите-anaconda">Шаг 1: Установите Anaconda</a></li>
-  <li><a href="#шаг-2-создайте-новую-виртуальную-среду-импортировав-перечень-библиотек" id="toc-шаг-2-создайте-новую-виртуальную-среду-импортировав-перечень-библиотек" class="nav-link" data-scroll-target="#шаг-2-создайте-новую-виртуальную-среду-импортировав-перечень-библиотек">Шаг 2: Создайте новую виртуальную среду импортировав перечень библиотек</a></li>
+  <li><a href="#шаг-2-создайте-новую-виртуальную-среду-импортировав-перечень-библиотек" id="toc-шаг-2-создайте-новую-виртуальную-среду-импортировав-перечень-библиотек" class="nav-link" data-scroll-target="#шаг-2-создайте-новую-виртуальную-среду-импортировав-перечень-библиотек">Шаг 2: Создайте новую виртуальную среду, импортировав перечень библиотек</a></li>
   <li><a href="#готово" id="toc-готово" class="nav-link" data-scroll-target="#готово">Готово!</a></li>
   </ul></li>
   <li><a href="#установка-visual-studio-code" id="toc-установка-visual-studio-code" class="nav-link" data-scroll-target="#установка-visual-studio-code"><span class="header-section-number">1.2</span> Установка Visual Studio Code</a>
@@ -393,14 +393,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#шаг-3-убедитесь-что-установлен-python" id="toc-шаг-3-убедитесь-что-установлен-python" class="nav-link" data-scroll-target="#шаг-3-убедитесь-что-установлен-python">Шаг 3: Убедитесь, что установлен Python</a></li>
   <li><a href="#шаг-4-запуск-python-в-vs-code" id="toc-шаг-4-запуск-python-в-vs-code" class="nav-link" data-scroll-target="#шаг-4-запуск-python-в-vs-code">Шаг 4: Запуск Python в VS Code</a></li>
   </ul></li>
-  <li><a href="#установка-библиотек-genesis" id="toc-установка-библиотек-genesis" class="nav-link" data-scroll-target="#установка-библиотек-genesis"><span class="header-section-number">1.3</span> Установка библиотек Genesis</a>
+  <li><a href="#установка-библиотек-genesis" id="toc-установка-библиотек-genesis" class="nav-link" data-scroll-target="#установка-библиотек-genesis"><span class="header-section-number">1.3</span> Установка библиотек genesis</a>
   <ul>
   <li><a href="#шаг-1-копирование-файлов" id="toc-шаг-1-копирование-файлов" class="nav-link" data-scroll-target="#шаг-1-копирование-файлов">Шаг 1: Копирование файлов</a></li>
   <li><a href="#шаг-2-проверка-работоспособности" id="toc-шаг-2-проверка-работоспособности" class="nav-link" data-scroll-target="#шаг-2-проверка-работоспособности">Шаг 2: Проверка работоспособности</a></li>
   </ul></li>
   <li><a href="#установка-qgis" id="toc-установка-qgis" class="nav-link" data-scroll-target="#установка-qgis"><span class="header-section-number">1.4</span> Установка QGIS</a>
   <ul>
-  <li><a href="#что-такое-qgis" id="toc-что-такое-qgis" class="nav-link" data-scroll-target="#что-такое-qgis">🧰 Что такое QGIS?</a></li>
+  <li><a href="#что-такое-qgis" id="toc-что-такое-qgis" class="nav-link" data-scroll-target="#что-такое-qgis">Что такое QGIS?</a></li>
   <li><a href="#шаг-1-скачайте-и-установите-qgis" id="toc-шаг-1-скачайте-и-установите-qgis" class="nav-link" data-scroll-target="#шаг-1-скачайте-и-установите-qgis">Шаг 1: Скачайте и установите QGIS</a></li>
   <li><a href="#шаг-2-запустите-qgis" id="toc-шаг-2-запустите-qgis" class="nav-link" data-scroll-target="#шаг-2-запустите-qgis">Шаг 2: Запустите QGIS</a></li>
   <li><a href="#шаг-3-создайте-новый-проект" id="toc-шаг-3-создайте-новый-проект" class="nav-link" data-scroll-target="#шаг-3-создайте-новый-проект">Шаг 3: Создайте новый проект</a></li>
@@ -433,15 +433,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>Для большинства пользователей рекомендуется использование виртуальных окружений и Anaconda. Продвинутые пользователи и разработчики также могут использовать виртуальные среды env - их установка и использование описаны в разделе <strong>Для разработчиков</strong>.</p>
-<p>Рекомендуемым инструментом для работы с программным кодом являются ноутбуки Jupiter в редакторе кода <strong>Visual Studio Code</strong>.</p>
+<p>Для большинства пользователей рекомендуется использование виртуальных окружений и Anaconda. Продвинутые пользователи и разработчики также могут использовать виртуальные среды env — их установка и использование описаны в разделе <strong>Для разработчиков</strong>.</p>
+<p>Рекомендуемый инструмент для работы с программным кодом — ноутбуки Jupyter в редакторе кода <strong>Visual Studio Code</strong>.</p>
 <section id="установка-anaconda-и-необходимых-библиотек" class="level2" data-number="1.1">
 <h2 data-number="1.1" class="anchored" data-anchor-id="установка-anaconda-и-необходимых-библиотек"><span class="header-section-number">1.1</span> Установка Anaconda и необходимых библиотек</h2>
 <section id="что-нам-понадобится" class="level3 unnumbered">
-<h3 class="unnumbered anchored" data-anchor-id="что-нам-понадобится">🧰 Что нам понадобится:</h3>
+<h3 class="unnumbered anchored" data-anchor-id="что-нам-понадобится">Что нам понадобится:</h3>
 <ol type="1">
 <li><strong>Anaconda</strong> — это программа, которая помогает устанавливать и управлять разными версиями Python и библиотеками.</li>
-<li><strong>Виртуальная среда</strong> — изолированное “рабочее место”, где будут установлены нужные программы. Так мы избежим конфликтов между различными проектами.</li>
+<li><strong>Виртуальная среда</strong> — изолированное «рабочее место», где будут установлены нужные программы. Так мы избежим конфликтов между различными проектами.</li>
 <li><strong>Jupyter Notebook</strong> — удобный инструмент для запуска и редактирования Python-файлов в браузере.</li>
 <li><strong>Библиотеки:</strong> <code>osmnx</code>, <code>networkx</code>, <code>contextily</code> — они помогут работать с картами и графами.</li>
 </ol>
@@ -457,32 +457,32 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <hr>
 </section>
 <section id="шаг-2-создайте-новую-виртуальную-среду-импортировав-перечень-библиотек" class="level3 unnumbered">
-<h3 class="unnumbered anchored" data-anchor-id="шаг-2-создайте-новую-виртуальную-среду-импортировав-перечень-библиотек">Шаг 2: Создайте новую виртуальную среду импортировав перечень библиотек</h3>
+<h3 class="unnumbered anchored" data-anchor-id="шаг-2-создайте-новую-виртуальную-среду-импортировав-перечень-библиотек">Шаг 2: Создайте новую виртуальную среду, импортировав перечень библиотек</h3>
 <ol type="1">
 <li>Откройте <strong>Anaconda Navigator</strong> (на компьютере можно найти через меню Пуск или Launchpad).</li>
 <li>Внизу слева выберите <strong>Environments</strong> (Среды).</li>
 <li>Нажмите кнопку <strong>Import</strong> (Импорт). <img src="imgs/env_setup_01.png" id="fig-anaconda-import" class="img-fluid"></li>
-<li>В поле <strong>Local drive</strong> (Локальное хранилище) укажите путь к файлу <code>genesis.yaml</code> <a href="https://cloud.mail.ru/public/ZUVE/UFQweuK5k">Скачать</a></li>
-<li>В поле <strong>New environment name</strong> (Имя нового окружения) укажите имя создаваемого виртуального окружения, например <code>genesis</code> <img src="imgs/env_setup_02.png" id="fig-import-env" class="img-fluid"></li>
-<li>Нажмите кнопку <strong>Import</strong> (Импорт)</li>
-<li>Установка необходимых библиотек может потребовать некоторого времени - в зависимости от пропускной способности сети до 30 минут.</li>
+<li>В поле <strong>Local drive</strong> (Локальное хранилище) укажите путь к файлу <code>genesis.yaml</code> <a href="https://cloud.mail.ru/public/ZUVE/UFQweuK5k">Скачать</a>.</li>
+<li>В поле <strong>New environment name</strong> (Имя нового окружения) укажите имя создаваемого виртуального окружения, например <code>genesis</code>. <img src="imgs/env_setup_02.png" id="fig-import-env" class="img-fluid"></li>
+<li>Нажмите кнопку <strong>Import</strong> (Импорт).</li>
+<li>Установка необходимых библиотек может потребовать некоторого времени — в зависимости от пропускной способности сети до 30 минут.</li>
 </ol>
 <p><strong>Альтернативный вариант: создание новой виртуальной среды</strong></p>
 <ol type="1">
 <li>Откройте <strong>Anaconda Navigator</strong> (на компьютере можно найти через меню Пуск или Launchpad).</li>
-<li>На вкладке <strong>Home</strong> (Домашняя) найдите среди приложений <strong>CMD.exe Prompt</strong> и нажмите кнопку <strong>Install</strong> (Установить) затем <strong>Launch</strong> (Запустить). <img src="imgs/env_setup_1.png" id="fig-env-setup-prompt1" class="img-fluid"></li>
-<li>В командной строке введите</li>
+<li>На вкладке <strong>Home</strong> (Домашняя) найдите среди приложений <strong>CMD.exe Prompt</strong> и нажмите кнопку <strong>Install</strong> (Установить), затем <strong>Launch</strong> (Запустить). <img src="imgs/env_setup_1.png" id="fig-env-setup-prompt1" class="img-fluid"></li>
+<li>В командной строке введите:</li>
 </ol>
 <pre><code>conda create -n genesis -c conda-forge --strict-channel-priority osmnx ipykernel contextily</code></pre>
 <p>Вместо <code>genesis</code> можно указать любое другое название виртуального окружения. Затем нажмите Enter.</p>
 <ol start="4" type="1">
-<li>Установка необходимых библиотек может потребовать некоторого времени - в зависимости от пропускной способности сети до 30 минут.</li>
+<li>Установка необходимых библиотек может потребовать некоторого времени — в зависимости от пропускной способности сети до 30 минут.</li>
 </ol>
 <hr>
 </section>
 <section id="готово" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="готово">Готово!</h3>
-<p>Если все сделано правильно, в списке виртуальных окружений должно появиться новое окружение с именем <code>genesis</code> или иным, которе вы указали.</p>
+<p>Если всё сделано правильно, в списке виртуальных окружений должно появиться новое окружение с именем <code>genesis</code> или иным, которое вы указали.</p>
 <div id="fig-anaconda-ready" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-anaconda-ready-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -511,7 +511,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h3 class="unnumbered anchored" data-anchor-id="шаг-2-установите-необходимые-расширения">Шаг 2: Установите необходимые расширения</h3>
 <p>Откройте <strong>VS Code</strong>, затем:</p>
 <ol type="1">
-<li>Нажмите на значок <strong>Extensions</strong> слева (или нажмите <code>Ctrl+Shift+X</code>).</li>
+<li>Нажмите значок <strong>Extensions</strong> слева (или нажмите <code>Ctrl+Shift+X</code>).</li>
 <li>В строке поиска введите:
 <ul>
 <li><strong>Python</strong></li>
@@ -536,41 +536,41 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <ol type="1">
 <li><p>Откройте любую папку через <strong>File → Open Folder</strong> (или просто откройте папку с проектом).</p></li>
 <li><p>Создайте новый файл и назовите его, например, <code>test.ipynb</code>.</p></li>
-<li><p>Создайте новую ячейку, для чего посередине верхней части текстового поля выберите <strong>+Code</strong> (<strong>Add Code Cell</strong>)</p></li>
+<li><p>Создайте новую ячейку, для чего посередине верхней части текстового поля выберите <strong>+Code</strong> (<strong>Add Code Cell</strong>).</p></li>
 <li><p>Введите в ячейке:</p>
-<div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Привет, мир!"</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div></li>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Привет, мир!"</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>В появившемся выпадающем окне выберите нужную среду (например, <code>genesis</code>).</p></li>
 <li><p>Нажмите правой кнопкой мыши на кнопке с изображением ▶️ в левой части ячейки <strong>Execute cell</strong>.</p></li>
-<li><p>Если внизу появилось сообщение <em>“Привет, мир!”</em> — Python работает!</p></li>
+<li><p>Если внизу появилось сообщение <em>«Привет, мир!»</em> — Python работает!</p></li>
 </ol>
 <hr>
-<p>📌 <strong>Совет</strong>: Сохраняйте свои файлы <code>.ipynb</code> в отдельной папке, чтобы ничего не потерять.</p>
+<p><strong>Совет</strong>: Сохраняйте свои файлы <code>.ipynb</code> в отдельной папке, чтобы ничего не потерять.</p>
 <hr>
 </section>
 </section>
 <section id="установка-библиотек-genesis" class="level2" data-number="1.3">
-<h2 data-number="1.3" class="anchored" data-anchor-id="установка-библиотек-genesis"><span class="header-section-number">1.3</span> Установка библиотек Genesis</h2>
-<p>В настоящий момент библиотека Genesis все еще находится в процессе разработки. Поэтому установка ограничивается размещением рабочих папок библиотеки в рабочей папке вашего проекта.</p>
+<h2 data-number="1.3" class="anchored" data-anchor-id="установка-библиотек-genesis"><span class="header-section-number">1.3</span> Установка библиотек genesis</h2>
+<p>В настоящий момент библиотека genesis всё ещё находится в процессе разработки. Поэтому установка ограничивается размещением рабочих папок библиотеки в рабочей папке вашего проекта.</p>
 <section id="шаг-1-копирование-файлов" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="шаг-1-копирование-файлов">Шаг 1: Копирование файлов</h3>
 <ol type="1">
-<li>Сохраните архив <code>genesis.rar</code> <a href="https://cloud.mail.ru/public/CLWT/TD3yfUn5N">Скачать</a> в любую удобную папку.</li>
-<li>Распакуйте архив и перенести папки <code>fire_units</code>, <code>genesis</code>, <code>graphs</code>, <code>lists</code> в рабочую папку проекта (папку в которой в дальнейшем будут размещаться ноутбуки и файлы с кодом Python).</li>
+<li>Сохраните архив <code>genesis.rar</code> <a href="https://github.com/Obsidian-pb/genesis/releases/tag/v0.2.500">Скачать</a> в любую удобную папку.</li>
+<li>Распакуйте архив и перенесите из папки <code>work/genesis</code> папки <code>fire_units</code>, <code>genesis</code>, <code>graphs</code>, <code>lists</code> в рабочую папку проекта (папку, в которой в дальнейшем будут размещаться ноутбуки и файлы с кодом Python).</li>
 </ol>
 <hr>
 </section>
 <section id="шаг-2-проверка-работоспособности" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="шаг-2-проверка-работоспособности">Шаг 2: Проверка работоспособности</h3>
 <ol type="1">
-<li>Создайте новый ноутбук Jupiter</li>
+<li>Создайте новый ноутбук Jupyter.</li>
 <li>Создайте новую ячейку и введите следующий код:</li>
 </ol>
-<div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> genesis</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> genesis</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(genesis.__version__)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(genesis.__version__)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ol start="3" type="1">
-<li>▶️ Запустите код в ячейке</li>
-<li>Если все сделано верно, программа напечатает текущую версию библиотеки <code>genesis</code>.</li>
+<li>▶️ Запустите код в ячейке.</li>
+<li>Если всё сделано верно, программа напечатает текущую версию библиотеки <code>genesis</code>.</li>
 </ol>
 <hr>
 </section>
@@ -578,9 +578,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="установка-qgis" class="level2" data-number="1.4">
 <h2 data-number="1.4" class="anchored" data-anchor-id="установка-qgis"><span class="header-section-number">1.4</span> Установка QGIS</h2>
 <section id="что-такое-qgis" class="level3 unnumbered">
-<h3 class="unnumbered anchored" data-anchor-id="что-такое-qgis">🧰 Что такое QGIS?</h3>
-<p><strong>QGIS</strong> — это бесплатная и мощная программа для работы с картами, геоданными и пространственным анализом. С его помощью можно отображать, редактировать, анализировать и публиковать географические данные.</p>
-<p>Применительно к задачам пространственного размещения ПСЧ, QGIS позволяет манипулировать (добавлять, удалять, редактировать) пространственными данными, такими как точки размещения пожарных депо, здания, улицы и дороги, границы населенных пунктов и т.д.</p>
+<h3 class="unnumbered anchored" data-anchor-id="что-такое-qgis">Что такое QGIS?</h3>
+<p><strong>QGIS</strong> — это бесплатная и мощная программа для работы с картами, геоданными и пространственным анализом. С её помощью можно отображать, редактировать, анализировать и публиковать географические данные.</p>
+<p>Применительно к задачам пространственного размещения ПСЧ QGIS позволяет манипулировать (добавлять, удалять, редактировать) пространственными данными, такими как точки размещения пожарных депо, здания, улицы и дороги, границы населённых пунктов и т. д.</p>
 <hr>
 </section>
 <section id="шаг-1-скачайте-и-установите-qgis" class="level3 unnumbered">
@@ -588,7 +588,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <ol type="1">
 <li>Перейдите на официальный сайт:<br>
 <a href="https://qgis.org/ru/site/">https://qgis.org/ru/site/</a></li>
-<li>Нажмите на кнопку <strong>Скачать QGIS</strong></li>
+<li>Нажмите кнопку <strong>Скачать QGIS</strong>.</li>
 <li>Выберите версию под вашу операционную систему:
 <ul>
 <li>Windows — скачайте установщик (.exe)</li>
@@ -601,7 +601,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </ul></li>
 </ol>
 <blockquote class="blockquote">
-<p>⏱️ Установка может занять несколько минут.</p>
+<p>Установка может занять несколько минут.</p>
 </blockquote>
 <hr>
 </section>
@@ -634,25 +634,25 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li>Перетащите <strong>OpenStreetMap</strong> на главное окно (на пустое поле).</li>
 </ol>
 <blockquote class="blockquote">
-<p>🗺 Теперь вы видите интерактивную карту мира!</p>
+<p>Теперь вы видите интерактивную карту мира!</p>
 </blockquote>
 <hr>
 </section>
 <section id="шаг-5-добавьте-географический-объект-например-псч" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="шаг-5-добавьте-географический-объект-например-псч">Шаг 5: Добавьте географический объект (например, ПСЧ)</h3>
-<p>🚒 Допустим, мы хотим отметить точкой размещение ПСЧ:</p>
+<p>Допустим, мы хотим отметить точкой размещение ПСЧ:</p>
 <ol type="1">
-<li>Нажмите <strong>Слой → Создать слой → Создать слой Geopackage</strong></li>
-<li>Выберите тип геометрии: <strong>Точка</strong></li>
-<li>Укажите систему координат: <code>EPSG:4326</code> (стандартная система долгота/широта)</li>
-<li>Назовите слой, например, “ПСЧ” (поле <strong>Имя таблицы</strong>)</li>
-<li>Добавьте поле <strong>name</strong> типа <strong>Текст (string)</strong></li>
-<li>Нажмите <strong>ОК</strong></li>
-<li>Нажмите кнопку <strong>Включить режим редактирования</strong> (иконка карандаша)</li>
-<li>Нажмите значок <strong>Добавить точку</strong></li>
-<li>Кликните на карте в нужном месте — появится точка</li>
-<li>Укажите название новой ПСЧ</li>
-<li>💾 Сохраните изменения</li>
+<li>Нажмите <strong>Слой → Создать слой → Создать слой GeoPackage</strong>.</li>
+<li>Выберите тип геометрии: <strong>Точка</strong>.</li>
+<li>Укажите систему координат: <code>EPSG:4326</code> (стандартная система долгота/широта).</li>
+<li>Назовите слой, например, «ПСЧ» (поле <strong>Имя таблицы</strong>).</li>
+<li>Добавьте поле <strong>name</strong> типа <strong>Текст (string)</strong>.</li>
+<li>Нажмите <strong>ОК</strong>.</li>
+<li>Нажмите кнопку <strong>Включить режим редактирования</strong> (иконка карандаша).</li>
+<li>Нажмите значок <strong>Добавить точку</strong>.</li>
+<li>Кликните на карте в нужном месте — появится точка.</li>
+<li>Укажите название новой ПСЧ.</li>
+<li>Сохраните изменения.</li>
 </ol>
 <hr>
 </section>
@@ -660,8 +660,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h3 class="unnumbered anchored" data-anchor-id="шаг-6-сохраните-проект">Шаг 6: Сохраните проект</h3>
 <ol type="1">
 <li>Нажмите <strong>Проект → Сохранить как…</strong></li>
-<li>Выберите папку и назовите проект, например: <code>Первый_проект.qgz</code></li>
-<li>💾 Нажмите <strong>Сохранить</strong></li>
+<li>Выберите папку и назовите проект, например: <code>Первый_проект.qgz</code>.</li>
+<li>Нажмите <strong>Сохранить</strong>.</li>
 </ol>
 <p>Теперь вы можете закрыть и снова открыть этот файл, чтобы продолжить работу.</p>
 
@@ -721,13 +721,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.29">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,10 +10,16 @@
 
 <title>6&nbsp; Редактирование пространственных данных в QGIS – genesis docs</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -39,10 +45,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-0815c480559380816a4d1ea211a47e91.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c27fdc8e5b00b532d2d5a75ada188648.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f07248834697d125d844cdaf4174b45d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -234,7 +240,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/360_lscp_package.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчетов для нескольких населенных пунктов</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчётов для нескольких населённых пунктов</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -248,7 +254,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="../400_for_developers.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Для Разработчиков</span></a>
+ <span class="menu-text">Для разработчиков</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -287,7 +293,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/465_tools.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки используемые в расчетах</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки, используемые в расчётах</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -325,13 +331,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/900_references.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Ссылки</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../999_discussion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Обсуждение (закрытая часть)</span></a>
+ <span class="menu-text">Литературные источники</span></a>
   </div>
 </li>
     </ul>
@@ -379,7 +379,7 @@ ul.task-list li input[type="checkbox"] {
 <ol type="1">
 <li>Запустите приложение QGIS</li>
 <li>Создайте пустой проект <img src="imgs/data_prep_0.png" class="img-fluid"></li>
-<li>Сохраните проект в удобную папку, желательно в папку в которой хранятся слои с данными <img src="imgs/data_prep_1.png" class="img-fluid"> <img src="imgs/data_prep_2.png" class="img-fluid"></li>
+<li>Сохраните проект в удобную папку, желательно в папку, в которой хранятся слои с данными <img src="imgs/data_prep_1.png" class="img-fluid"> <img src="imgs/data_prep_2.png" class="img-fluid"></li>
 <li>Найдите слои с данными в браузере данных и добавьте слой в проект, перетащив их на поле карты или в окно слоев <img src="imgs/data_prep_3.png" class="img-fluid"> <img src="imgs/data_prep_4.png" class="img-fluid"></li>
 <li>Установите локальную СК проекта <img src="imgs/data_prep_5.png" class="img-fluid"></li>
 <li>Переименуйте и настройте слои <img src="imgs/data_prep_6.png" class="img-fluid"></li>
@@ -392,7 +392,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Для редактирования слоя следует включить режим редактирования (1).</p>
 <p>В режиме редактирования можно выполнить следующие действия:</p>
 <ul>
-<li>добавить новый объект нанеся его на карту (2)</li>
+<li>добавить новый объект, нанеся его на карту (2)</li>
 <li>изменить контуры объекта (3)</li>
 <li>выбрать объект или группу объектов (6)</li>
 <li>удалить объект (4). Удалить можно только выбранный объект</li>
@@ -404,10 +404,10 @@ ul.task-list li input[type="checkbox"] {
 <p><img src="imgs/data_prep_8.png" class="img-fluid"></p>
 <p>Выбрать в окне карты интересующий объект (2), после чего в окне <code>Результат определения</code> (3) воспользоваться кнопкой <code>Открыть форму объекта</code> (4).</p>
 <p>Далее в окне <code>Атрибуты объектов</code> можно внести требуемые изменения, например, указать назначение здания.</p>
-<p>Для редактирования атрибутивных данных через <em>таблицу атрибутов</em>, следует воспользоваться кнопкой <code>Таблица атрибутов</code> (5), после чего откроется окно таблицы данных.</p>
+<p>Для редактирования атрибутивных данных через <em>таблицу атрибутов</em> следует воспользоваться кнопкой <code>Таблица атрибутов</code> (5), после чего откроется окно таблицы данных.</p>
 <p><img src="imgs/data_prep_9.png" class="img-fluid"></p>
-<p>Используя таблицу данных можно изменять атрибутивные данные объектов непосредственно в таблице.</p>
-<p>По завершении внесения правок в объект слоя, следует выйти из режима редактирования.</p>
+<p>Используя таблицу данных, можно изменять атрибутивные данные объектов непосредственно в таблице.</p>
+<p>По завершении внесения правок в объект слоя следует выйти из режима редактирования.</p>
 <p><img src="imgs/data_prep_10.png" class="img-fluid"></p>
 
 
@@ -465,13 +465,14 @@ ul.task-list li input[type="checkbox"] {
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.29">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,10 +10,16 @@
 
 <title>17&nbsp; Задача определения наилучшей дислокации множества подразделений (MCLP) – genesis docs</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -74,10 +80,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-0815c480559380816a4d1ea211a47e91.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c27fdc8e5b00b532d2d5a75ada188648.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f07248834697d125d844cdaf4174b45d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -121,7 +127,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../400_for_developers.html">Для Разработчиков</a></li><li class="breadcrumb-item"><a href="../pages/440_mclp.html"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Задача определения наилучшей дислокации множества подразделений (MCLP)</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../400_for_developers.html">Для разработчиков</a></li><li class="breadcrumb-item"><a href="../pages/440_mclp.html"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Задача определения наилучшей дислокации множества подразделений (MCLP)</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Поиск" onclick="window.quartoOpenSearch();">
@@ -272,7 +278,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/360_lscp_package.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчетов для нескольких населенных пунктов</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчётов для нескольких населённых пунктов</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -286,7 +292,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="../400_for_developers.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Для Разработчиков</span></a>
+ <span class="menu-text">Для разработчиков</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -325,7 +331,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/465_tools.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки используемые в расчетах</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки, используемые в расчётах</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -363,13 +369,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/900_references.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Ссылки</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../999_discussion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Обсуждение (закрытая часть)</span></a>
+ <span class="menu-text">Литературные источники</span></a>
   </div>
 </li>
     </ul>
@@ -412,7 +412,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../400_for_developers.html">Для Разработчиков</a></li><li class="breadcrumb-item"><a href="../pages/440_mclp.html"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Задача определения наилучшей дислокации множества подразделений (MCLP)</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../400_for_developers.html">Для разработчиков</a></li><li class="breadcrumb-item"><a href="../pages/440_mclp.html"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Задача определения наилучшей дислокации множества подразделений (MCLP)</span></a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Задача определения наилучшей дислокации множества подразделений (MCLP)</span></h1>
 </div>
@@ -474,32 +474,32 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<p>Поиск наилучшей дислокации подразумевает выдвижение гипотез о размещении подразделений и моделирование параметров реагирования прибытия, после чего на основании проведенного анализа делается вывод о том, насколько предложенное размещение подразделений оптимально.</p>
+<p>Поиск наилучшей дислокации подразумевает выдвижение гипотез о размещении подразделений и моделирование параметров прибытия, после чего на основании проведённого анализа делается вывод о том, насколько предложенное размещение подразделений оптимально.</p>
 <p>В <strong>Генезис</strong> реализованы следующие алгоритмы решения задачи MCLP:</p>
 <ul>
-<li><code>genesis.mclp.BestNodesKoptG</code> Модульный алгоритм Генезис (GNS)</li>
-<li><code>genesis.mclp.BestNodesGA</code> Генетический алгоритм (GA)</li>
-<li><code>genesis.mclp.BestNodesSA</code> Алгоритм имитации отжига (SAA)</li>
-<li><code>fire_units.mclp.BestNodesGAKopt</code> Гибридный алгоритм Генетический алгоритм + Генезис (GA+GNS)</li>
+<li><code>genesis.mclp.BestNodesKoptG</code> — модульный алгоритм Генезис (GNS)</li>
+<li><code>genesis.mclp.BestNodesGA</code> — генетический алгоритм (GA)</li>
+<li><code>genesis.mclp.BestNodesSA</code> — алгоритм имитации отжига (SAA)</li>
+<li><code>fire_units.mclp.BestNodesGAKopt</code> — гибридный алгоритм (генетический алгоритм + Генезис, GA+GNS)</li>
 </ul>
-<p>Реализован также ряд дополнительных алгоритмов описываемых в разделе <strong>Для разработчиков</strong>.</p>
+<p>Реализован также ряд дополнительных алгоритмов, описываемых в разделе <strong>Для разработчиков</strong>.</p>
 <section id="bestnodeskoptg" class="level2" data-number="17.1">
 <h2 data-number="17.1" class="anchored" data-anchor-id="bestnodeskoptg"><span class="header-section-number">17.1</span> BestNodesKoptG</h2>
 <p>Поиск лучших узлов для размещения n объектов.<br>
-Расчет производится алгоритмом k-mean, адаптированным для расчета в графовом пространстве и абстрагированным от применения метрики mean (среднее).</p>
+Расчёт производится алгоритмом k-means, адаптированным для расчёта в графовом пространстве и абстрагированным от применения метрики mean (среднее).</p>
 <section id="область-применения" class="level3">
 <h3 class="anchored" data-anchor-id="область-применения">Область применения</h3>
 <ul>
 <li>Определение размещения множества узлов в графе, при котором обеспечиваются наилучшие некоторые целевые метрики.<br>
 </li>
-<li>Дает достаточно точное решение.<br>
+<li>Даёт достаточно точное решение.<br>
 </li>
 <li>Хорошо подходит для больших графов.</li>
 </ul>
 </section>
 <section id="конструктор" class="level3">
 <h3 class="anchored" data-anchor-id="конструктор">Конструктор</h3>
-<div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>BestNodesKoptG(</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>BestNodesKoptG(</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    state_function: StateBase,</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    metric_function: MetricBase,</span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    best_point_function: BestPointsBase,</span>
@@ -509,37 +509,37 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    iter_calc_end_function: <span class="bu">callable</span> <span class="op">=</span> <span class="va">None</span>,</span>
 <span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>    stop_case_function: <span class="bu">callable</span> <span class="op">=</span> <span class="va">None</span>,</span>
 <span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>    <span class="op">**</span>kwargs</span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
-<li><p><strong>state_function</strong> (<code>StateBase</code>): функция расчета состояния окружения<br>
+<li><p><strong>state_function</strong> (<code>StateBase</code>): функция расчёта состояния окружения<br>
 </p></li>
-<li><p><strong>metric_function</strong> (<code>MetricBase</code>): Функция расчета метрики<br>
+<li><p><strong>metric_function</strong> (<code>MetricBase</code>): функция расчёта метрики<br>
 </p></li>
-<li><p><strong>best_point_function</strong> (<code>BestPointsBase</code>): Функция расчета лучшего размещения узла<br>
+<li><p><strong>best_point_function</strong> (<code>BestPointsBase</code>): функция расчёта лучшего размещения узла<br>
 </p></li>
-<li><p><strong>iterations</strong> (<code>int</code>): Количество итераций расчета<br>
+<li><p><strong>iterations</strong> (<code>int</code>): Количество итераций расчёта<br>
 </p></li>
 <li><p><strong>appr_val_in_area</strong> (<code>int</code>):<br>
-Доля узлов графа в пределах <code>area</code>, покрытие которой считается приемлемым для принятия расчетной метрики. Если при расчете метрик из стартового узла достижимо меньшее количество узлов, узел не рассматривается.<br>
+Доля узлов графа в пределах <code>area</code>, покрытие которой считается приемлемым для принятия расчётной метрики. Если при расчёте метрик из стартового узла достижимо меньшее количество узлов, узел не рассматривается.<br>
 </p></li>
 <li><p><strong>before_iters_start_function</strong> (<code>callable</code>, optional):<br>
-Функция выполняемая перед началом итеративного расчета. Сигнатура:</p>
-<div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>before_iters_start_function(</span>
+функция, выполняемая перед началом итеративного расчёта. Сигнатура:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>before_iters_start_function(</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>    best_metric: <span class="bu">float</span>,</span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>    dynamic_nodes: <span class="bu">list</span><span class="op">|</span><span class="bu">dict</span>,</span>
 <span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>    static_nodes: <span class="bu">list</span><span class="op">|</span><span class="bu">dict</span></span>
-<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Если не указана, ничего не происходит.<br>
 </p></li>
 <li><p><strong>iter_calc_end_function</strong> (<code>callable</code>, optional):<br>
-Функция выполняемая в конце каждой итерации. Сигнатура такая же, как у <code>before_iters_start_function</code>. Если не указана, ничего не происходит.<br>
+функция, выполняемая в конце каждой итерации. Сигнатура такая же, как у <code>before_iters_start_function</code>. Если не указана, ничего не происходит.<br>
 </p></li>
-<li><p><strong>stop_case_function</strong> (<code>callable</code>, optional): Функция проверки, достигнута ли цель расчета</p></li>
+<li><p><strong>stop_case_function</strong> (<code>callable</code>, optional): функция проверки, достигнута ли цель расчёта</p></li>
 </ul>
 </section>
 <section id="вызов" class="level3">
 <h3 class="anchored" data-anchor-id="вызов">Вызов</h3>
-<div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>best_dynamic_nodes, best_metric <span class="op">=</span> BestNodesKoptG(...)(env, dynamic_nodes, static_nodes<span class="op">=</span><span class="va">None</span>, area<span class="op">=</span><span class="va">None</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>best_dynamic_nodes, best_metric <span class="op">=</span> BestNodesKoptG(...)(env, dynamic_nodes, static_nodes<span class="op">=</span><span class="va">None</span>, area<span class="op">=</span><span class="va">None</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><strong>env</strong> (<code>nx.Graph</code>): Граф улично-дорожной сети<br>
 </li>
@@ -547,7 +547,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
 <li><strong>static_nodes</strong> (<code>dict</code>, optional): Список стартовых узлов, размещение которых не меняется<br>
 </li>
-<li><strong>area</strong> (<code>pd.Series</code>, optional): Маска узлов — цели расчета леса Вороного. Если не указана, расчет производится для всех узлов графа</li>
+<li><strong>area</strong> (<code>pd.Series</code>, optional): Маска узлов — цели расчёта ячеек Вороного. Если не указана, расчёт производится для всех узлов графа</li>
 </ul>
 <p><strong>Возвращает</strong><br>
 - <code>best_dynamic_nodes, best_metric</code> (<code>tuple[list|dict, float]</code>): Список или словарь лучших мест размещения и значение метрики для лучшего размещения</p>
@@ -557,20 +557,20 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="bestnodesga" class="level2" data-number="17.2">
 <h2 data-number="17.2" class="anchored" data-anchor-id="bestnodesga"><span class="header-section-number">17.2</span> BestNodesGA</h2>
 <p>Поиск лучших узлов для размещения n объектов.<br>
-Расчет производится генетическим алгоритмом.</p>
+Расчёт производится генетическим алгоритмом.</p>
 <section id="область-применения-1" class="level3">
 <h3 class="anchored" data-anchor-id="область-применения-1">Область применения</h3>
 <ul>
 <li>Определение размещения множества узлов в графе, при котором обеспечиваются наилучшие некоторые целевые метрики.<br>
 </li>
-<li>Дает решение высокой точности.<br>
+<li>Даёт решение высокой точности.<br>
 </li>
 <li>Хорошо подходит для больших графов.</li>
 </ul>
 </section>
 <section id="конструктор-1" class="level3">
 <h3 class="anchored" data-anchor-id="конструктор-1">Конструктор</h3>
-<div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>BestNodesGA(</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>BestNodesGA(</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>    state_function: StateBase,</span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    metric_function: MetricBase,</span>
 <span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>    node_selector: PointSelectorBase,</span>
@@ -584,39 +584,39 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>    epoch_end_function: <span class="bu">callable</span> <span class="op">=</span> <span class="va">None</span>,</span>
 <span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a>    stop_case_function: <span class="bu">callable</span> <span class="op">=</span> <span class="va">None</span>,</span>
 <span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a>    <span class="op">**</span>kwargs</span>
-<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
-<li><strong>state_function</strong> (<code>StateBase</code>): функция расчета состояния окружения<br>
+<li><strong>state_function</strong> (<code>StateBase</code>): функция расчёта состояния окружения<br>
 </li>
-<li><strong>metric_function</strong> (<code>MetricBase</code>): Функция расчета метрики<br>
+<li><strong>metric_function</strong> (<code>MetricBase</code>): функция расчёта метрики<br>
 </li>
-<li><strong>node_selector</strong> (<code>PointSelectorBase</code>): Функция выбора узла<br>
+<li><strong>node_selector</strong> (<code>PointSelectorBase</code>): функция выбора узла<br>
 </li>
 <li><strong>population_size</strong> (<code>int</code>): Размер популяции<br>
 </li>
-<li><strong>epochs</strong> (<code>int</code>): Количество эпох расчета<br>
+<li><strong>epochs</strong> (<code>int</code>): Количество эпох расчёта<br>
 </li>
 <li><strong>mutation_rate</strong> (<code>float</code>): Вероятность единичной мутации<br>
 </li>
 <li><strong>elite_size</strong> (<code>int</code>): Количество особей в элитной группе. Если 0, механизм элитизма не задействуется<br>
 </li>
 <li><strong>appr_val_in_area</strong> (<code>float</code>):<br>
-Доля узлов графа в пределах <code>area</code>, покрытие которой считается приемлемым для принятия расчетной метрики.<br>
+Доля узлов графа в пределах <code>area</code>, покрытие которой считается приемлемым для принятия расчётной метрики.<br>
 </li>
 <li><strong>mutation_max_count</strong> (<code>int</code>):<br>
 Максимальное количество единиц мутации. Если указано десятичное число (0–1), используется доля от общего числа подразделений<br>
 </li>
 <li><strong>bad_val_in_area</strong> (<code>int</code>):<br>
-Значение для особи, если из неё нельзя достичь нужную долю узлов в <code>area</code><br>
+Значение для особи, если из неё нельзя достичь нужной доли узлов в <code>area</code><br>
 </li>
-<li><strong>epoch_end_function</strong> (<code>callable</code>, optional): Функция, вызываемая после каждой эпохи расчета<br>
+<li><strong>epoch_end_function</strong> (<code>callable</code>, optional): функция, вызываемая после каждой эпохи расчёта<br>
 </li>
-<li><strong>stop_case_function</strong> (<code>callable</code>, optional): Функция проверки, достигнута ли цель расчета</li>
+<li><strong>stop_case_function</strong> (<code>callable</code>, optional): функция проверки, достигнута ли цель расчёта</li>
 </ul>
 </section>
 <section id="вызов-1" class="level3">
 <h3 class="anchored" data-anchor-id="вызов-1">Вызов</h3>
-<div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>best_dynamic_nodes, best_metric <span class="op">=</span> BestNodesGA(...)(env, dynamic_nodes, static_nodes<span class="op">=</span><span class="va">None</span>, area<span class="op">=</span><span class="va">None</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>best_dynamic_nodes, best_metric <span class="op">=</span> BestNodesGA(...)(env, dynamic_nodes, static_nodes<span class="op">=</span><span class="va">None</span>, area<span class="op">=</span><span class="va">None</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><strong>env</strong> (<code>nx.Graph</code>): Граф улично-дорожной сети<br>
 </li>
@@ -624,7 +624,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
 <li><strong>static_nodes</strong> (<code>list|dict</code>, optional): Список стартовых узлов, размещение которых не меняется<br>
 </li>
-<li><strong>area</strong> (<code>pd.Series</code>, optional): Маска узлов — цели расчета леса Вороного</li>
+<li><strong>area</strong> (<code>pd.Series</code>, optional): Маска узлов — цели расчёта ячеек Вороного</li>
 </ul>
 <hr>
 </section>
@@ -632,20 +632,20 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="bestnodessa" class="level2" data-number="17.3">
 <h2 data-number="17.3" class="anchored" data-anchor-id="bestnodessa"><span class="header-section-number">17.3</span> BestNodesSA</h2>
 <p>Поиск лучших узлов для размещения n объектов.<br>
-Расчет производится алгоритмом имитации отжига.</p>
+Расчёт производится алгоритмом имитации отжига.</p>
 <section id="область-применения-2" class="level3">
 <h3 class="anchored" data-anchor-id="область-применения-2">Область применения</h3>
 <ul>
 <li>Определение размещения множества узлов в графе, при котором обеспечиваются наилучшие некоторые целевые метрики.<br>
 </li>
-<li>Дает решение высокой точности.<br>
+<li>Даёт решение высокой точности.<br>
 </li>
 <li>Хорошо подходит для больших графов.</li>
 </ul>
 </section>
 <section id="конструктор-2" class="level3">
 <h3 class="anchored" data-anchor-id="конструктор-2">Конструктор</h3>
-<div class="sourceCode" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>BestNodesSA(</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>BestNodesSA(</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>    state_function: StateBase,</span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>    metric_function: MetricBase,</span>
 <span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>    node_selector: PointSelectorBase,</span>
@@ -659,13 +659,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a>    best_state_find_function: <span class="bu">callable</span> <span class="op">=</span> <span class="va">None</span>,</span>
 <span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a>    stop_case_function: <span class="bu">callable</span> <span class="op">=</span> <span class="va">None</span>,</span>
 <span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a>    <span class="op">**</span>kwargs</span>
-<span id="cb6-15"><a href="#cb6-15" aria-hidden="true" tabindex="-1"></a>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb6-15"><a href="#cb6-15" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
-<li><strong>state_function</strong> (<code>StateBase</code>): функция расчета состояния окружения<br>
+<li><strong>state_function</strong> (<code>StateBase</code>): функция расчёта состояния окружения<br>
 </li>
-<li><strong>metric_function</strong> (<code>MetricBase</code>): Функция расчета метрики<br>
+<li><strong>metric_function</strong> (<code>MetricBase</code>): функция расчёта метрики<br>
 </li>
-<li><strong>node_selector</strong> (<code>PointSelectorBase</code>): Функция выбора узла<br>
+<li><strong>node_selector</strong> (<code>PointSelectorBase</code>): функция выбора узла<br>
 </li>
 <li><strong>initial_temperature</strong> (<code>float</code>): Начальная температура<br>
 </li>
@@ -677,21 +677,21 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 Максимальное количество единиц мутации. Если указано десятичное число (0–1), рассчитывается относительно числа подразделений<br>
 </li>
 <li><strong>appr_val_in_area</strong> (<code>float</code>):<br>
-Доля узлов графа в пределах <code>area</code>, покрытие которой считается приемлемым для расчета метрики<br>
+Доля узлов графа в пределах <code>area</code>, покрытие которой считается приемлемым для расчёта метрики<br>
 </li>
 <li><strong>bad_val_in_area</strong> (<code>int|None</code>):<br>
-Значение для узла, если из него нельзя достичь нужную долю узлов в <code>area</code><br>
+Значение для узла, если из него нельзя достичь нужной доли узлов в <code>area</code><br>
 </li>
-<li><strong>turn_end_function</strong> (<code>callable</code>, optional): Функция, вызываемая после каждой итерации<br>
+<li><strong>turn_end_function</strong> (<code>callable</code>, optional): функция, вызываемая после каждой итерации<br>
 </li>
-<li><strong>best_state_find_function</strong> (<code>callable</code>, optional): Функция, вызываемая после определения лучшего размещения в рамках отжига<br>
+<li><strong>best_state_find_function</strong> (<code>callable</code>, optional): функция, вызываемая после определения лучшего размещения в рамках отжига<br>
 </li>
-<li><strong>stop_case_function</strong> (<code>callable</code>, optional): Функция проверки, достигнута ли цель расчета</li>
+<li><strong>stop_case_function</strong> (<code>callable</code>, optional): функция проверки, достигнута ли цель расчёта</li>
 </ul>
 </section>
 <section id="вызов-2" class="level3">
 <h3 class="anchored" data-anchor-id="вызов-2">Вызов</h3>
-<div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>best_state, best_energy <span class="op">=</span> BestNodesSA(...)(env, dynamic_nodes, static_nodes<span class="op">=</span><span class="va">None</span>, area<span class="op">=</span><span class="va">None</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>best_state, best_energy <span class="op">=</span> BestNodesSA(...)(env, dynamic_nodes, static_nodes<span class="op">=</span><span class="va">None</span>, area<span class="op">=</span><span class="va">None</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><strong>env</strong> (<code>nx.Graph</code>): Граф улично-дорожной сети<br>
 </li>
@@ -699,7 +699,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
 <li><strong>static_nodes</strong> (<code>dict</code>, optional): Список стартовых узлов, размещение которых не меняется<br>
 </li>
-<li><strong>area</strong> (<code>pd.Series</code>, optional): Маска узлов — цели расчета леса Вороного</li>
+<li><strong>area</strong> (<code>pd.Series</code>, optional): Маска узлов — цели расчёта ячеек Вороного</li>
 </ul>
 <hr>
 </section>
@@ -707,20 +707,20 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="bestnodesgakopt" class="level2" data-number="17.4">
 <h2 data-number="17.4" class="anchored" data-anchor-id="bestnodesgakopt"><span class="header-section-number">17.4</span> BestNodesGAKopt</h2>
 <p>Поиск лучших узлов для размещения n объектов.<br>
-Расчет производится генетическим алгоритмом с последующим улучшением приспособленности каждой особи при помощи к-оптимизации (Kopt).</p>
+Расчёт производится генетическим алгоритмом с последующим улучшением приспособленности каждой особи при помощи k-оптимизации (Kopt).</p>
 <section id="область-применения-3" class="level3">
 <h3 class="anchored" data-anchor-id="область-применения-3">Область применения</h3>
 <ul>
 <li>Определение размещения множества узлов в графе, при котором обеспечиваются наилучшие некоторые целевые метрики.<br>
 </li>
-<li>Дает решение высокой точности.<br>
+<li>Даёт решение высокой точности.<br>
 </li>
 <li>Хорошо подходит для больших графов.</li>
 </ul>
 </section>
 <section id="конструктор-3" class="level3">
 <h3 class="anchored" data-anchor-id="конструктор-3">Конструктор</h3>
-<div class="sourceCode" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>BestNodesGAKopt(</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>BestNodesGAKopt(</span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>    state_function: StateBase,</span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>    metric_function: MetricBase,</span>
 <span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>    kopt_function: BestNodesKoptG,</span>
@@ -735,37 +735,37 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb8-13"><a href="#cb8-13" aria-hidden="true" tabindex="-1"></a>    epoch_end_function: <span class="bu">callable</span> <span class="op">=</span> <span class="va">None</span>,</span>
 <span id="cb8-14"><a href="#cb8-14" aria-hidden="true" tabindex="-1"></a>    stop_case_function: <span class="bu">callable</span> <span class="op">=</span> <span class="va">None</span>,</span>
 <span id="cb8-15"><a href="#cb8-15" aria-hidden="true" tabindex="-1"></a>    <span class="op">**</span>kwargs</span>
-<span id="cb8-16"><a href="#cb8-16" aria-hidden="true" tabindex="-1"></a>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb8-16"><a href="#cb8-16" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
-<li><strong>state_function</strong> (<code>StateBase</code>): функция расчета состояния окружения<br>
+<li><strong>state_function</strong> (<code>StateBase</code>): функция расчёта состояния окружения<br>
 </li>
-<li><strong>metric_function</strong> (<code>MetricBase</code>): Функция расчета метрики<br>
+<li><strong>metric_function</strong> (<code>MetricBase</code>): функция расчёта метрики<br>
 </li>
 <li><strong>population_size</strong> (<code>int</code>): Размер популяции<br>
 </li>
-<li><strong>epochs</strong> (<code>int</code>): Количество эпох расчета<br>
+<li><strong>epochs</strong> (<code>int</code>): Количество эпох расчёта<br>
 </li>
 <li><strong>mutation_rate</strong> (<code>float</code>): Вероятность единичной мутации<br>
 </li>
 <li><strong>elite_size</strong> (<code>int</code>): Количество особей в элитной группе. Если 0, механизм элитизма не задействуется<br>
 </li>
 <li><strong>appr_val_in_area</strong> (<code>float</code>):<br>
-Доля узлов графа в пределах <code>area</code>, покрытие которой считается приемлемым для расчета метрики<br>
+Доля узлов графа в пределах <code>area</code>, покрытие которой считается приемлемым для расчёта метрики<br>
 </li>
 <li><strong>mutation_max_count</strong> (<code>int | float</code>):<br>
 Максимальное количество единиц мутации. Если указано в диапазоне от 0 до 1, рассчитывается относительно размера популяции<br>
 </li>
 <li><strong>bad_val_in_area</strong> (<code>int</code>):<br>
-Значение для узла, если из него нельзя достичь нужную долю узлов в <code>area</code><br>
+Значение для узла, если из него нельзя достичь нужной доли узлов в <code>area</code><br>
 </li>
-<li><strong>epoch_end_function</strong> (<code>callable</code>, optional): Функция, вызываемая после каждой эпохи расчета<br>
+<li><strong>epoch_end_function</strong> (<code>callable</code>, optional): функция, вызываемая после каждой эпохи расчёта<br>
 </li>
-<li><strong>stop_case_function</strong> (<code>callable</code>, optional): Функция проверки, достигнута ли цель расчета</li>
+<li><strong>stop_case_function</strong> (<code>callable</code>, optional): функция проверки, достигнута ли цель расчёта</li>
 </ul>
 </section>
 <section id="вызов-3" class="level3">
 <h3 class="anchored" data-anchor-id="вызов-3">Вызов</h3>
-<div class="sourceCode" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>best_dynamic_nodes, best_metric <span class="op">=</span> BestNodesGAKopt(...)(env, dynamic_nodes, static_nodes<span class="op">=</span><span class="va">None</span>, area<span class="op">=</span><span class="va">None</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>best_dynamic_nodes, best_metric <span class="op">=</span> BestNodesGAKopt(...)(env, dynamic_nodes, static_nodes<span class="op">=</span><span class="va">None</span>, area<span class="op">=</span><span class="va">None</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><strong>env</strong> (<code>nx.Graph</code>): Граф улично-дорожной сети<br>
 </li>
@@ -773,7 +773,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
 <li><strong>static_nodes</strong> (<code>list|dict</code>, optional): Список стартовых узлов, размещение которых не меняется<br>
 </li>
-<li><strong>area</strong> (<code>pd.Series</code>, optional): Маска узлов — цели расчета леса Вороного</li>
+<li><strong>area</strong> (<code>pd.Series</code>, optional): Маска узлов — цели расчёта ячеек Вороного</li>
 </ul>
 
 
@@ -832,13 +832,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

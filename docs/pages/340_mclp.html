@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.29">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,10 +10,16 @@
 
 <title>10&nbsp; Задача определения наилучшей дислокации множества подразделений (MCLP) – genesis docs</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -74,10 +80,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-0815c480559380816a4d1ea211a47e91.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c27fdc8e5b00b532d2d5a75ada188648.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f07248834697d125d844cdaf4174b45d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -272,7 +278,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/360_lscp_package.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчетов для нескольких населенных пунктов</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчётов для нескольких населённых пунктов</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -286,7 +292,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="../400_for_developers.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Для Разработчиков</span></a>
+ <span class="menu-text">Для разработчиков</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -325,7 +331,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/465_tools.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки используемые в расчетах</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки, используемые в расчётах</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -363,13 +369,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/900_references.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Ссылки</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../999_discussion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Обсуждение (закрытая часть)</span></a>
+ <span class="menu-text">Литературные источники</span></a>
   </div>
 </li>
     </ul>
@@ -383,13 +383,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
    
   <ul>
   <li><a href="#подключение-требуемых-библиотек" id="toc-подключение-требуемых-библиотек" class="nav-link active" data-scroll-target="#подключение-требуемых-библиотек"><span class="header-section-number">10.1</span> Подключение требуемых библиотек</a></li>
-  <li><a href="#рекомендуемый-способ-алгоритм-жадного-добавления" id="toc-рекомендуемый-способ-алгоритм-жадного-добавления" class="nav-link" data-scroll-target="#рекомендуемый-способ-алгоритм-жадного-добавления"><span class="header-section-number">10.2</span> Рекомендуемый способ: Алгоритм жадного добавления</a></li>
+  <li><a href="#рекомендуемый-способ-алгоритм-жадного-добавления" id="toc-рекомендуемый-способ-алгоритм-жадного-добавления" class="nav-link" data-scroll-target="#рекомендуемый-способ-алгоритм-жадного-добавления"><span class="header-section-number">10.2</span> Рекомендуемый способ: алгоритм жадного добавления</a></li>
   <li><a href="#загрузка-исходных-данных" id="toc-загрузка-исходных-данных" class="nav-link" data-scroll-target="#загрузка-исходных-данных"><span class="header-section-number">10.3</span> Загрузка исходных данных</a></li>
   <li><a href="#матрица-прибытия" id="toc-матрица-прибытия" class="nav-link" data-scroll-target="#матрица-прибытия"><span class="header-section-number">10.4</span> Матрица прибытия</a></li>
   <li><a href="#сборка-и-инициализация-алгоритма" id="toc-сборка-и-инициализация-алгоритма" class="nav-link" data-scroll-target="#сборка-и-инициализация-алгоритма"><span class="header-section-number">10.5</span> Сборка и инициализация алгоритма</a>
   <ul>
-  <li><a href="#расчет-без-учета-имеющихся-подразделений" id="toc-расчет-без-учета-имеющихся-подразделений" class="nav-link" data-scroll-target="#расчет-без-учета-имеющихся-подразделений">Расчет без учета имеющихся подразделений</a></li>
-  <li><a href="#расчет-с-учетом-имеющихся-подразделений" id="toc-расчет-с-учетом-имеющихся-подразделений" class="nav-link" data-scroll-target="#расчет-с-учетом-имеющихся-подразделений">Расчет с учетом имеющихся подразделений</a></li>
+  <li><a href="#расчёт-без-учёта-имеющихся-подразделений" id="toc-расчёт-без-учёта-имеющихся-подразделений" class="nav-link" data-scroll-target="#расчёт-без-учёта-имеющихся-подразделений">Расчёт без учёта имеющихся подразделений</a></li>
+  <li><a href="#расчёт-с-учётом-имеющихся-подразделений" id="toc-расчёт-с-учётом-имеющихся-подразделений" class="nav-link" data-scroll-target="#расчёт-с-учётом-имеющихся-подразделений">Расчёт с учётом имеющихся подразделений</a></li>
   </ul></li>
   <li><a href="#сохранение" id="toc-сохранение" class="nav-link" data-scroll-target="#сохранение"><span class="header-section-number">10.6</span> Сохранение</a></li>
   </ul>
@@ -471,26 +471,26 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<p>Поиск наилучшей дислокации начинается с загрузки требуемых исходных данных и настройки алгоритма решения задачи размещения, затем алгоритм с использованием переданных данных решает задачу размещения, результаты анализируются и сохраняются для последующего использования или анализа средствами QGIS. Также решение о сохранении результатов может быть принято после их анализа и оценки приемлемости. Если полученные результаты по тем или иным причинам не приемлемы, расчет может быть повторен с измененными настройками, исходными данными или иным алгоритмом решения задачи BLP.</p>
+<p>Поиск наилучшей дислокации начинается с загрузки требуемых исходных данных и настройки алгоритма решения задачи размещения, затем алгоритм с использованием переданных данных решает задачу размещения, результаты анализируются и сохраняются для последующего использования или анализа средствами QGIS. Также решение о сохранении результатов может быть принято после их анализа и оценки приемлемости. Если полученные результаты по тем или иным причинам неприемлемы, расчёт может быть повторён с изменёнными настройками, исходными данными или иным алгоритмом решения задачи MCLP.</p>
 <p>В <strong>Генезис</strong> реализованы следующие алгоритмы решения задачи MCLP:</p>
 <ul>
 <li>Рекомендуемый:
 <ul>
-<li><code>genesis.lscp.LSCP_ADD</code> Алгоритм жадного добавления (ADD) - <em>рекомендуемый</em>,</li>
+<li><code>genesis.lscp.LSCP_ADD</code> — алгоритм жадного добавления (ADD),</li>
 </ul></li>
 <li>Прочие:
 <ul>
-<li><code>genesis.mclp.BestNodesKoptG</code> Модульный алгоритм Генезис (GNS)</li>
-<li><code>genesis.mclp.BestNodesGA</code> Генетический алгоритм (GA)</li>
-<li><code>genesis.mclp.BestNodesSA</code> Алгоритм имитации отжига (SAA)</li>
-<li><code>fire_units.mclp.BestNodesGAKopt</code> Гибридный алгоритм Генетический алгоритм + Генезис (GA+GNS)</li>
+<li><code>genesis.mclp.BestNodesKoptG</code> — модульный алгоритм Генезис (GNS)</li>
+<li><code>genesis.mclp.BestNodesGA</code> — генетический алгоритм (GA)</li>
+<li><code>genesis.mclp.BestNodesSA</code> — алгоритм имитации отжига (SAA)</li>
+<li><code>fire_units.mclp.BestNodesGAKopt</code> — гибридный алгоритм (генетический алгоритм + Генезис, GA+GNS)</li>
 </ul></li>
 </ul>
-<p>Реализован также ряд дополнительных алгоритмов описываемых в разделе <strong>Для разработчиков</strong>.</p>
+<p>Реализован также ряд дополнительных алгоритмов, описываемых в разделе <strong>Для разработчиков</strong>.</p>
 <section id="подключение-требуемых-библиотек" class="level2" data-number="10.1">
 <h2 data-number="10.1" class="anchored" data-anchor-id="подключение-требуемых-библиотек"><span class="header-section-number">10.1</span> Подключение требуемых библиотек</h2>
 <div id="bbc0e191" class="cell" data-execution_count="1">
-<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> osmnx <span class="im">as</span> ox</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> geopandas <span class="im">as</span> gpd</span>
@@ -504,7 +504,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>      <span class="st">'</span><span class="ch">\n</span><span class="st">GeoPandas:'</span>, gpd.__version__,</span>
 <span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>      <span class="st">'</span><span class="ch">\n</span><span class="st">Pandas:'</span>, pd.__version__,</span>
 <span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>      <span class="st">'</span><span class="ch">\n</span><span class="st">genesis:'</span>, genesis.__version__,</span>
-<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>      )</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>      )</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>OSMnx: 2.0.1 
 GeoPandas: 1.0.1 
@@ -514,15 +514,15 @@ genesis: 0.1.033</code></pre>
 </div>
 </section>
 <section id="рекомендуемый-способ-алгоритм-жадного-добавления" class="level2" data-number="10.2">
-<h2 data-number="10.2" class="anchored" data-anchor-id="рекомендуемый-способ-алгоритм-жадного-добавления"><span class="header-section-number">10.2</span> Рекомендуемый способ: Алгоритм жадного добавления</h2>
+<h2 data-number="10.2" class="anchored" data-anchor-id="рекомендуемый-способ-алгоритм-жадного-добавления"><span class="header-section-number">10.2</span> Рекомендуемый способ: алгоритм жадного добавления</h2>
 <p>Рекомендуемым способом является использование алгоритма жадного добавления <strong>ADD</strong>: <code>genesis.lscp.LSCP_ADD</code>.</p>
 <p>Данный подход универсален и может быть применен к решению задач <strong>BLP</strong>, <strong>MCLP</strong>, <strong>LSCP</strong>.</p>
-<p>Он основан на идее определения точки при размещении пожарного депо в которой обеспечивается заданное время прибытия к как можно большему количеству объектов защиты. При расчете используется моделирование параметров прибытия подразделений пожарной охраны с использованием матрицы прибытия <code>genesis.states.ArrivalTimeMatrixState</code>.</p>
+<p>Он основан на идее определения точки при размещении пожарного депо, в которой обеспечивается заданное время прибытия к как можно большему количеству объектов защиты. При расчёте используется моделирование параметров прибытия подразделений пожарной охраны с использованием матрицы прибытия <code>genesis.states.ArrivalTimeMatrixState</code>.</p>
 </section>
 <section id="загрузка-исходных-данных" class="level2" data-number="10.3">
 <h2 data-number="10.3" class="anchored" data-anchor-id="загрузка-исходных-данных"><span class="header-section-number">10.3</span> Загрузка исходных данных</h2>
 <div id="34a45549" class="cell">
-<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> graphs.speeds <span class="im">import</span> set_graph_travel_times, kmh_to_mm</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> graphs.speeds <span class="im">import</span> set_graph_travel_times, kmh_to_mm</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> fire_units.settings <span class="im">import</span> DEFAULT_SPEEDS</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a></span>
@@ -556,20 +556,20 @@ genesis: 0.1.033</code></pre>
 <span id="cb3-32"><a href="#cb3-32" aria-hidden="true" tabindex="-1"></a>buildings[<span class="st">'node'</span>] <span class="op">=</span> ox.distance.nearest_nodes(ox.project_graph(G), </span>
 <span id="cb3-33"><a href="#cb3-33" aria-hidden="true" tabindex="-1"></a>                                              centroids.x,</span>
 <span id="cb3-34"><a href="#cb3-34" aria-hidden="true" tabindex="-1"></a>                                              centroids.y</span>
-<span id="cb3-35"><a href="#cb3-35" aria-hidden="true" tabindex="-1"></a>                                              )</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb3-35"><a href="#cb3-35" aria-hidden="true" tabindex="-1"></a>                                              )</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
 <section id="матрица-прибытия" class="level2" data-number="10.4">
 <h2 data-number="10.4" class="anchored" data-anchor-id="матрица-прибытия"><span class="header-section-number">10.4</span> Матрица прибытия</h2>
 <div id="af93f621" class="cell" data-execution_count="3">
-<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.states <span class="im">import</span> get_atm</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.states <span class="im">import</span> get_atm</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="co">## Расчет матрицы прибытия</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="co">## Расчёт матрицы прибытия</span></span>
 <span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>matrix <span class="op">=</span> get_atm(G,</span>
 <span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>                 data             <span class="op">=</span> buildings,</span>
 <span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>                 data_sample_size <span class="op">=</span> <span class="dv">2000</span>,</span>
 <span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>                 cutoff           <span class="op">=</span> <span class="dv">10</span>,</span>
-<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>                 )</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>                 )</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>|########################################| 100.0%</code></pre>
 </div>
@@ -578,7 +578,7 @@ genesis: 0.1.033</code></pre>
 <section id="сборка-и-инициализация-алгоритма" class="level2" data-number="10.5">
 <h2 data-number="10.5" class="anchored" data-anchor-id="сборка-и-инициализация-алгоритма"><span class="header-section-number">10.5</span> Сборка и инициализация алгоритма</h2>
 <div id="c593ce8d" class="cell">
-<div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.lscp <span class="im">import</span> LSCP_ADD</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.lscp <span class="im">import</span> LSCP_ADD</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.states <span class="im">import</span> FirstArrivalUnitState</span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> fire_units.metrics <span class="im">import</span> CoverIndexBuilding</span>
 <span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a></span>
@@ -591,7 +591,7 @@ genesis: 0.1.033</code></pre>
 <span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a>metric <span class="op">=</span> CoverIndexBuilding(buildings, ip_val<span class="op">=</span><span class="dv">10</span>) <span class="co"># Используется метрика ИП-10. Для ADD метрика выполняет роль оценки</span></span>
 <span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a><span class="co">## Функция остановки</span></span>
-<span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a>stop_case <span class="op">=</span> <span class="kw">lambda</span> dynamic_nodes, <span class="op">**</span>kwargs: <span class="bu">len</span>(dynamic_nodes) <span class="op">&gt;=</span> <span class="dv">4</span>      <span class="co"># Расчет проводится для определения оптимальной дислокации 4 подразделений</span></span>
+<span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a>stop_case <span class="op">=</span> <span class="kw">lambda</span> dynamic_nodes, <span class="op">**</span>kwargs: <span class="bu">len</span>(dynamic_nodes) <span class="op">&gt;=</span> <span class="dv">4</span>      <span class="co"># Расчёт проводится для определения оптимальной дислокации 4 подразделений</span></span>
 <span id="cb6-15"><a href="#cb6-15" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-16"><a href="#cb6-16" aria-hidden="true" tabindex="-1"></a><span class="co">## Сборка и инициализация алгоритма ADD</span></span>
 <span id="cb6-17"><a href="#cb6-17" aria-hidden="true" tabindex="-1"></a>add <span class="op">=</span> LSCP_ADD(  </span>
@@ -599,13 +599,13 @@ genesis: 0.1.033</code></pre>
 <span id="cb6-19"><a href="#cb6-19" aria-hidden="true" tabindex="-1"></a>    matrix              <span class="op">=</span> matrix,</span>
 <span id="cb6-20"><a href="#cb6-20" aria-hidden="true" tabindex="-1"></a>    metric_function     <span class="op">=</span> metric,</span>
 <span id="cb6-21"><a href="#cb6-21" aria-hidden="true" tabindex="-1"></a>    stop_case_function  <span class="op">=</span> stop_case,</span>
-<span id="cb6-22"><a href="#cb6-22" aria-hidden="true" tabindex="-1"></a>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb6-22"><a href="#cb6-22" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<section id="расчет-без-учета-имеющихся-подразделений" class="level3">
-<h3 class="anchored" data-anchor-id="расчет-без-учета-имеющихся-подразделений">Расчет без учета имеющихся подразделений</h3>
-<p>Определение оптимальной дислокации 4 подразделений с целью минимизации индекса прикрытия (10 минутная зона).</p>
+<section id="расчёт-без-учёта-имеющихся-подразделений" class="level3">
+<h3 class="anchored" data-anchor-id="расчёт-без-учёта-имеющихся-подразделений">Расчёт без учёта имеющихся подразделений</h3>
+<p>Определение оптимальной дислокации 4 подразделений с целью максимизации индекса прикрытия (10-минутная зона).</p>
 <div id="4a6f5a17" class="cell">
-<div class="sourceCode cell-code" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. Расчет BLP</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. Расчёт BLP</span></span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>best_nodes, best_metric <span class="op">=</span> add(</span>
 <span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>        env          <span class="op">=</span> G,</span>
 <span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>    )</span>
@@ -615,7 +615,7 @@ genesis: 0.1.033</code></pre>
 <span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a><span class="co">## Печать результатов</span></span>
 <span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'ИП-10:'</span>, best_metric)</span>
 <span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a><span class="co">## Получение набора данных узлов графа, для сопоставления с полученным лучшим узлом</span></span>
+<span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a><span class="co">## Получение набора данных узлов графа для сопоставления с полученным лучшим узлом</span></span>
 <span id="cb7-12"><a href="#cb7-12" aria-hidden="true" tabindex="-1"></a>g_nodes <span class="op">=</span> ox.graph_to_gdfs(G, edges<span class="op">=</span><span class="va">False</span>)</span>
 <span id="cb7-13"><a href="#cb7-13" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb7-14"><a href="#cb7-14" aria-hidden="true" tabindex="-1"></a><span class="co">## Печать карты</span></span>
@@ -623,7 +623,7 @@ genesis: 0.1.033</code></pre>
 <span id="cb7-16"><a href="#cb7-16" aria-hidden="true" tabindex="-1"></a>borders.plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'#fcfcd9'</span>, edgecolor<span class="op">=</span><span class="st">'black'</span>)</span>
 <span id="cb7-17"><a href="#cb7-17" aria-hidden="true" tabindex="-1"></a>g_nodes.loc[best_nodes.keys()].plot(ax<span class="op">=</span>ax, facecolors<span class="op">=</span><span class="st">'g'</span>, edgecolors<span class="op">=</span><span class="st">'k'</span>, markersize<span class="op">=</span><span class="dv">50</span>)</span>
 <span id="cb7-18"><a href="#cb7-18" aria-hidden="true" tabindex="-1"></a>ax.set_axis_off()</span>
-<span id="cb7-19"><a href="#cb7-19" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb7-19"><a href="#cb7-19" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>ИП-10: 68.35429545939033</code></pre>
 </div>
@@ -636,11 +636,11 @@ genesis: 0.1.033</code></pre>
 </div>
 </div>
 </section>
-<section id="расчет-с-учетом-имеющихся-подразделений" class="level3 unnumbered">
-<h3 class="unnumbered anchored" data-anchor-id="расчет-с-учетом-имеющихся-подразделений">Расчет с учетом имеющихся подразделений</h3>
-<p>Определение оптимальной дислокации 4 подразделений с целью минимизации индекса прикрытия (10 минутная зона). С учетом существующих подразделений.</p>
+<section id="расчёт-с-учётом-имеющихся-подразделений" class="level3">
+<h3 class="anchored" data-anchor-id="расчёт-с-учётом-имеющихся-подразделений">Расчёт с учётом имеющихся подразделений</h3>
+<p>Определение оптимальной дислокации 4 подразделений с целью максимизации индекса прикрытия (10-минутная зона). С учётом имеющихся подразделений.</p>
 <div id="0f4ae2b4" class="cell" data-execution_count="5">
-<div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.lscp <span class="im">import</span> LSCP_ADD</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.lscp <span class="im">import</span> LSCP_ADD</span>
 <span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.states <span class="im">import</span> FirstArrivalUnitState</span>
 <span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> fire_units.metrics <span class="im">import</span> CoverIndexBuilding</span>
 <span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a></span>
@@ -653,7 +653,7 @@ genesis: 0.1.033</code></pre>
 <span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a>metric <span class="op">=</span> CoverIndexBuilding(buildings, ip_val<span class="op">=</span><span class="dv">10</span>) <span class="co"># Используется метрика ИП-10. Для ADD метрика выполняет роль оценки</span></span>
 <span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a><span class="co">## Функция остановки</span></span>
-<span id="cb9-14"><a href="#cb9-14" aria-hidden="true" tabindex="-1"></a>stop_case <span class="op">=</span> <span class="kw">lambda</span> dynamic_nodes, <span class="op">**</span>kwargs: <span class="bu">len</span>(dynamic_nodes) <span class="op">&gt;=</span> <span class="dv">4</span>      <span class="co"># Расчет проводится для определения оптимальной дислокации 4 подразделений</span></span>
+<span id="cb9-14"><a href="#cb9-14" aria-hidden="true" tabindex="-1"></a>stop_case <span class="op">=</span> <span class="kw">lambda</span> dynamic_nodes, <span class="op">**</span>kwargs: <span class="bu">len</span>(dynamic_nodes) <span class="op">&gt;=</span> <span class="dv">4</span>      <span class="co"># Расчёт проводится для определения оптимальной дислокации 4 подразделений</span></span>
 <span id="cb9-15"><a href="#cb9-15" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb9-16"><a href="#cb9-16" aria-hidden="true" tabindex="-1"></a><span class="co">## Сборка и инициализация алгоритма ADD</span></span>
 <span id="cb9-17"><a href="#cb9-17" aria-hidden="true" tabindex="-1"></a>add <span class="op">=</span> LSCP_ADD(  </span>
@@ -664,7 +664,7 @@ genesis: 0.1.033</code></pre>
 <span id="cb9-22"><a href="#cb9-22" aria-hidden="true" tabindex="-1"></a>)</span>
 <span id="cb9-23"><a href="#cb9-23" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb9-24"><a href="#cb9-24" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-25"><a href="#cb9-25" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. Расчет BLP</span></span>
+<span id="cb9-25"><a href="#cb9-25" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. Расчёт BLP</span></span>
 <span id="cb9-26"><a href="#cb9-26" aria-hidden="true" tabindex="-1"></a>best_nodes, best_metric <span class="op">=</span> add(</span>
 <span id="cb9-27"><a href="#cb9-27" aria-hidden="true" tabindex="-1"></a>        env          <span class="op">=</span> G,</span>
 <span id="cb9-28"><a href="#cb9-28" aria-hidden="true" tabindex="-1"></a>        static_nodes <span class="op">=</span> units_dict,  <span class="co"># Размещение существующих подразделений пожарной охраны</span></span>
@@ -674,7 +674,7 @@ genesis: 0.1.033</code></pre>
 <span id="cb9-32"><a href="#cb9-32" aria-hidden="true" tabindex="-1"></a><span class="co"># 4. Печать результатов</span></span>
 <span id="cb9-33"><a href="#cb9-33" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'ИП-10:'</span>, best_metric)</span>
 <span id="cb9-34"><a href="#cb9-34" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-35"><a href="#cb9-35" aria-hidden="true" tabindex="-1"></a><span class="co">## Получение набора данных узлов графа, для сопоставления с полученным лучшим узлом</span></span>
+<span id="cb9-35"><a href="#cb9-35" aria-hidden="true" tabindex="-1"></a><span class="co">## Получение набора данных узлов графа для сопоставления с полученным лучшим узлом</span></span>
 <span id="cb9-36"><a href="#cb9-36" aria-hidden="true" tabindex="-1"></a>g_nodes <span class="op">=</span> ox.graph_to_gdfs(G, edges<span class="op">=</span><span class="va">False</span>)</span>
 <span id="cb9-37"><a href="#cb9-37" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb9-38"><a href="#cb9-38" aria-hidden="true" tabindex="-1"></a><span class="co">## Печать карты</span></span>
@@ -683,7 +683,7 @@ genesis: 0.1.033</code></pre>
 <span id="cb9-41"><a href="#cb9-41" aria-hidden="true" tabindex="-1"></a>g_nodes.loc[best_nodes.keys()].plot(ax<span class="op">=</span>ax, facecolors<span class="op">=</span><span class="st">'g'</span>, edgecolors<span class="op">=</span><span class="st">'k'</span>, markersize<span class="op">=</span><span class="dv">50</span>)</span>
 <span id="cb9-42"><a href="#cb9-42" aria-hidden="true" tabindex="-1"></a>g_nodes.loc[units_dict.keys()].plot(ax<span class="op">=</span>ax, facecolors<span class="op">=</span><span class="st">'r'</span>, edgecolors<span class="op">=</span><span class="st">'k'</span>, markersize<span class="op">=</span><span class="dv">50</span>)</span>
 <span id="cb9-43"><a href="#cb9-43" aria-hidden="true" tabindex="-1"></a>ax.set_axis_off()</span>
-<span id="cb9-44"><a href="#cb9-44" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb9-44"><a href="#cb9-44" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>ИП-10: 92.77339586442123</code></pre>
 </div>
@@ -701,11 +701,11 @@ genesis: 0.1.033</code></pre>
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Важно
+<span class="screen-reader-only">Важное уведомление</span>Важно
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Алгоритм моделирования <code>ArrivalTimeMatrixState(matrix)</code> используется в <code>LSCP_ADD</code> только в том случае, если при расчете матрицы прибытия <strong>не было указано</strong> ограничение времени прибытия <code>cutoff</code>.</p>
+<p>Алгоритм моделирования <code>ArrivalTimeMatrixState(matrix)</code> используется в <code>LSCP_ADD</code> только в том случае, если при расчёте матрицы прибытия <strong>не было указано</strong> ограничение времени прибытия <code>cutoff</code>.</p>
 <p>Если же в функции <code>get_atm</code> <strong>было указано</strong> ограничение времени прибытия <code>cutoff</code> (так как в примере выше), то следует использовать алгоритм моделирования <code>FirstArrivalUnitState()</code></p>
 </div>
 </div>
@@ -714,7 +714,7 @@ genesis: 0.1.033</code></pre>
 <section id="сохранение" class="level2" data-number="10.6">
 <h2 data-number="10.6" class="anchored" data-anchor-id="сохранение"><span class="header-section-number">10.6</span> Сохранение</h2>
 <div id="64fa39e7" class="cell">
-<div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Получение набора данных узлов графа, для сопоставления с полученным лучшим узлом</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Получение набора данных узлов графа для сопоставления с полученным лучшим узлом</span></span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>g_nodes <span class="op">=</span> ox.graph_to_gdfs(G, edges<span class="op">=</span><span class="va">False</span>)</span>
 <span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Сохранение новых подразделений</span></span>
@@ -725,7 +725,7 @@ genesis: 0.1.033</code></pre>
 <span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a><span class="co">## Оставляем только нужные столбцы [имя, координаты, геометрия]</span></span>
 <span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a>new_units <span class="op">=</span> new_units[[<span class="st">'name'</span>, <span class="st">'x'</span>, <span class="st">'y'</span>, <span class="st">'geometry'</span>]]</span>
 <span id="cb11-11"><a href="#cb11-11" aria-hidden="true" tabindex="-1"></a><span class="co">## Сохранение в файл 'new_units.gpkg' и слой 'результат BLP'</span></span>
-<span id="cb11-12"><a href="#cb11-12" aria-hidden="true" tabindex="-1"></a>new_units.to_file(<span class="st">'data/kemerovo/new_units.gpkg'</span>, driver<span class="op">=</span><span class="st">'GPKG'</span>, layer<span class="op">=</span><span class="st">'результат MCLP'</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb11-12"><a href="#cb11-12" aria-hidden="true" tabindex="-1"></a>new_units.to_file(<span class="st">'data/kemerovo/new_units.gpkg'</span>, driver<span class="op">=</span><span class="st">'GPKG'</span>, layer<span class="op">=</span><span class="st">'результат MCLP'</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 
 
@@ -783,13 +783,14 @@ genesis: 0.1.033</code></pre>
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

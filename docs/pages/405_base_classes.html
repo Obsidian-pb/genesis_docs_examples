@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.29">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,10 +10,16 @@
 
 <title>14&nbsp; Базовые классы – genesis docs</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -74,10 +80,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-0815c480559380816a4d1ea211a47e91.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c27fdc8e5b00b532d2d5a75ada188648.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f07248834697d125d844cdaf4174b45d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -118,7 +124,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../400_for_developers.html">Для Разработчиков</a></li><li class="breadcrumb-item"><a href="../pages/405_base_classes.html"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Базовые классы</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../400_for_developers.html">Для разработчиков</a></li><li class="breadcrumb-item"><a href="../pages/405_base_classes.html"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Базовые классы</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Поиск" onclick="window.quartoOpenSearch();">
@@ -269,7 +275,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/360_lscp_package.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчетов для нескольких населенных пунктов</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчётов для нескольких населённых пунктов</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -283,7 +289,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="../400_for_developers.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Для Разработчиков</span></a>
+ <span class="menu-text">Для разработчиков</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -322,7 +328,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/465_tools.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки используемые в расчетах</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки, используемые в расчётах</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -360,13 +366,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/900_references.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Ссылки</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../999_discussion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Обсуждение (закрытая часть)</span></a>
+ <span class="menu-text">Литературные источники</span></a>
   </div>
 </li>
     </ul>
@@ -421,7 +421,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../400_for_developers.html">Для Разработчиков</a></li><li class="breadcrumb-item"><a href="../pages/405_base_classes.html"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Базовые классы</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../400_for_developers.html">Для разработчиков</a></li><li class="breadcrumb-item"><a href="../pages/405_base_classes.html"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Базовые классы</span></a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Базовые классы</span></h1>
 </div>
@@ -440,12 +440,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>В модуле <code>genesis.core.py</code> определены базовые абстрактные классы, используемые в алгоритмах расчёта состояния среды, метрики и оптимальных точек.</p>
+<p>В модуле <code>genesis.core</code> определены базовые абстрактные классы, используемые в алгоритмах расчёта состояния среды, метрики и оптимальных точек.</p>
 <p>Ниже описаны ключевые классы:</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
-<th>Базовый Класс-функция</th>
+<th>Базовый класс-функция</th>
 <th>Описание</th>
 </tr>
 </thead>
@@ -485,10 +485,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Базовый класс для класс-функций расчёта метрики по набору данных.</p>
 <section id="конструктор" class="level3">
 <h3 class="anchored" data-anchor-id="конструктор">Конструктор</h3>
-<div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>MetricBase(comp_func<span class="op">=</span><span class="bu">min</span>, <span class="op">**</span>kwargs)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>MetricBase(comp_func<span class="op">=</span><span class="bu">min</span>, <span class="op">**</span>kwargs)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><code>comp_func</code>: function<br>
-Функция по которой происходит сравнение двух метрик методом <code>compare</code>. По умолчанию выбирается минимальная.<br>
+Функция, по которой происходит сравнение двух метрик методом <code>compare</code>. По умолчанию выбирается минимальная.<br>
 </li>
 <li><code>**kwargs</code>:<br>
 Основные настройки объекта.<br>
@@ -497,10 +497,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="вызов" class="level3">
 <h3 class="anchored" data-anchor-id="вызов">Вызов</h3>
-<div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>metric <span class="op">=</span> MetricBase(...)(state, area<span class="op">=</span><span class="va">None</span>, <span class="op">**</span>kwargs)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>metric <span class="op">=</span> MetricBase(...)(state, area<span class="op">=</span><span class="va">None</span>, <span class="op">**</span>kwargs)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><code>state</code> (<code>состояние</code>): abstract<br>
-Абстрактный объект состояния среды. Например, словарь времен прибытия в разные точки.<br>
+Абстрактный объект состояния среды. Например, словарь времён прибытия в разные точки.<br>
 </li>
 <li><code>area</code> (<code>область</code>): abstract<br>
 Абстрактный объект, конкретизирующий часть среды, состояние которой должно быть учтено при расчёте метрики.<br>
@@ -514,7 +514,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="метод-compare" class="level3">
 <h3 class="anchored" data-anchor-id="метод-compare">Метод <code>compare</code></h3>
-<div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> metric_function.compare(a, b)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> metric_function.compare(a, b)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Сравнение.<br>
 Возвращает значение в соответствии с логикой расчётов.</p>
 <hr>
@@ -525,15 +525,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Базовый класс для класс-функций расчёта состояния среды.</p>
 <section id="конструктор-1" class="level3">
 <h3 class="anchored" data-anchor-id="конструктор-1">Конструктор</h3>
-<div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>StateBase(state_algorithm, <span class="op">**</span>kwargs)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>StateBase(state_algorithm, <span class="op">**</span>kwargs)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><code>state_algorithm</code> (<code>алгоритм</code>): abstract<br>
-Алгоритм (или алгоритмы), используемые для проведения расчётов состояния окружения. Например функции <code>nx.multi_source_dijkstra</code>.</li>
+Алгоритм (или алгоритмы), используемые для проведения расчётов состояния окружения. Например, функции <code>nx.multi_source_dijkstra</code>.</li>
 </ul>
 </section>
 <section id="вызов-1" class="level3">
 <h3 class="anchored" data-anchor-id="вызов-1">Вызов</h3>
-<div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>state <span class="op">=</span> StateBase(...)(env, points, area<span class="op">=</span><span class="va">None</span>, <span class="op">**</span>kwargs)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>state <span class="op">=</span> StateBase(...)(env, points, area<span class="op">=</span><span class="va">None</span>, <span class="op">**</span>kwargs)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><code>env</code> (<code>среда</code>): abstract<br>
 Данные среды, используемые для проведения расчётов (граф, растр или иное представление пространства).<br>
@@ -558,11 +558,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Базовый класс алгоритма расчёта оптимальной точки.</p>
 <section id="конструктор-2" class="level3">
 <h3 class="anchored" data-anchor-id="конструктор-2">Конструктор</h3>
-<div class="sourceCode" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>BestPointsBase(</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>BestPointsBase(</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>  state_function: StateBase,</span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>  metric_function: MetricBase,</span>
 <span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>  <span class="op">**</span>kwargs</span>
-<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><code>state_function</code>: StateBase<br>
 Функция расчёта состояния окружения.<br>
@@ -573,7 +573,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="вызов-2" class="level3">
 <h3 class="anchored" data-anchor-id="вызов-2">Вызов</h3>
-<div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>point, metric <span class="op">=</span> BestPointsBase(...)(env, area<span class="op">=</span><span class="va">None</span>, start_point<span class="op">=</span><span class="va">None</span>, points_list<span class="op">=</span><span class="va">None</span>, <span class="op">**</span>kwargs)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>point, metric <span class="op">=</span> BestPointsBase(...)(env, area<span class="op">=</span><span class="va">None</span>, start_point<span class="op">=</span><span class="va">None</span>, points_list<span class="op">=</span><span class="va">None</span>, <span class="op">**</span>kwargs)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><code>env</code> (<code>среда</code>): abstract<br>
 Данные среды, используемые для расчётов.<br>
@@ -603,11 +603,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Базовый класс алгоритма расчёта лучшего размещения точек.</p>
 <section id="конструктор-3" class="level3">
 <h3 class="anchored" data-anchor-id="конструктор-3">Конструктор</h3>
-<div class="sourceCode" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>MCLPBase(</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>MCLPBase(</span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>  state_function: StateBase,</span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>  metric_function: MetricBase,</span>
 <span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>  <span class="op">**</span>kwargs</span>
-<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><code>state_function</code>: StateBase<br>
 Функция расчёта состояния окружения.<br>
@@ -618,7 +618,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="вызов-3" class="level3">
 <h3 class="anchored" data-anchor-id="вызов-3">Вызов</h3>
-<div class="sourceCode" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> MCLPBase(...)(env, area<span class="op">=</span><span class="va">None</span>, <span class="op">**</span>kwargs)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> MCLPBase(...)(env, area<span class="op">=</span><span class="va">None</span>, <span class="op">**</span>kwargs)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><code>env</code> (<code>среда</code>): abstract<br>
 Данные среды, используемые для расчётов.<br>
@@ -637,11 +637,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Базовый класс для функций оценки достижения критерия остановки.</p>
 <section id="конструктор-4" class="level3">
 <h3 class="anchored" data-anchor-id="конструктор-4">Конструктор</h3>
-<div class="sourceCode" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>StopCaseBase(<span class="op">**</span>kwargs)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>StopCaseBase(<span class="op">**</span>kwargs)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="вызов-4" class="level3">
 <h3 class="anchored" data-anchor-id="вызов-4">Вызов</h3>
-<div class="sourceCode" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>finished <span class="op">=</span> StopCaseBase(...)(value, <span class="op">**</span>kwargs)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>finished <span class="op">=</span> StopCaseBase(...)(value, <span class="op">**</span>kwargs)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><code>value</code><br>
 Передаваемое значение, по которому оценивается достижение критерия остановки.<br>
@@ -660,11 +660,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Класс-функция выбора новой точки (кандидата).</p>
 <section id="конструктор-5" class="level3">
 <h3 class="anchored" data-anchor-id="конструктор-5">Конструктор</h3>
-<div class="sourceCode" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>PointSelectorBase(<span class="op">**</span>kwargs)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>PointSelectorBase(<span class="op">**</span>kwargs)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="вызов-5" class="level3">
 <h3 class="anchored" data-anchor-id="вызов-5">Вызов</h3>
-<div class="sourceCode" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>point <span class="op">=</span> PointSelectorBase(...)(<span class="op">**</span>kwargs)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>point <span class="op">=</span> PointSelectorBase(...)(<span class="op">**</span>kwargs)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><code>env</code> (<code>среда</code>): abstract<br>
 Данные среды, используемые для расчётов.<br>
@@ -686,7 +686,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Базовый класс алгоритма расчёта лучшего размещения точек с локальными стратегиями (LSCP).</p>
 <section id="конструктор-6" class="level3">
 <h3 class="anchored" data-anchor-id="конструктор-6">Конструктор</h3>
-<div class="sourceCode" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>LSCPBase(</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>LSCPBase(</span>
 <span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>  mclp_function: MCLPBase,</span>
 <span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>  point_selector: PointSelectorBase,</span>
 <span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>  stop_case_function: StopCaseBase,</span>
@@ -694,7 +694,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>  names_pattern: <span class="bu">str</span> <span class="op">=</span> <span class="st">'</span><span class="sc">{}</span><span class="st">'</span>,</span>
 <span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>  start_names_index: <span class="bu">int</span> <span class="op">=</span> <span class="dv">1</span>,</span>
 <span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>  <span class="op">**</span>kwargs</span>
-<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><code>mclp_function</code>: MCLPBase<br>
 Функция расчёта лучшего множественного размещения точек.<br>
@@ -709,10 +709,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 Функция расчёта метрики для оптимизации LSCP.<br>
 </li>
 <li><code>names_pattern</code>: str<br>
-Шаблон имен новых точек. По умолчанию — <code>'{}'</code> (используется как <code>names_pattern.format(iteration)</code>).<br>
+Шаблон имён новых точек. По умолчанию — <code>'{}'</code> (используется как <code>names_pattern.format(iteration)</code>).<br>
 </li>
 <li><code>start_names_index</code>: int<br>
-Начальный индекс для имен новых точек.<br>
+Начальный индекс для имён новых точек.<br>
 </li>
 <li><code>**kwargs</code>:<br>
 Прочие параметры.</li>
@@ -720,7 +720,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="вызов-6" class="level3">
 <h3 class="anchored" data-anchor-id="вызов-6">Вызов</h3>
-<div class="sourceCode" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> LSCPBase(...)(env, area<span class="op">=</span><span class="va">None</span>, <span class="op">**</span>kwargs)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> LSCPBase(...)(env, area<span class="op">=</span><span class="va">None</span>, <span class="op">**</span>kwargs)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><code>env</code> (<code>среда</code>): abstract<br>
 Данные среды, используемые для расчётов.<br>
@@ -788,13 +788,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy
@@ -1138,8 +1139,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../400_for_developers.html" class="pagination-link" aria-label="Для Разработчиков">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Для Разработчиков</span>
+      <a href="../400_for_developers.html" class="pagination-link" aria-label="Для разработчиков">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Для разработчиков</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">

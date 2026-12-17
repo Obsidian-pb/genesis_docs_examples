@@ -63,7 +63,7 @@ book:
     - pages/900_references.qmd
 
     # Технический раздел
-    - 999_discussion.qmd
+    # - 999_discussion.qmd
 
 lang: ru
 

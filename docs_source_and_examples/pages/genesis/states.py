@@ -8,7 +8,6 @@ from typing import Any
 
 import numpy as np
 import pandas as pd
-import geopandas as gpd
 # import geopandas as gpd
 import networkx as nx
 import osmnx as ox
@@ -451,8 +450,6 @@ class ArrivalTimeMatrixState(StateBase):
                  delay = 0,
                  **kwargs):
         '''
-        УСТАРЕВШЕЕ - не использовать! В последующих версиях будет удалено.
-        
         Расчет параметров прибытия на основе предварительно 
         рассчитанной матрицы времен прибытия
 
@@ -558,19 +555,15 @@ class ArrivalTimeMatrixState(StateBase):
 
         return times, nearest
 
-
 def get_atm(G,
-            data: gpd.GeoDataFrame  = None,
-            data_sample_size: int   = None,
-            data_node_field: str    = 'node',
-            weight: str             = 'travel_time',
-            cutoff: float           = None,
-            data_cutoff_field: str  = None,
-            delay: float            = DELAY_TIME,
-            target_set: set         = None,
-            print_calc_states: bool = True,
-            calc_function: callable = None,
-            batch_size: int         = 1000,
+            data: pd.DataFrame     = None,
+            data_sample_size: int  = None,
+            data_node_field: str   = 'node',
+            weight: str            = 'travel_time',
+            cutoff: float          = None,
+            data_cutoff_field: str = None,
+            delay: float           = DELAY_TIME,
+            target_set: set        = None,
             ):
     '''
     Расчет матрицы времен прибытия.
@@ -597,7 +590,7 @@ def get_atm(G,
             вес динамически.
 
         `cutoff`: float = None,
-            Размер расчетной области. По умолчанию производится расчет для всего графа.
+            Размер расчетной области. По умолчанию производится расчет для сего графа.
 
         `delay`: float, optional = None
             Задержка в расчете. Например на обслуживание вызова на пожар.
@@ -606,16 +599,7 @@ def get_atm(G,
         `target_set`: set = None
             Целевой сет узлов графа, которые рассматриваются в качестве потенциальных мест размещения.
 
-        `print_calc_states`: bool = True
-            Флаг отображения прогресса расчета.
-        
-        `calc_function`: callable
-            Функция запускаемая на каждой из добавленных подразделений
-
-        `batch_size`: int
-            Размер батча при расчете. Позволяет избежать проблемы переполнения памяти
-
-    Возвращает:
+    Вовзвращает:
 
         `matrix`: pd.DataFrame
             Время прибытия первого подразделения в каждый из узлов графа. 
@@ -632,62 +616,28 @@ def get_atm(G,
         data = data.sample(data_sample_size)
 
     # Реверсный граф
-    GR = nx.reverse(G, copy=False)
-
-    # Матрица
-    matrix = pd.DataFrame()
+    GR = nx.reverse(G, copy=True)
 
     # перебираем все записи в наборе данных
-    if print_calc_states:
-        pb = Progressbar(len(data), bins=40)
-    i = 0
-    for bi in range(0, len(data), batch_size):
-        d = {}
-        data_batch = data.iloc[bi:bi+batch_size]
-
-        for di, dt in data_batch.iterrows():
-            node = dt[data_node_field]
-            if not data_cutoff_field is None:
-                ctf = dt[data_cutoff_field]
-            else:
-                ctf = cutoff - delay if not cutoff is None else None
-            length = nx.single_source_dijkstra_path_length(
-                GR,
-                source = node,
-                cutoff = ctf,
-                weight = weight,
-                )
-            # Оставляем только узлы в которых можно разместить [предполагалось удалить позже, но почему, пока не понятно]
-            if not target_set is None:
-                length = {k:v for k,v in length.items() if k in target_set}
-                
-            d[di] = pd.Series(length) + delay
-            # d[node] = pd.Series(length) + delay
-            if print_calc_states:
-                pb()
-            if calc_function:
-                value = i / len(data)
-                calc_function(value = value)
-
-            i += 1
-
-        dft = pd.DataFrame.from_dict(d, orient='index')
-        if len(matrix) == 0:
-            matrix = dft
+    d = {}
+    pb = Progressbar(len(data), bins=40)
+    for di, dt in data.iterrows():
+        node = dt[data_node_field]
+        if not data_cutoff_field is None:
+            ctf = dt[data_cutoff_field]
         else:
-            matrix = pd.concat([matrix, dft])
+            ctf = cutoff - delay if not cutoff is None else None
+        length = nx.single_source_dijkstra_path_length(
+            GR,
+            source = node,
+            cutoff = ctf,
+            weight = weight,
+            )
+        if not target_set is None:
+            length = {k:v for k,v in length.items() if k in target_set}
+        d[di] = pd.Series(length) + delay
+        # d[node] = pd.Series(length) + delay
+        pb()
 
-
-    # Удаление зданий, к которым невозможно прибытия из перечня приемлемых узлов
-    if not target_set is None:
-        # Оставляем только узлы в которых можно разместить
-        # matrix = matrix[list(set(matrix.columns) & target_set)]
-        # Здания к которым невозможно прибыть после отброса
-        zero_buildings = np.sum(matrix, axis=1)==0
-        zero_buildings_count = sum(zero_buildings)
-        if zero_buildings_count > 0:
-            print(f'!{zero_buildings_count} зданий не доступны из указанных мест размещения!')
-            matrix = matrix[zero_buildings == False]
-
-    G = nx.reverse(GR, copy=False)
-    return matrix
+    del GR
+    return pd.DataFrame(d).T

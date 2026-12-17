@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.29">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -11,10 +11,16 @@
 
 <title>genesis docs</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -59,10 +65,10 @@ div.csl-indent {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-0815c480559380816a4d1ea211a47e91.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-c27fdc8e5b00b532d2d5a75ada188648.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-f07248834697d125d844cdaf4174b45d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -254,7 +260,7 @@ div.csl-indent {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./pages/360_lscp_package.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчетов для нескольких населенных пунктов</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчётов для нескольких населённых пунктов</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -268,7 +274,7 @@ div.csl-indent {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="./400_for_developers.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Для Разработчиков</span></a>
+ <span class="menu-text">Для разработчиков</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -307,7 +313,7 @@ div.csl-indent {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./pages/465_tools.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки используемые в расчетах</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки, используемые в расчётах</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -345,13 +351,7 @@ div.csl-indent {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./pages/900_references.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Ссылки</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./999_discussion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Обсуждение (закрытая часть)</span></a>
+ <span class="menu-text">Литературные источники</span></a>
   </div>
 </li>
     </ul>
@@ -364,7 +364,10 @@ div.csl-indent {
     <h2 id="toc-title">Содержание</h2>
    
   <ul>
-  <li><a href="#общие-сведения" id="toc-общие-сведения" class="nav-link active" data-scroll-target="#общие-сведения">Общие сведения</a></li>
+  <li><a href="#общие-сведения" id="toc-общие-сведения" class="nav-link active" data-scroll-target="#общие-сведения">Общие сведения</a>
+  <ul>
+  <li><a href="#литературные-источники" id="toc-литературные-источники" class="nav-link" data-scroll-target="#литературные-источники">Литературные источники</a></li>
+  </ul></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/Obsidian-pb/genesis/edit/main/index.qmd" class="toc-action"><i class="bi bi-github"></i>Редактировать страницу</a></li></ul></div></nav>
     </div>
@@ -395,7 +398,7 @@ div.csl-indent {
     <div>
     <div class="quarto-title-meta-heading">Дата публикации</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">12 декабря 2025 г.</p>
+      <p class="date">17 декабря 2026 г.</p>
     </div>
   </div>
   
@@ -419,29 +422,66 @@ div.csl-indent {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><em>Документация версии 0.1.0, написана для библиотеки genesis версии 0.2.301.</em></p>
+<p><em>Документация версии 0.2.0, написана для библиотеки genesis версии 0.2.500.</em></p>
 </div>
 </div>
-<p><strong>Основное назначение библиотеки</strong> - предоставление пользователю возможностей по решению задач пространственной оптимизации подразделений пожарной охраны, а также возможностей программной исследовательской платформы для изучения и разработки методов решения таких задач.</p>
+<p><strong>Основное назначение библиотеки</strong> — предоставление пользователю возможностей по решению задач пространственной оптимизации подразделений пожарной охраны, а также возможностей программной исследовательской платформы для изучения и разработки методов решения таких задач.</p>
 <p>Библиотека решает следующие задачи определения наилучшей дислокации подразделений пожарной охраны:</p>
 <ol type="1">
-<li>Задача определения наилучшей дислокации единственного подразделения (далее – <strong>BLP</strong>, от англ. <em>Best Location Problem</em>)</li>
-<li>Задача определения наилучшей дислокации множества подразделений (<strong>MCLP</strong> – <em>Maximal Covering Location Problem</em>)</li>
-<li>Задача определения количества подразделений при наилучшей дислокации (<strong>LSCP</strong> – <em>Location Set Covering Problem</em>)</li>
+<li>Задача определения наилучшей дислокации единственного подразделения (далее — <strong>BLP</strong>, от англ. <em>Best Location Problem</em>).</li>
+<li>Задача определения наилучшей дислокации множества подразделений (<strong>MCLP</strong> — <em>Maximal Covering Location Problem</em>).</li>
+<li>Задача определения количества подразделений при наилучшей дислокации (<strong>LSCP</strong> — <em>Location Set Covering Problem</em>).</li>
 </ol>
 <p>Помимо названного, библиотека может решать ряд дополнительных задач:</p>
 <ol type="1">
-<li>Моделирование и анализ параметров прибытия подразделений пожарной охраны</li>
-<li>Определение оптимальных границ районов выезда подразделений пожарной охраны</li>
+<li>Моделирование и анализ параметров прибытия подразделений пожарной охраны.</li>
+<li>Определение оптимальных границ районов выезда подразделений пожарной охраны.</li>
 </ol>
-<p>Основной функционал genesis основан на библиотеке osmnx <span class="citation" data-cites="boeing_osmnx_2017">[<a href="pages/900_references.html#ref-boeing_osmnx_2017" role="doc-biblioref">1</a>]</span>.</p>
+<section id="литературные-источники" class="level2">
+<h2 class="anchored" data-anchor-id="литературные-источники">Литературные источники</h2>
+<p>За более подробной информацией о использованных подходах можно обратиться к следующим публикациям.</p>
+<p>Обзор работ и публикаций в области пространственного размещения подразделений экстренных служб: <span class="citation" data-cites="malyutin_obzor_2023 babenyshevObzorSovremennyhZarubezhnyh2025">[<a href="pages/900_references.html#ref-malyutin_obzor_2023" role="doc-biblioref">1</a>,<a href="pages/900_references.html#ref-babenyshevObzorSovremennyhZarubezhnyh2025" role="doc-biblioref">2</a>]</span></p>
+<p>Основной функционал библиотеки <code>genesis</code> основан на результатах работ <span class="citation" data-cites="malyutin_optimizatsiya_2023 malyutin_raschet_2023 malyutin_mnogokriter_2024 malyutin_modulnyi_2024">[<a href="pages/900_references.html#ref-malyutin_optimizatsiya_2023" role="doc-biblioref">3</a>–<a href="pages/900_references.html#ref-malyutin_modulnyi_2024" role="doc-biblioref">6</a>]</span></p>
+<p>Анализ скоростных режимов следования подразделений пожарной охраны: <span class="citation" data-cites="malyutin_sutochnye_2023 malyutin_ga_2024 MalHab_speedsML_2023">[<a href="pages/900_references.html#ref-malyutin_sutochnye_2023" role="doc-biblioref">7</a>–<a href="pages/900_references.html#ref-MalHab_speedsML_2023" role="doc-biblioref">9</a>]</span></p>
+<p>Функционал расчета параметров прибытия с использованием данных Open street map основан на библиотеке OSMnx <span class="citation" data-cites="boeing_osmnx_2017 boeing_resilient_2024">[<a href="pages/900_references.html#ref-boeing_osmnx_2017" role="doc-biblioref">10</a>,<a href="pages/900_references.html#ref-boeing_resilient_2024" role="doc-biblioref">11</a>]</span>.</p>
 
 
 <div id="refs" class="references csl-bib-body" data-entry-spacing="0" role="list" style="display: none">
+<div id="ref-malyutin_obzor_2023" class="csl-entry" role="listitem">
+<div class="csl-left-margin">1. </div><div class="csl-right-inline">Малютин О.С., Хабибулин Р.Ш. <a href="https://doi.org/10.22227/0869-7493.2023.32.05.60-77">Обзор подходов, методов и алгоритмов обоснования управленческих решений по снижению времени прибытия подразделений пожарной охраны к месту вызова</a> // Пожаровзрывобезопасность. 2023. Т. 32, № 5. С. 60–77.</div>
+</div>
+<div id="ref-babenyshevObzorSovremennyhZarubezhnyh2025" class="csl-entry" role="listitem">
+<div class="csl-left-margin">2. </div><div class="csl-right-inline">Бабенышев С.В. и др. <a href="https://doi.org/10.34987/vestnik.sibpsa.2025.11.87.012">Обзор современных зарубежных подходов к решению задач дислокации пожарных подразделений: Review of modern foreign approaches to solving the problems of deployment of fire departments</a> // Сибирский пожарно-спасательный вестник. 2025. № 3. С. 127–141.</div>
+</div>
+<div id="ref-malyutin_optimizatsiya_2023" class="csl-entry" role="listitem">
+<div class="csl-left-margin">3. </div><div class="csl-right-inline">Малютин О.С., Бабенышев С.В., Матеров Е.Н. Оптимизация границ районов выезда с использованием языка программирования Python и библиотеки OSMNX // Сибирский пожарно-спасательный вестник. 2023. № 1(28). С. 38–55.</div>
+</div>
+<div id="ref-malyutin_raschet_2023" class="csl-entry" role="listitem">
+<div class="csl-left-margin">4. </div><div class="csl-right-inline">Малютин О.С. Расчет требуемого количества и размещения территориальных подразделений пожарной охраны с учетом требований действующего законодательства Российской Федерации // Актуальные проблемы пожарной безопасности: материалы XXXV Международной научно-практической конференции, Москва, 31 мая 2023 года. Москва: ВНИИПО МЧС России, 2023.</div>
+</div>
+<div id="ref-malyutin_mnogokriter_2024" class="csl-entry" role="listitem">
+<div class="csl-left-margin">5. </div><div class="csl-right-inline">Малютин О.С., Хабибулин Р.Ш. Многокритериальная оптимизация размещения пожарно-спасательных подразделений с использованием генетического алгоритма // Гибридные и синергетические интеллектуальные системы: сборник статей по материалам научной VII Всероссийской Поспеловской конференции, Калининград, 03–07 июня 2024 года. Калининград, Санкт-Петербург: Русская христианская гуманитарная академия им. Ф.М. Достоевского, 2024. С. 287–293.</div>
+</div>
+<div id="ref-malyutin_modulnyi_2024" class="csl-entry" role="listitem">
+<div class="csl-left-margin">6. </div><div class="csl-right-inline">Малютин О.С., Хабибулин Р.Ш. Модульный подход к гибридизации эвристических алгоритмов пространственной оптимизации размещения пожарных подразделений // Нейроинформатика, её приложения и анализ данных: материалы XXXII Всероссийского семинара, 27 сентября 2024 года. Красноярск: Институт вычислительного моделирования СО РАН, 2024. С. 60–69.</div>
+</div>
+<div id="ref-malyutin_sutochnye_2023" class="csl-entry" role="listitem">
+<div class="csl-left-margin">7. </div><div class="csl-right-inline">Малютин О.С., Хабибулин Р.Ш. Анализ суточного изменения скоростей движения пожарных автомобилей для определения мест оптимального размещения подразделений ГПС // Академия Государственной противопожарной службы МЧС России: Теория. Инновации. Практика: материалы научно-практической конференции с международным участием, посвященной 90-летию со дня образования Академии ГПС МЧС России, Москва, 19 октября 2023 года. В 5-ти частях. Москва: Академия Государственной противопожарной службы, 2023. С. 52–60.</div>
+</div>
+<div id="ref-malyutin_ga_2024" class="csl-entry" role="listitem">
+<div class="csl-left-margin">8. </div><div class="csl-right-inline">Малютин О.С., Хабибулин Р.Ш. Применение генетического алгоритма для подбора параметров модели определения времени прибытия пожарных подразделений // Интегрированные модели и мягкие вычисления в искусственном интеллекте (ИММВ-2024): сборник научных трудов XII Международной научно-практической конференции, Коломна, 14–17 мая 2024 года. В 2-х томах. Смоленск: Универсум, 2024. С. 380–389.</div>
+</div>
+<div id="ref-MalHab_speedsML_2023" class="csl-entry" role="listitem">
+<div class="csl-left-margin">9. </div><div class="csl-right-inline">Малютин О.С., Хабибулин Р.Ш. Анализ скорости движения пожарных автомобилей в зависимости от назначения дорог с использованием машинного обучения // Сборник материалов ежегодной международной научно-технической конференции "Системы безопасности", 30 ноября 2023 года. Москва, 2023. С. 44–50.</div>
+</div>
 <div id="ref-boeing_osmnx_2017" class="csl-entry" role="listitem">
-<div class="csl-left-margin">1. </div><div class="csl-right-inline">Boeing G. <a href="https://doi.org/10.1016/j.compenvurbsys.2017.05.004"><span>OSMnx</span>: New methods for acquiring, constructing, analyzing, and visualizing complex street networks</a> // Computers, Environment and Urban Systems. 2017. Т. 65. С. 126–139.</div>
+<div class="csl-left-margin">10. </div><div class="csl-right-inline">Boeing G. <a href="https://doi.org/10.1016/j.compenvurbsys.2017.05.004"><span>OSMnx</span>: New methods for acquiring, constructing, analyzing, and visualizing complex street networks</a> // Computers, Environment and Urban Systems. 2017. Т. 65. С. 126–139.</div>
+</div>
+<div id="ref-boeing_resilient_2024" class="csl-entry" role="listitem">
+<div class="csl-left-margin">11. </div><div class="csl-right-inline">Boeing G., Ha J. <a href="https://doi.org/10.1016/j.tra.2024.104016">Resilient by design: <span>Simulating</span> street network disruptions across every urban area in the world</a> // Transportation Research Part A: Policy and Practice. 2024. Т. 182. С. 104–116.</div>
 </div>
 </div>
+</section>
 </section>
 
 </main> <!-- /main -->
@@ -496,13 +536,14 @@ div.csl-indent {
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

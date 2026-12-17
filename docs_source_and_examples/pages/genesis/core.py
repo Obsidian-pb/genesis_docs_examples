@@ -113,10 +113,7 @@ class BestPointsBase:
     '''
     Базовый класс алгоритма расчета оптимальной точки
     '''
-    def __init__(self, 
-                 state_function: StateBase, 
-                 metric_function: MetricBase, 
-                 **kwargs) -> None:
+    def __init__(self, state_function: StateBase, metric_function: MetricBase,  **kwargs) -> None:
         '''
         `state_function`: StateBase
             функция расчета состояния окружения
@@ -135,11 +132,11 @@ class BestPointsBase:
         '''
         # Аргументы
         `env` (`среда`): abstract
-            Данные среды используемые для проведения расчетов.
+            данные среды используемые для проведения расчетов.
             Граф, растр или иное представление пространства, в том числе композитное.
 
         `area` (`область оценки`): abstract = None
-            Область для которой происходит оценивание метрики.
+            область для которой происходит оценивание метрики.
             ни какие точки являющиеся частью среды `env`, но расположенные
             вне `area` учтены при оценке метрики не будут.
         `start_point`: int

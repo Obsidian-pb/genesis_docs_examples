@@ -2,18 +2,24 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.29">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="description" content="Документация библиотеки genesis">
 
-<title>12&nbsp; Проведение расчетов для нескольких населенных пунктов – genesis docs</title>
+<title>12&nbsp; Проведение расчётов для нескольких населённых пунктов – genesis docs</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -59,7 +65,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </style>
 
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js" integrity="sha512-bLT0Qm9VnAYZDflyKcBaQ2gg0hSYNQrJ8RilYldYQ1FxQYoCLtUjuuRuZo+fjqhx/qtq/1itJ0C2ejDxltZVFg==" crossorigin="anonymous"></script><script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js" integrity="sha384-ZvpUoO/+PpLXR1lu4jmpXWu80pZlYUAfxl5NsBMWOEPSjUn/6Z/hRTt8+pR6L4N2" crossorigin="anonymous"></script><script src="../site_libs/quarto-nav/quarto-nav.js"></script>
 <script src="../site_libs/quarto-nav/headroom.min.js"></script>
 <script src="../site_libs/clipboard/clipboard.min.js"></script>
 <script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
@@ -74,10 +80,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-0815c480559380816a4d1ea211a47e91.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c27fdc8e5b00b532d2d5a75ada188648.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f07248834697d125d844cdaf4174b45d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -108,7 +114,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-diagram/mermaid.min.js"></script>
 <script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
 <link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js" integrity="sha512-c3Nl8+7g4LMSTdrm621y7kf9v3SDPnhxLNhcjFJbKECVnmZHTdo+IRO05sNLTH/D3vA6u1X32ehoLC7WFVdheg==" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/requirejs@2.3.6/require.min.js" integrity="sha384-c9c+LnTbwQ3aujuU7ULEPVvgLs+Fn6fJUvIGTsuu1ZcCf11fiEubah0ttpca4ntM sha384-6V1/AdqZRWk1KAlWbKBlGhN7VG4iE/yAZcO6NZPMF8od0vukrvr0tg4qY6NSrItx" crossorigin="anonymous"></script>
 
 <script type="application/javascript">define('jquery', [],function() {return window.jQuery;})</script>
 
@@ -124,7 +130,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../300_for_users.html">Для пользователей</a></li><li class="breadcrumb-item"><a href="../pages/360_lscp_package.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчетов для нескольких населенных пунктов</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../300_for_users.html">Для пользователей</a></li><li class="breadcrumb-item"><a href="../pages/360_lscp_package.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчётов для нескольких населённых пунктов</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Поиск" onclick="window.quartoOpenSearch();">
@@ -275,7 +281,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/360_lscp_package.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчетов для нескольких населенных пунктов</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчётов для нескольких населённых пунктов</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -289,7 +295,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="../400_for_developers.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Для Разработчиков</span></a>
+ <span class="menu-text">Для разработчиков</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -328,7 +334,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/465_tools.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки используемые в расчетах</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки, используемые в расчётах</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -366,13 +372,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/900_references.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Ссылки</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../999_discussion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Обсуждение (закрытая часть)</span></a>
+ <span class="menu-text">Литературные источники</span></a>
   </div>
 </li>
     </ul>
@@ -387,8 +387,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <ul>
   <li><a href="#подключение-требуемых-библиотек" id="toc-подключение-требуемых-библиотек" class="nav-link active" data-scroll-target="#подключение-требуемых-библиотек"><span class="header-section-number">12.1</span> Подключение требуемых библиотек</a></li>
   <li><a href="#загрузка-исходных-данных" id="toc-загрузка-исходных-данных" class="nav-link" data-scroll-target="#загрузка-исходных-данных"><span class="header-section-number">12.2</span> Загрузка исходных данных</a></li>
-  <li><a href="#расчет-городов" id="toc-расчет-городов" class="nav-link" data-scroll-target="#расчет-городов"><span class="header-section-number">12.3</span> Расчет городов</a></li>
-  <li><a href="#расчет-для-региона-в-целом" id="toc-расчет-для-региона-в-целом" class="nav-link" data-scroll-target="#расчет-для-региона-в-целом"><span class="header-section-number">12.4</span> Расчет для региона в целом</a>
+  <li><a href="#расчёт-городов" id="toc-расчёт-городов" class="nav-link" data-scroll-target="#расчёт-городов"><span class="header-section-number">12.3</span> Расчёт городов</a></li>
+  <li><a href="#расчёт-для-региона-в-целом" id="toc-расчёт-для-региона-в-целом" class="nav-link" data-scroll-target="#расчёт-для-региона-в-целом"><span class="header-section-number">12.4</span> Расчёт для региона в целом</a>
   <ul>
   <li><a href="#подготовка-исходных-данных" id="toc-подготовка-исходных-данных" class="nav-link" data-scroll-target="#подготовка-исходных-данных">Подготовка исходных данных</a></li>
   <li><a href="#дополнительная-проверка-отбросом" id="toc-дополнительная-проверка-отбросом" class="nav-link" data-scroll-target="#дополнительная-проверка-отбросом">Дополнительная проверка отбросом</a></li>
@@ -399,9 +399,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../300_for_users.html">Для пользователей</a></li><li class="breadcrumb-item"><a href="../pages/360_lscp_package.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчетов для нескольких населенных пунктов</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../300_for_users.html">Для пользователей</a></li><li class="breadcrumb-item"><a href="../pages/360_lscp_package.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчётов для нескольких населённых пунктов</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчетов для нескольких населенных пунктов</span></h1>
+<h1 class="title"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчётов для нескольких населённых пунктов</span></h1>
 </div>
 
 
@@ -418,9 +418,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>Зачастую перед пользователем встает задача одновременного (пакетного) проведения расчета нескольких населенных пунктов, которые могут также быть соотнесены друг с другом.</p>
-<p>Наиболее часто подобная задача встает перед пользователем в случае, если необходимо провести расчет требуемого количества подразделений для некоторого крупного региона включающего ряд населенных пунктов или административных единиц.</p>
-<p>Рассмотрим пример подобного расчета.</p>
+<p>Зачастую перед пользователем встаёт задача одновременного (пакетного) проведения расчёта нескольких населённых пунктов, которые могут также быть соотнесены друг с другом.</p>
+<p>Наиболее часто подобная задача встаёт перед пользователем в случае, если необходимо провести расчёт требуемого количества подразделений для некоторого крупного региона, включающего ряд населённых пунктов или административных единиц.</p>
+<p>Рассмотрим пример подобного расчёта.</p>
 <div class="cell" data-layout-align="default">
 <div class="cell-output-display">
 <div>
@@ -431,13 +431,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   subgraph main_data_load[Загрузка данных]
     direction LR
 
-    load_units["ПСЧ"]
+    load_units["ППО"]
 
     load_all_gds["ГДС
       региона"]
 
     load_city_bounds["Границы
-      населенных
+      населённых
       пунктов"]
 
     load_city_points["Точки
@@ -446,7 +446,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   end
 
 
-  subgraph city_calc[Расчет городов]
+  subgraph city_calc[Расчёт городов]
     direction TB
 
     cily_algs("Настройка
@@ -460,15 +460,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     load_city_data("Загрузка данных
       в городе
       ---
-      ГДС, ПСЧ, здания, ...")
+      ГДС, ППО, здания, ...")
 
-    city_calc_cur("Расчет
+    city_calc_cur("Расчёт
       размещения
       для
       города")
 
     city_result["Размещение
-    ПСЧ
+    ППО
     в городе"]
 
     city_analize("Анализ")
@@ -487,10 +487,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 
-  units_temp_1["ПСЧ
+  units_temp_1["ППО
     в городах"]
 
-  subgraph region_calc[Расчет региона]
+  subgraph region_calc[Расчёт региона]
     direction TB
 
     region_algs("Настройка
@@ -498,7 +498,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       для
       региона")
 
-    region_calc_cur("Расчет
+    region_calc_cur("Расчёт
       размещения
       для
       региона")
@@ -512,7 +512,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   units_temp_1 --&gt; region_calc
 
   main_result["Результат
-    Размещение ПСЧ
+    Размещение ППО
     в городах и сельской местности"]
 
   region_calc --&gt; main_result
@@ -526,11 +526,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<p>В данном примере будут использованы данные выгружаемые из OSM непосредственно в ходе расчета. см. раздел <strong>Основные сведения о OSMnx</strong>.</p>
+<p>В данном примере будут использованы данные, выгружаемые из OSM непосредственно в ходе расчёта. См. раздел <strong>Основные сведения о OSMnx</strong>.</p>
 <section id="подключение-требуемых-библиотек" class="level2" data-number="12.1">
 <h2 data-number="12.1" class="anchored" data-anchor-id="подключение-требуемых-библиотек"><span class="header-section-number">12.1</span> Подключение требуемых библиотек</h2>
 <div id="7afdd643" class="cell" data-execution_count="1">
-<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> osmnx <span class="im">as</span> ox</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> geopandas <span class="im">as</span> gpd</span>
@@ -547,7 +547,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>      <span class="st">'</span><span class="ch">\n</span><span class="st">GeoPandas:'</span>, gpd.__version__,</span>
 <span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>      <span class="st">'</span><span class="ch">\n</span><span class="st">Pandas:'</span>, pd.__version__,</span>
 <span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>      <span class="st">'</span><span class="ch">\n</span><span class="st">genesis:'</span>, genesis.__version__,</span>
-<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>      )</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>      )</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>OSMnx: 2.0.1 
 GeoPandas: 1.0.1 
@@ -560,7 +560,7 @@ genesis: 0.1.036</code></pre>
 <h2 data-number="12.2" class="anchored" data-anchor-id="загрузка-исходных-данных"><span class="header-section-number">12.2</span> Загрузка исходных данных</h2>
 <p>Загрузка ГДС</p>
 <div id="5cd8c49d" class="cell" data-execution_count="2">
-<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> graphs.speeds <span class="im">import</span> set_graph_travel_times, kmh_to_mm</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> graphs.speeds <span class="im">import</span> set_graph_travel_times, kmh_to_mm</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> fire_units.settings <span class="im">import</span> DEFAULT_SPEEDS</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> ox.graph_from_xml(<span class="st">'data/kemerovo/Kemerovo OblastKuzbass.osm'</span>, simplify<span class="op">=</span><span class="va">False</span>)</span>
@@ -572,12 +572,12 @@ genesis: 0.1.036</code></pre>
 <span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>    morph_function <span class="op">=</span> kmh_to_mm)</span>
 <span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a><span class="co">## Упрощение графа (уменьшение количества узлов)</span></span>
-<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> ox.simplification.simplify_graph(G)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> ox.simplification.simplify_graph(G)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>Загрузка границ региона</p>
 <div id="299ffb91" class="cell" data-execution_count="3">
-<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>borders <span class="op">=</span> ox.geocode_to_gdf(<span class="st">'Кемеровская область, Россия'</span>)</span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>borders.plot()</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>borders <span class="op">=</span> ox.geocode_to_gdf(<span class="st">'Кемеровская область, Россия'</span>)</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>borders.plot()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
@@ -586,9 +586,9 @@ genesis: 0.1.036</code></pre>
 </div>
 </div>
 </div>
-<p>Загрузка точек населенных пунктов</p>
+<p>Загрузка точек населённых пунктов</p>
 <div id="5e5340ec" class="cell" data-execution_count="4">
-<div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Тег OSM для зданий</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Тег OSM для зданий</span></span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>tags <span class="op">=</span> {</span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>    <span class="st">'place'</span>: [<span class="st">'city'</span>, <span class="st">'town'</span>, <span class="st">'village'</span>],  <span class="co">#, 'hamlet', 'locality'],</span></span>
 <span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>    }</span>
@@ -616,7 +616,7 @@ genesis: 0.1.036</code></pre>
 <span id="cb5-26"><a href="#cb5-26" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb5-27"><a href="#cb5-27" aria-hidden="true" tabindex="-1"></a><span class="co"># Печать результатов</span></span>
 <span id="cb5-28"><a href="#cb5-28" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Населенных пунктов:'</span>, <span class="bu">len</span>(settlements_points))</span>
-<span id="cb5-29"><a href="#cb5-29" aria-hidden="true" tabindex="-1"></a>settlements_points.head()</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb5-29"><a href="#cb5-29" aria-hidden="true" tabindex="-1"></a>settlements_points.head()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stderr">
 <pre><code>C:\Users\obsid\AppData\Roaming\Python\Python312\site-packages\osmnx\_overpass.py:267: UserWarning: This area is 46 times your configured Overpass max query area size. It will automatically be divided up into multiple sub-queries accordingly. This may take a long time.
   multi_poly_proj = utils_geo._consolidate_subdivide_geometry(poly_proj)</code></pre>
@@ -628,7 +628,7 @@ genesis: 0.1.036</code></pre>
 <div>
 
 
-<table class="dataframe caption-top table table-sm table-striped small" data-quarto-postprocess="true" data-border="1">
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
 <thead>
 <tr class="header">
 <th data-quarto-table-cell-role="th"></th>
@@ -645,31 +645,31 @@ genesis: 0.1.036</code></pre>
 </thead>
 <tbody>
 <tr class="odd">
-<td data-quarto-table-cell-role="th">27505477</td>
+<th data-quarto-table-cell-role="th">27505477</th>
 <td>Новокузнецк</td>
 <td>city</td>
 <td>POINT (87.13585 53.75759)</td>
 </tr>
 <tr class="even">
-<td data-quarto-table-cell-role="th">178926370</td>
+<th data-quarto-table-cell-role="th">178926370</th>
 <td>Тайга</td>
 <td>town</td>
 <td>POINT (85.63132 56.06507)</td>
 </tr>
 <tr class="odd">
-<td data-quarto-table-cell-role="th">191779212</td>
+<th data-quarto-table-cell-role="th">191779212</th>
 <td>Прокопьевск</td>
 <td>city</td>
 <td>POINT (86.74921 53.88791)</td>
 </tr>
 <tr class="even">
-<td data-quarto-table-cell-role="th">191908717</td>
+<th data-quarto-table-cell-role="th">191908717</th>
 <td>Киселёвск</td>
 <td>town</td>
 <td>POINT (86.63548 54.00499)</td>
 </tr>
 <tr class="odd">
-<td data-quarto-table-cell-role="th">191908717</td>
+<th data-quarto-table-cell-role="th">191908717</th>
 <td>Киселёвск</td>
 <td>town</td>
 <td>POINT (86.63548 54.00499)</td>
@@ -682,7 +682,7 @@ genesis: 0.1.036</code></pre>
 </div>
 <p>Загрузка пожарных подразделений</p>
 <div id="82a67a5d" class="cell" data-execution_count="5">
-<div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Тег OSM для зданий</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Тег OSM для зданий</span></span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>tags <span class="op">=</span> {<span class="st">'amenity'</span>: <span class="st">'fire_station'</span>}</span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Словарь полей, которые следует оставить в наборе. Если не использовать, будут сохранены излишние данные</span></span>
@@ -711,7 +711,7 @@ genesis: 0.1.036</code></pre>
 <span id="cb8-27"><a href="#cb8-27" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-28"><a href="#cb8-28" aria-hidden="true" tabindex="-1"></a><span class="co"># Печать результатов</span></span>
 <span id="cb8-29"><a href="#cb8-29" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Подразделений:'</span>, <span class="bu">len</span>(units))</span>
-<span id="cb8-30"><a href="#cb8-30" aria-hidden="true" tabindex="-1"></a>units.head()</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb8-30"><a href="#cb8-30" aria-hidden="true" tabindex="-1"></a>units.head()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stderr">
 <pre><code>C:\Users\obsid\AppData\Roaming\Python\Python312\site-packages\osmnx\_overpass.py:267: UserWarning: This area is 46 times your configured Overpass max query area size. It will automatically be divided up into multiple sub-queries accordingly. This may take a long time.
   multi_poly_proj = utils_geo._consolidate_subdivide_geometry(poly_proj)</code></pre>
@@ -728,7 +728,7 @@ genesis: 0.1.036</code></pre>
 <div>
 
 
-<table class="dataframe caption-top table table-sm table-striped small" data-quarto-postprocess="true" data-border="1">
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
 <thead>
 <tr class="header">
 <th data-quarto-table-cell-role="th"></th>
@@ -751,7 +751,7 @@ genesis: 0.1.036</code></pre>
 </thead>
 <tbody>
 <tr class="odd">
-<td data-quarto-table-cell-role="th">506074900</td>
+<th data-quarto-table-cell-role="th">506074900</th>
 <td>NaN</td>
 <td>сущ. 1</td>
 <td>NaN</td>
@@ -760,7 +760,7 @@ genesis: 0.1.036</code></pre>
 <td>NaN</td>
 </tr>
 <tr class="even">
-<td data-quarto-table-cell-role="th">1063560909</td>
+<th data-quarto-table-cell-role="th">1063560909</th>
 <td>NaN</td>
 <td>сущ. 2</td>
 <td>NaN</td>
@@ -769,7 +769,7 @@ genesis: 0.1.036</code></pre>
 <td>NaN</td>
 </tr>
 <tr class="odd">
-<td data-quarto-table-cell-role="th">1204141457</td>
+<th data-quarto-table-cell-role="th">1204141457</th>
 <td>NaN</td>
 <td>сущ. 3</td>
 <td>NaN</td>
@@ -778,7 +778,7 @@ genesis: 0.1.036</code></pre>
 <td>NaN</td>
 </tr>
 <tr class="even">
-<td data-quarto-table-cell-role="th">1304830390</td>
+<th data-quarto-table-cell-role="th">1304830390</th>
 <td>NaN</td>
 <td>сущ. 4</td>
 <td>NaN</td>
@@ -787,7 +787,7 @@ genesis: 0.1.036</code></pre>
 <td>NaN</td>
 </tr>
 <tr class="odd">
-<td data-quarto-table-cell-role="th">1399480141</td>
+<th data-quarto-table-cell-role="th">1399480141</th>
 <td>NaN</td>
 <td>сущ. 5</td>
 <td>NaN</td>
@@ -813,12 +813,12 @@ genesis: 0.1.036</code></pre>
 <div class="callout-body-container callout-body">
 <p>В данном случае данные о ПСЧ выгружаются из OSM. Такие данные редко имеют корректные названия подразделений. Поэтому названия присваиваются по порядку:</p>
 <pre><code>units['name'] = 'сущ. ' + pd.Series(range(1, len(units) + 1)).astype(str)</code></pre>
-<p>В реальных расчетах при работе с реальными данными, такая операция не требуется.</p>
+<p>В реальных расчётах такая операция не требуется.</p>
 </div>
 </div>
 <p>Загрузка границ крупных городов</p>
 <div id="a7f2dd54" class="cell" data-execution_count="6">
-<div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Список городов</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Список городов</span></span>
 <span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>city_list <span class="op">=</span> [</span>
 <span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Кемерово, Кемеровская область, Россия'</span>,</span>
 <span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>    <span class="st">'город Новокузнецк, Кемеровская область, Россия'</span>,</span>
@@ -828,12 +828,12 @@ genesis: 0.1.036</code></pre>
 <span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a><span class="co"># Геокодирование городов, для полуения границ</span></span>
 <span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a>cities <span class="op">=</span> ox.geocode_to_gdf(city_list)</span>
 <span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a>cities[<span class="st">'name'</span>] <span class="op">=</span> city_list</span>
-<span id="cb13-11"><a href="#cb13-11" aria-hidden="true" tabindex="-1"></a>cities</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb13-11"><a href="#cb13-11" aria-hidden="true" tabindex="-1"></a>cities</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display" data-execution_count="6">
 <div>
 
 
-<table class="dataframe caption-top table table-sm table-striped small" data-quarto-postprocess="true" data-border="1">
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
 <thead>
 <tr class="header">
 <th data-quarto-table-cell-role="th"></th>
@@ -858,7 +858,7 @@ genesis: 0.1.036</code></pre>
 </thead>
 <tbody>
 <tr class="odd">
-<td data-quarto-table-cell-role="th">0</td>
+<th data-quarto-table-cell-role="th">0</th>
 <td>POLYGON ((85.9095 55.31808, 85.90959 55.31797,...</td>
 <td>85.909499</td>
 <td>55.256576</td>
@@ -878,7 +878,7 @@ genesis: 0.1.036</code></pre>
 <td>Kemerovo, Kemerovsky Urban Okrug, Kemerovo Obl...</td>
 </tr>
 <tr class="even">
-<td data-quarto-table-cell-role="th">1</td>
+<th data-quarto-table-cell-role="th">1</th>
 <td>POLYGON ((86.85922 53.65112, 86.85939 53.65048...</td>
 <td>86.859219</td>
 <td>53.640326</td>
@@ -898,7 +898,7 @@ genesis: 0.1.036</code></pre>
 <td>Novokuznetsk, Novokuznetsky Urban Okrug, Kemer...</td>
 </tr>
 <tr class="odd">
-<td data-quarto-table-cell-role="th">2</td>
+<th data-quarto-table-cell-role="th">2</th>
 <td>POLYGON ((86.12103 54.70258, 86.13238 54.69554...</td>
 <td>86.121032</td>
 <td>54.614967</td>
@@ -933,17 +933,17 @@ genesis: 0.1.036</code></pre>
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>В данном случае здания будут выгружаться для каждого города в цикле расчета.</p>
+<p>В данном случае здания будут выгружаться для каждого города в цикле расчёта.</p>
 </div>
 </div>
 <p>Печать карты исходных данных</p>
 <div id="15b1d30a" class="cell" data-execution_count="7">
-<div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">8</span>,<span class="dv">8</span>))</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">8</span>,<span class="dv">8</span>))</span>
 <span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>borders.plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'#fcfcd9'</span>, edgecolor<span class="op">=</span><span class="st">'black'</span>)</span>
 <span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>cities.plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'gray'</span>)</span>
 <span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>units.plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'r'</span>, markersize<span class="op">=</span><span class="dv">1</span>)</span>
 <span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>ax.set_axis_off()</span>
-<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
@@ -953,11 +953,11 @@ genesis: 0.1.036</code></pre>
 </div>
 </div>
 </section>
-<section id="расчет-городов" class="level2" data-number="12.3">
-<h2 data-number="12.3" class="anchored" data-anchor-id="расчет-городов"><span class="header-section-number">12.3</span> Расчет городов</h2>
-<p>Перебираем все интересующие нас города и проводим для каждого из них расчет. Используется алгоритм ADD, поэтому в данном случае алгоритм будет собираться и инициироваться отдельно для каждого города, поскольку для каждого из них требуется проводить расчет матрицы прибытия.</p>
+<section id="расчёт-городов" class="level2" data-number="12.3">
+<h2 data-number="12.3" class="anchored" data-anchor-id="расчёт-городов"><span class="header-section-number">12.3</span> Расчёт городов</h2>
+<p>Перебираем все интересующие нас города и проводим для каждого из них расчёт. Используется алгоритм ADD, поэтому в данном случае алгоритм будет собираться и инициализироваться отдельно для каждого города, поскольку для каждого из них требуется проводить расчёт матрицы прибытия.</p>
 <div id="e3f4e11b" class="cell" data-execution_count="8">
-<div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> fire_units.settings <span class="im">import</span> BUILDING_FIELDS</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> fire_units.settings <span class="im">import</span> BUILDING_FIELDS</span>
 <span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.states <span class="im">import</span> FirstArrivalUnitState, get_atm</span>
 <span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> fire_units.metrics <span class="im">import</span> CoverIndexBuilding</span>
 <span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.lscp <span class="im">import</span> LSCP_ADD</span>
@@ -970,7 +970,7 @@ genesis: 0.1.036</code></pre>
 <span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a>tags <span class="op">=</span> {<span class="st">'building'</span>: <span class="va">True</span>}</span>
 <span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a><span class="co"># Словарь полей, которые следует оставить в наборе. Если не использовать, будут сохранены излишние данные</span></span>
 <span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a>fields <span class="op">=</span> BUILDING_FIELDS</span>
-<span id="cb15-14"><a href="#cb15-14" aria-hidden="true" tabindex="-1"></a><span class="co"># Количество зданий которые будут учтены при расчет в каждом городе</span></span>
+<span id="cb15-14"><a href="#cb15-14" aria-hidden="true" tabindex="-1"></a><span class="co"># Количество зданий, которые будут учтены при расчёте в каждом городе</span></span>
 <span id="cb15-15"><a href="#cb15-15" aria-hidden="true" tabindex="-1"></a>sample_size <span class="op">=</span> <span class="dv">2000</span></span>
 <span id="cb15-16"><a href="#cb15-16" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb15-17"><a href="#cb15-17" aria-hidden="true" tabindex="-1"></a><span class="co"># Набор данных о узлах ГДС региона</span></span>
@@ -988,7 +988,7 @@ genesis: 0.1.036</code></pre>
 <span id="cb15-29"><a href="#cb15-29" aria-hidden="true" tabindex="-1"></a>new_units <span class="op">=</span> {}</span>
 <span id="cb15-30"><a href="#cb15-30" aria-hidden="true" tabindex="-1"></a><span class="co"># Цикл перебора всех городов</span></span>
 <span id="cb15-31"><a href="#cb15-31" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> <span class="bu">id</span>, city <span class="kw">in</span> cities.iterrows():</span>
-<span id="cb15-32"><a href="#cb15-32" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">'Расчет для города:'</span>, city[<span class="st">'name'</span>])</span>
+<span id="cb15-32"><a href="#cb15-32" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">'Расчёт для города:'</span>, city[<span class="st">'name'</span>])</span>
 <span id="cb15-33"><a href="#cb15-33" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb15-34"><a href="#cb15-34" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Получение границ города</span></span>
 <span id="cb15-35"><a href="#cb15-35" aria-hidden="true" tabindex="-1"></a>    city_boundary <span class="op">=</span> city[<span class="st">'geometry'</span>]</span>
@@ -1039,7 +1039,7 @@ genesis: 0.1.036</code></pre>
 <span id="cb15-80"><a href="#cb15-80" aria-hidden="true" tabindex="-1"></a>    units_dict <span class="op">=</span> {k:v <span class="cf">for</span> k,v <span class="kw">in</span> <span class="bu">zip</span>(city_units[<span class="st">'node'</span>], city_units[<span class="st">'name'</span>])}</span>
 <span id="cb15-81"><a href="#cb15-81" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb15-82"><a href="#cb15-82" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-83"><a href="#cb15-83" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Расчет матрицы прибытия</span></span>
+<span id="cb15-83"><a href="#cb15-83" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Расчёт матрицы прибытия</span></span>
 <span id="cb15-84"><a href="#cb15-84" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Определяем количество зданий которые будут рассчитаны</span></span>
 <span id="cb15-85"><a href="#cb15-85" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="bu">len</span>(buildings) <span class="op">&lt;=</span> sample_size:</span>
 <span id="cb15-86"><a href="#cb15-86" aria-hidden="true" tabindex="-1"></a>        data_sample <span class="op">=</span> buildings</span>
@@ -1078,7 +1078,7 @@ genesis: 0.1.036</code></pre>
 <span id="cb15-119"><a href="#cb15-119" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb15-120"><a href="#cb15-120" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb15-121"><a href="#cb15-121" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-122"><a href="#cb15-122" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Расчет:</span></span>
+<span id="cb15-122"><a href="#cb15-122" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Расчёт:</span></span>
 <span id="cb15-123"><a href="#cb15-123" aria-hidden="true" tabindex="-1"></a>    best_nodes, best_metric <span class="op">=</span> add(</span>
 <span id="cb15-124"><a href="#cb15-124" aria-hidden="true" tabindex="-1"></a>        env          <span class="op">=</span> G,</span>
 <span id="cb15-125"><a href="#cb15-125" aria-hidden="true" tabindex="-1"></a>        static_nodes <span class="op">=</span> units_dict,</span>
@@ -1097,9 +1097,9 @@ genesis: 0.1.036</code></pre>
 <span id="cb15-138"><a href="#cb15-138" aria-hidden="true" tabindex="-1"></a><span class="co"># Обработка результатов</span></span>
 <span id="cb15-139"><a href="#cb15-139" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'&gt;&gt;&gt; Количество подразделений необходимых к созданию в городах:'</span>, <span class="bu">len</span>(new_units))</span>
 <span id="cb15-140"><a href="#cb15-140" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'='</span><span class="op">*</span><span class="dv">80</span>)</span>
-<span id="cb15-141"><a href="#cb15-141" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">' '</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb15-141"><a href="#cb15-141" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">' '</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>Расчет для города: Кемерово, Кемеровская область, Россия
+<pre><code>Расчёт для города: Кемерово, Кемеровская область, Россия
 Подразделений в городе: 11
 Зданий: 37530
 Граф 18174 44431
@@ -1107,7 +1107,7 @@ genesis: 0.1.036</code></pre>
 Количество подразделений необходимых к созданию: 4
 ================================================================================
  
-Расчет для города: город Новокузнецк, Кемеровская область, Россия
+Расчёт для города: город Новокузнецк, Кемеровская область, Россия
 Подразделений в городе: 4
 Зданий: 24860
 Граф 13308 33278
@@ -1115,7 +1115,7 @@ genesis: 0.1.036</code></pre>
 Количество подразделений необходимых к созданию: 10
 ================================================================================
  
-Расчет для города: Ленинск-Кузнецкий, Кемеровская область, Россия
+Расчёт для города: Ленинск-Кузнецкий, Кемеровская область, Россия
 Подразделений в городе: 1
 Зданий: 15068
 Граф 3377 9147
@@ -1129,12 +1129,12 @@ genesis: 0.1.036</code></pre>
 </div>
 </div>
 </section>
-<section id="расчет-для-региона-в-целом" class="level2" data-number="12.4">
-<h2 data-number="12.4" class="anchored" data-anchor-id="расчет-для-региона-в-целом"><span class="header-section-number">12.4</span> Расчет для региона в целом</h2>
+<section id="расчёт-для-региона-в-целом" class="level2" data-number="12.4">
+<h2 data-number="12.4" class="anchored" data-anchor-id="расчёт-для-региона-в-целом"><span class="header-section-number">12.4</span> Расчёт для региона в целом</h2>
 <section id="подготовка-исходных-данных" class="level3">
 <h3 class="anchored" data-anchor-id="подготовка-исходных-данных">Подготовка исходных данных</h3>
 <div id="9afca5e8" class="cell" data-execution_count="9">
-<div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Подготовка данных подразделений</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Подготовка данных подразделений</span></span>
 <span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a><span class="co">## Сопоставление пожарных подразделений с ближайшими узлами ГДС</span></span>
 <span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>centroids <span class="op">=</span> ox.projection.project_gdf(units).geometry.centroid</span>
 <span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a>units[<span class="st">'node'</span>] <span class="op">=</span> ox.distance.nearest_nodes(ox.project_graph(G), centroids.x, centroids.y)</span>
@@ -1145,18 +1145,18 @@ genesis: 0.1.036</code></pre>
 <span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a><span class="co">## Объединяем словари имеющихся подразделений и дополнительных для защиты городов</span></span>
 <span id="cb17-10"><a href="#cb17-10" aria-hidden="true" tabindex="-1"></a>existed_and_new_units_dict <span class="op">=</span> {<span class="op">**</span>existed_units_dict, <span class="op">**</span>new_units}</span>
 <span id="cb17-11"><a href="#cb17-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb17-12"><a href="#cb17-12" aria-hidden="true" tabindex="-1"></a><span class="co"># Подготовка данных о точках населенных пунктов</span></span>
-<span id="cb17-13"><a href="#cb17-13" aria-hidden="true" tabindex="-1"></a><span class="co">## Сопоставление населенных пунктов с ближайшими узлами ГДС</span></span>
+<span id="cb17-12"><a href="#cb17-12" aria-hidden="true" tabindex="-1"></a><span class="co"># Подготовка данных о точках населённых пунктов</span></span>
+<span id="cb17-13"><a href="#cb17-13" aria-hidden="true" tabindex="-1"></a><span class="co">## Сопоставление населённых пунктов с ближайшими узлами ГДС</span></span>
 <span id="cb17-14"><a href="#cb17-14" aria-hidden="true" tabindex="-1"></a>centroids <span class="op">=</span> ox.projection.project_gdf(settlements_points).geometry</span>
-<span id="cb17-15"><a href="#cb17-15" aria-hidden="true" tabindex="-1"></a>settlements_points[<span class="st">'node'</span>] <span class="op">=</span> ox.distance.nearest_nodes(ox.project_graph(G), centroids.x, centroids.y)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb17-15"><a href="#cb17-15" aria-hidden="true" tabindex="-1"></a>settlements_points[<span class="st">'node'</span>] <span class="op">=</span> ox.distance.nearest_nodes(ox.project_graph(G), centroids.x, centroids.y)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p>Расчет матрицы прибытия в населенные пункты</p>
+<p>Расчёт матрицы прибытия в населённые пункты</p>
 <div id="380864c5" class="cell" data-execution_count="10">
-<div class="sourceCode cell-code" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Сет узлов в которых возможно размещение пожарных подразделений (населенные пункты + имеющиеся подразделения)</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Сеть узлов, в которых возможно размещение пожарных подразделений (населённые пункты + имеющиеся подразделения)</span></span>
 <span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>targets <span class="op">=</span> <span class="bu">set</span>(<span class="bu">list</span>(existed_and_new_units_dict.keys()) <span class="op">+</span> <span class="bu">list</span>(settlements_points[<span class="st">'node'</span>]))</span>
-<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f'Расчет для </span><span class="sc">{</span><span class="bu">len</span>(settlements_points)<span class="sc">}</span><span class="ss"> населенных пунктов и </span><span class="sc">{</span><span class="bu">len</span>(targets)<span class="sc">}</span><span class="ss"> точек размещения'</span>)</span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f'Расчёт для </span><span class="sc">{</span><span class="bu">len</span>(settlements_points)<span class="sc">}</span><span class="ss"> населённых пунктов и </span><span class="sc">{</span><span class="bu">len</span>(targets)<span class="sc">}</span><span class="ss"> точек размещения'</span>)</span>
 <span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчет матрицы</span></span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчёт матрицы</span></span>
 <span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a>matrix <span class="op">=</span> get_atm(G,</span>
 <span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a>                 data       <span class="op">=</span> settlements_points,</span>
 <span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a>                 cutoff     <span class="op">=</span> <span class="dv">20</span>,</span>
@@ -1167,22 +1167,22 @@ genesis: 0.1.036</code></pre>
 <span id="cb18-13"><a href="#cb18-13" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb18-14"><a href="#cb18-14" aria-hidden="true" tabindex="-1"></a><span class="co"># Дополнительная проверка вхождения узла подразделений в матрицу</span></span>
 <span id="cb18-15"><a href="#cb18-15" aria-hidden="true" tabindex="-1"></a><span class="co"># В отдельных случаях подразделения могут оказаться расположены так, что ни в один</span></span>
-<span id="cb18-16"><a href="#cb18-16" aria-hidden="true" tabindex="-1"></a><span class="co"># населенный пункт они не будут успевать за время 10 или 20 минут. </span></span>
+<span id="cb18-16"><a href="#cb18-16" aria-hidden="true" tabindex="-1"></a><span class="co"># населённый пункт они не будут успевать за время 10 или 20 минут. </span></span>
 <span id="cb18-17"><a href="#cb18-17" aria-hidden="true" tabindex="-1"></a><span class="co"># (в результате ошибки)</span></span>
 <span id="cb18-18"><a href="#cb18-18" aria-hidden="true" tabindex="-1"></a><span class="co"># Поэтому требуется дополнительная проверка</span></span>
 <span id="cb18-19"><a href="#cb18-19" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Проверка подразделений'</span>, <span class="bu">len</span>(existed_and_new_units_dict), end<span class="op">=</span><span class="st">'-&gt;'</span>)</span>
 <span id="cb18-20"><a href="#cb18-20" aria-hidden="true" tabindex="-1"></a>existed_and_new_units_dict <span class="op">=</span> {k:v <span class="cf">for</span> k, v <span class="kw">in</span> existed_and_new_units_dict.items() <span class="cf">if</span> k <span class="kw">in</span> matrix.columns}</span>
-<span id="cb18-21"><a href="#cb18-21" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">len</span>(existed_and_new_units_dict))</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb18-21"><a href="#cb18-21" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">len</span>(existed_and_new_units_dict))</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>Расчет для 913 населенных пунктов и 846 точек размещения
+<pre><code>Расчёт для 913 населённых пунктов и 846 точек размещения
 |########################################| 100.0%
 Размер матрицы: (860, 840)
 Проверка подразделений 69-&gt;63</code></pre>
 </div>
 </div>
-<p>Определение количества и оптимальной дислокации ПСЧ с целью достижения <strong>ИП-20 = 95%</strong>, с учетом имеющихся подразделений.</p>
-<div id="39917cf7" class="cell" data-execution_count="11">
-<div class="sourceCode cell-code" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.lscp <span class="im">import</span> LSCP_ADD</span>
+<p>Определение количества и оптимальной дислокации ПСЧ с целью достижения <strong>ИП-20 = 95%</strong> с учётом имеющихся подразделений.</p>
+<div id="39917cf7" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.lscp <span class="im">import</span> LSCP_ADD</span>
 <span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.states <span class="im">import</span> FirstArrivalUnitState</span>
 <span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> fire_units.metrics <span class="im">import</span> CoverIndexBuilding</span>
 <span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a></span>
@@ -1195,7 +1195,7 @@ genesis: 0.1.036</code></pre>
 <span id="cb20-11"><a href="#cb20-11" aria-hidden="true" tabindex="-1"></a>metric <span class="op">=</span> CoverIndexBuilding(settlements_points, ip_val<span class="op">=</span><span class="dv">20</span>)</span>
 <span id="cb20-12"><a href="#cb20-12" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb20-13"><a href="#cb20-13" aria-hidden="true" tabindex="-1"></a><span class="co">## Функция остановки</span></span>
-<span id="cb20-14"><a href="#cb20-14" aria-hidden="true" tabindex="-1"></a>stop_case <span class="op">=</span> <span class="kw">lambda</span> value, <span class="op">**</span>kwargs: value <span class="op">&gt;=</span> <span class="dv">95</span>      <span class="co"># Расчет проводится для достижения ИП-20 = 95%</span></span>
+<span id="cb20-14"><a href="#cb20-14" aria-hidden="true" tabindex="-1"></a>stop_case <span class="op">=</span> <span class="kw">lambda</span> value, <span class="op">**</span>kwargs: value <span class="op">&gt;=</span> <span class="dv">95</span>      <span class="co"># Расчёт проводится для достижения ИП-20 = 95%</span></span>
 <span id="cb20-15"><a href="#cb20-15" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb20-16"><a href="#cb20-16" aria-hidden="true" tabindex="-1"></a><span class="co">## Функция выполняемая при добавлении новой ПСЧ</span></span>
 <span id="cb20-17"><a href="#cb20-17" aria-hidden="true" tabindex="-1"></a>after_mclp <span class="op">=</span> <span class="kw">lambda</span> best_metric, dynamic_nodes, <span class="op">**</span>kwargs: <span class="bu">print</span>(<span class="st">'Подразделений:'</span>, <span class="bu">len</span>(dynamic_nodes), <span class="st">' ИП-20:'</span>, best_metric, end<span class="op">=</span><span class="st">'</span><span class="ch">\r</span><span class="st">'</span>)</span>
@@ -1205,14 +1205,14 @@ genesis: 0.1.036</code></pre>
 <span id="cb20-21"><a href="#cb20-21" aria-hidden="true" tabindex="-1"></a>    state_function      <span class="op">=</span> state,</span>
 <span id="cb20-22"><a href="#cb20-22" aria-hidden="true" tabindex="-1"></a>    matrix              <span class="op">=</span> matrix,</span>
 <span id="cb20-23"><a href="#cb20-23" aria-hidden="true" tabindex="-1"></a>    metric_function     <span class="op">=</span> metric,</span>
-<span id="cb20-24"><a href="#cb20-24" aria-hidden="true" tabindex="-1"></a>    ip_value            <span class="op">=</span> <span class="dv">20</span>,               <span class="co"># ВАЖНО! Для ИП отличных от ИП-10, следует указывать явно!</span></span>
+<span id="cb20-24"><a href="#cb20-24" aria-hidden="true" tabindex="-1"></a>    ip_val              <span class="op">=</span> <span class="dv">20</span>,               <span class="co"># ВАЖНО! Для ИП отличных от ИП-10, следует указывать явно!</span></span>
 <span id="cb20-25"><a href="#cb20-25" aria-hidden="true" tabindex="-1"></a>    stop_case_function  <span class="op">=</span> stop_case,</span>
 <span id="cb20-26"><a href="#cb20-26" aria-hidden="true" tabindex="-1"></a>    after_mclp_function <span class="op">=</span> after_mclp,</span>
 <span id="cb20-27"><a href="#cb20-27" aria-hidden="true" tabindex="-1"></a>    names_pattern       <span class="op">=</span> <span class="st">'село </span><span class="sc">{}</span><span class="st">'</span>,        <span class="co"># Шаблон имен подразделений</span></span>
 <span id="cb20-28"><a href="#cb20-28" aria-hidden="true" tabindex="-1"></a>)</span>
 <span id="cb20-29"><a href="#cb20-29" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb20-30"><a href="#cb20-30" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-31"><a href="#cb20-31" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. Расчет BLP</span></span>
+<span id="cb20-31"><a href="#cb20-31" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. Расчёт BLP</span></span>
 <span id="cb20-32"><a href="#cb20-32" aria-hidden="true" tabindex="-1"></a>best_nodes, best_metric <span class="op">=</span> add(</span>
 <span id="cb20-33"><a href="#cb20-33" aria-hidden="true" tabindex="-1"></a>        env          <span class="op">=</span> G,</span>
 <span id="cb20-34"><a href="#cb20-34" aria-hidden="true" tabindex="-1"></a>        static_nodes <span class="op">=</span> existed_and_new_units_dict,</span>
@@ -1224,7 +1224,7 @@ genesis: 0.1.036</code></pre>
 <span id="cb20-40"><a href="#cb20-40" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'ИТОГ:'</span>, <span class="bu">len</span>(best_nodes), best_metric)</span>
 <span id="cb20-41"><a href="#cb20-41" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Имеется подразделений:'</span>, <span class="bu">len</span>(units),</span>
 <span id="cb20-42"><a href="#cb20-42" aria-hidden="true" tabindex="-1"></a>      <span class="st">'Требуется создать:'</span>, <span class="bu">len</span>(best_nodes),</span>
-<span id="cb20-43"><a href="#cb20-43" aria-hidden="true" tabindex="-1"></a>      <span class="st">'Всего:'</span>, <span class="bu">len</span>(units)<span class="op">+</span><span class="bu">len</span>(best_nodes))</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb20-43"><a href="#cb20-43" aria-hidden="true" tabindex="-1"></a>      <span class="st">'Всего:'</span>, <span class="bu">len</span>(units)<span class="op">+</span><span class="bu">len</span>(best_nodes))</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code> одразделений: 317  ИП-20: 95.071193866374594
 ИТОГ: 317 95.07119386637459
@@ -1232,7 +1232,7 @@ genesis: 0.1.036</code></pre>
 </div>
 </div>
 <div id="6cd06e15" class="cell" data-execution_count="12">
-<div class="sourceCode cell-code" id="cb22"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="co">## Печать карты</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="co">## Печать карты</span></span>
 <span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">12</span>,<span class="dv">12</span>))</span>
 <span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a>borders.plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'#fcfcd9'</span>, edgecolor<span class="op">=</span><span class="st">'black'</span>)</span>
 <span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a>g_nodes.loc[best_nodes.keys()].plot(ax<span class="op">=</span>ax, facecolors<span class="op">=</span><span class="st">'g'</span>, edgecolors<span class="op">=</span><span class="st">'k'</span>, markersize<span class="op">=</span><span class="dv">20</span>, label<span class="op">=</span><span class="st">'Новые село'</span>)</span>
@@ -1240,7 +1240,7 @@ genesis: 0.1.036</code></pre>
 <span id="cb22-6"><a href="#cb22-6" aria-hidden="true" tabindex="-1"></a>units.plot(ax<span class="op">=</span>ax, facecolors<span class="op">=</span><span class="st">'r'</span>, edgecolors<span class="op">=</span><span class="st">'k'</span>, markersize<span class="op">=</span><span class="dv">20</span>, label<span class="op">=</span><span class="st">'Сущуствующие'</span>)</span>
 <span id="cb22-7"><a href="#cb22-7" aria-hidden="true" tabindex="-1"></a>ax.set_axis_off()</span>
 <span id="cb22-8"><a href="#cb22-8" aria-hidden="true" tabindex="-1"></a>plt.legend()</span>
-<span id="cb22-9"><a href="#cb22-9" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb22-9"><a href="#cb22-9" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
@@ -1252,9 +1252,9 @@ genesis: 0.1.036</code></pre>
 </section>
 <section id="дополнительная-проверка-отбросом" class="level3">
 <h3 class="anchored" data-anchor-id="дополнительная-проверка-отбросом">Дополнительная проверка отбросом</h3>
-<p>Эвристические алгоритмы не предлагают точного решения - они лишь предлагают наилучшее из возможных к получению за ограниченное время. Поэтому зачастую предлагаемые решения могут содержать излишние подразделения. Для проверки и отброса таких рекомендаций используется функция <code>drop_trash_points</code>.</p>
+<p>Эвристические алгоритмы не предлагают точного решения — они лишь предлагают наилучшее из возможных к получению за ограниченное время. Поэтому зачастую предлагаемые решения могут содержать излишние подразделения. Для проверки и отброса таких рекомендаций используется функция <code>drop_trash_points</code>.</p>
 <div id="dae4e432" class="cell">
-<div class="sourceCode cell-code" id="cb23"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.lscp <span class="im">import</span> drop_trash_points</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.lscp <span class="im">import</span> drop_trash_points</span>
 <span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> stop_case(iteration, value, dynamic_nodes, <span class="op">**</span>kwargs):</span>
 <span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(iteration, <span class="st">':'</span>, value, <span class="bu">len</span>(dynamic_nodes), end<span class="op">=</span><span class="st">'</span><span class="ch">\r</span><span class="st">'</span>)</span>
@@ -1268,13 +1268,13 @@ genesis: 0.1.036</code></pre>
 <span id="cb23-12"><a href="#cb23-12" aria-hidden="true" tabindex="-1"></a>    dynamic_nodes      <span class="op">=</span> best_nodes,</span>
 <span id="cb23-13"><a href="#cb23-13" aria-hidden="true" tabindex="-1"></a>    static_nodes       <span class="op">=</span> existed_and_new_units_dict,</span>
 <span id="cb23-14"><a href="#cb23-14" aria-hidden="true" tabindex="-1"></a>    )</span>
-<span id="cb23-15"><a href="#cb23-15" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'После отброса ошибочных ПСЧ:'</span>, <span class="bu">len</span>(optimal_dynamic_nodes))</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb23-15"><a href="#cb23-15" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'После отброса ошибочных ПСЧ:'</span>, <span class="bu">len</span>(optimal_dynamic_nodes))</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>После отброса ошибочных ПСЧ: 237</code></pre>
 </div>
 </div>
 <div id="63a1b839" class="cell" data-execution_count="18">
-<div class="sourceCode cell-code" id="cb25"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="co">## Печать карты</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb25"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="co">## Печать карты</span></span>
 <span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">12</span>,<span class="dv">12</span>))</span>
 <span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a>borders.plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'#fcfcd9'</span>, edgecolor<span class="op">=</span><span class="st">'black'</span>)</span>
 <span id="cb25-4"><a href="#cb25-4" aria-hidden="true" tabindex="-1"></a>g_nodes.loc[best_nodes.keys()].plot(ax<span class="op">=</span>ax, facecolors<span class="op">=</span><span class="st">'g'</span>, edgecolors<span class="op">=</span><span class="st">'k'</span>, markersize<span class="op">=</span><span class="dv">20</span>, label<span class="op">=</span><span class="st">'Новые село отброшенные'</span>)</span>
@@ -1283,7 +1283,7 @@ genesis: 0.1.036</code></pre>
 <span id="cb25-7"><a href="#cb25-7" aria-hidden="true" tabindex="-1"></a>units.plot(ax<span class="op">=</span>ax, facecolors<span class="op">=</span><span class="st">'r'</span>, edgecolors<span class="op">=</span><span class="st">'k'</span>, markersize<span class="op">=</span><span class="dv">20</span>, label<span class="op">=</span><span class="st">'Сущуствующие'</span>)</span>
 <span id="cb25-8"><a href="#cb25-8" aria-hidden="true" tabindex="-1"></a>ax.set_axis_off()</span>
 <span id="cb25-9"><a href="#cb25-9" aria-hidden="true" tabindex="-1"></a>plt.legend()</span>
-<span id="cb25-10"><a href="#cb25-10" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb25-10"><a href="#cb25-10" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
@@ -1293,7 +1293,7 @@ genesis: 0.1.036</code></pre>
 </div>
 </div>
 <p>На карте выше зелеными точками отмечены места размещения ПСЧ, которые были отброшены в результате проверки.</p>
-<p>Видно что в результате общее количество предложенных мест дислокации уменьшилось с <strong>317</strong> до <strong>237</strong>. Было отброшено, как излишние <strong>80</strong> мест размещения.</p>
+<p>Видно, что в результате общее количество предложенных мест дислокации уменьшилось с <strong>317</strong> до <strong>237</strong>. Было отброшено как излишние <strong>80</strong> мест размещения.</p>
 
 
 </section>
@@ -1351,13 +1351,14 @@ genesis: 0.1.036</code></pre>
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

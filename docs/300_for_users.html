@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.29">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,10 +10,16 @@
 
 <title>Для пользователей – genesis docs</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -39,10 +45,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-0815c480559380816a4d1ea211a47e91.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-c27fdc8e5b00b532d2d5a75ada188648.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-f07248834697d125d844cdaf4174b45d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -234,7 +240,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./pages/360_lscp_package.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчетов для нескольких населенных пунктов</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчётов для нескольких населённых пунктов</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -248,7 +254,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="./400_for_developers.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Для Разработчиков</span></a>
+ <span class="menu-text">Для разработчиков</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -287,7 +293,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./pages/465_tools.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки используемые в расчетах</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки, используемые в расчётах</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -325,13 +331,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./pages/900_references.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Ссылки</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./999_discussion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Обсуждение (закрытая часть)</span></a>
+ <span class="menu-text">Литературные источники</span></a>
   </div>
 </li>
     </ul>
@@ -350,7 +350,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#модуль-genesis-ядро-библиотеки-общие-функции-для-решения-задач-blp-mclp-lscp" id="toc-модуль-genesis-ядро-библиотеки-общие-функции-для-решения-задач-blp-mclp-lscp" class="nav-link" data-scroll-target="#модуль-genesis-ядро-библиотеки-общие-функции-для-решения-задач-blp-mclp-lscp">Модуль <code>genesis</code> <em>(ядро библиотеки, общие функции для решения задач BLP, MCLP, LSCP)</em></a></li>
   <li><a href="#модуль-fire_units-частные-функции-для-решения-задач-пространственной-оптимизации-подразделений-пожарной-охраны" id="toc-модуль-fire_units-частные-функции-для-решения-задач-пространственной-оптимизации-подразделений-пожарной-охраны" class="nav-link" data-scroll-target="#модуль-fire_units-частные-функции-для-решения-задач-пространственной-оптимизации-подразделений-пожарной-охраны">Модуль <code>fire_units</code> <em>(частные функции для решения задач пространственной оптимизации подразделений пожарной охраны)</em></a></li>
   <li><a href="#модуль-graphs-набор-специальных-алгоритмов-для-работы-с-графами" id="toc-модуль-graphs-набор-специальных-алгоритмов-для-работы-с-графами" class="nav-link" data-scroll-target="#модуль-graphs-набор-специальных-алгоритмов-для-работы-с-графами">Модуль <code>graphs</code> <em>(набор специальных алгоритмов для работы с графами)</em></a></li>
-  <li><a href="#модуль-lists-набор-справочников-содержащих-данные-которые-могут-быть-использованы-в-решения" id="toc-модуль-lists-набор-справочников-содержащих-данные-которые-могут-быть-использованы-в-решения" class="nav-link" data-scroll-target="#модуль-lists-набор-справочников-содержащих-данные-которые-могут-быть-использованы-в-решения">Модуль <code>lists</code> <em>(набор справочников содержащих данные которые могут быть использованы в решения)</em></a></li>
+  <li><a href="#модуль-lists-набор-справочников-содержащих-данные-которые-могут-быть-использованы-в-решениях" id="toc-модуль-lists-набор-справочников-содержащих-данные-которые-могут-быть-использованы-в-решениях" class="nav-link" data-scroll-target="#модуль-lists-набор-справочников-содержащих-данные-которые-могут-быть-использованы-в-решениях">Модуль <code>lists</code> <em>(набор справочников, содержащих данные, которые могут быть использованы в решениях)</em></a></li>
   </ul></li>
   <li><a href="#ядро-системы" id="toc-ядро-системы" class="nav-link" data-scroll-target="#ядро-системы">Ядро системы</a></li>
   <li><a href="#дополнительные-модули" id="toc-дополнительные-модули" class="nav-link" data-scroll-target="#дополнительные-модули">Дополнительные модули</a></li>
@@ -389,8 +389,8 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>В данном разделе приведена информация рассчитанная на рядовых пользователей, которым достаточно общего понимания принципов работы библиотеки.</p>
-<p>Более подробная информация для разработчиков приведена в разделе “Для разработчиков”.</p>
+<p>В данном разделе приведена информация, рассчитанная на рядовых пользователей, которым достаточно общего понимания принципов работы библиотеки.</p>
+<p>Более подробная информация для разработчиков приведена в разделе «Для разработчиков».</p>
 </div>
 </div>
 <section id="типовая-структура-решения" class="level2">
@@ -406,17 +406,17 @@ ul.task-list li input[type="checkbox"] {
 </figure>
 </div>
 <ol type="1">
-<li><p><strong>Расчетные алгоритмы</strong> – указываются алгоритм поиска кратчайшего пути и модель оценки времени прибытия подразделения пожарной охраны используемые для моделирования параметров прибытия подразделений.</p></li>
-<li><p><strong>Исходные данные</strong> – коллекция различных наборов пространственных данных (ГДС, размещение ПСЧ и зданий и т.д.). Также скоростной режим.</p></li>
-<li><p><strong>Моделирования параметров прибытия подразделений пожарной охраны</strong> – основной блок решения, в котором при помощи расчетных алгоритмов и с использованием исходных данных происходит моделирование параметров прибытия подразделений пожарной охраны. Результатами моделирования является так называемое состояние (<code>state</code>) отражающее время прибытия подразделений пожарной охраны. В <strong>Генезис</strong> стандартно используется состояние времени прибытия первого подразделения пожарной охраны.</p></li>
-<li><p><strong>Анализа</strong> – на основе состояния производится оценка требуемых в конкретном решении показателей (метрик). Также могут быть получены иные результаты анализа, например, оптимальные границы районов выезда.</p></li>
-<li><p><strong>Эвристические алгоритмы</strong> – в зависимости от логики решения задачи используются те или иные эвристики или их гибриды .</p></li>
-<li><p><strong>Выбор дислокации</strong> – основной блок решения, в котором на основе результатов анализа производится выбор оптимальной дислокации подразделений пожарной охраны исходя из конкретной задачи (<code>BLP</code>, <code>MCLP</code>, <code>LSCP</code>) и выбранного эвристического алгоритма.</p></li>
+<li><p><strong>Расчётные алгоритмы</strong> — указываются алгоритм поиска кратчайшего пути и модель оценки времени прибытия подразделения пожарной охраны, используемые для моделирования параметров прибытия подразделений.</p></li>
+<li><p><strong>Исходные данные</strong> — коллекция различных наборов пространственных данных (ГДС, размещение ПСЧ и зданий и т. д.). Также скоростной режим.</p></li>
+<li><p><strong>Моделирование параметров прибытия подразделений пожарной охраны</strong> — основной блок решения, в котором при помощи расчётных алгоритмов и с использованием исходных данных происходит моделирование параметров прибытия подразделений пожарной охраны. Результатами моделирования является так называемое состояние (<code>state</code>), отражающее время прибытия подразделений пожарной охраны. В <strong>Генезис</strong> стандартно используется состояние времени прибытия первого подразделения пожарной охраны.</p></li>
+<li><p><strong>Анализ</strong> — на основе состояния производится оценка требуемых в конкретном решении показателей (метрик). Также могут быть получены иные результаты анализа, например, оптимальные границы районов выезда.</p></li>
+<li><p><strong>Эвристические алгоритмы</strong> — в зависимости от логики решения задачи используются те или иные эвристики или их гибриды.</p></li>
+<li><p><strong>Выбор дислокации</strong> — основной блок решения, в котором на основе результатов анализа производится выбор оптимальной дислокации подразделений пожарной охраны исходя из конкретной задачи (<code>BLP</code>, <code>MCLP</code>, <code>LSCP</code>) и выбранного эвристического алгоритма.</p></li>
 </ol>
 <blockquote class="blockquote">
 <p>Курсивом на <a href="#fig-genesis_structure" class="quarto-xref">рис.&nbsp;<span>1</span></a> отмечены элементы, подразумевающие выбор. При разработке решения для конкретной ситуации можно использовать любой из предложенных вариантов или их комбинацию. Также можно разрабатывать дополнительные элементы, например, за счёт гибридизации эвристических алгоритмов.</p>
 </blockquote>
-<p>В зависимости от поставленной задачи пользователь выбирает конкретные модели, алгоритмы и данные и комбинируя их получает решение.</p>
+<p>В зависимости от поставленной задачи пользователь выбирает конкретные модели, алгоритмы и данные и, комбинируя их, получает решение.</p>
 </section>
 <section id="состав-модулей-библиотеки" class="level2">
 <h2 class="anchored" data-anchor-id="состав-модулей-библиотеки">Состав модулей библиотеки</h2>
@@ -437,7 +437,7 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td><code>blp.py</code></td>
-<td>Реализации алгоритмов BLP</td>
+<td>Реализация алгоритмов BLP</td>
 </tr>
 <tr class="even">
 <td><code>core.py</code></td>
@@ -445,27 +445,27 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="odd">
 <td><code>lscp.py</code></td>
-<td>Реализации алгоритмов LSCP</td>
+<td>Реализация алгоритмов LSCP</td>
 </tr>
 <tr class="even">
 <td><code>mclp.py</code></td>
-<td>Реализации алгоритмов MCLP</td>
+<td>Реализация алгоритмов MCLP</td>
 </tr>
 <tr class="odd">
 <td><code>metrics.py</code></td>
-<td>Реализации функций расчёта метрик</td>
+<td>Реализация функций расчёта метрик</td>
 </tr>
 <tr class="even">
 <td><code>point_selectors.py</code></td>
-<td>Реализации функций выбора узлов</td>
+<td>Реализация функций выбора узлов</td>
 </tr>
 <tr class="odd">
 <td><code>states.py</code></td>
-<td>Реализации функций расчёта параметров прибытия</td>
+<td>Реализация функций расчёта параметров прибытия</td>
 </tr>
 <tr class="even">
 <td><code>stop_cases.py</code></td>
-<td>Реализации функций правил остановки</td>
+<td>Реализация функций правил остановки</td>
 </tr>
 <tr class="odd">
 <td><code>swiss_knife.py</code></td>
@@ -494,23 +494,23 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td><code>blp.py</code></td>
-<td>Реализации алгоритмов BLP</td>
+<td>Реализация алгоритмов BLP</td>
 </tr>
 <tr class="even">
 <td><code>lscp.py</code></td>
-<td>Реализации алгоритмов LSCP</td>
+<td>Реализация алгоритмов LSCP</td>
 </tr>
 <tr class="odd">
 <td><code>mclp.py</code></td>
-<td>Реализации алгоритмов MCLP</td>
+<td>Реализация алгоритмов MCLP</td>
 </tr>
 <tr class="even">
 <td><code>metrics.py</code></td>
-<td>Реализации функций расчёта метрик</td>
+<td>Реализация функций расчёта метрик</td>
 </tr>
 <tr class="odd">
 <td><code>states.py</code></td>
-<td>Реализации функций расчёта параметров прибытия</td>
+<td>Реализация функций расчёта параметров прибытия</td>
 </tr>
 <tr class="even">
 <td><code>settings.py</code></td>
@@ -539,7 +539,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td><code>speeds.py</code></td>
-<td>Функции расчёта и установки скоростей следования пожарных автомобилей для ребер ГДС</td>
+<td>Функции расчёта и установки скоростей следования пожарных автомобилей для рёбер ГДС</td>
 </tr>
 <tr class="odd">
 <td><code>tools.py</code></td>
@@ -548,8 +548,8 @@ ul.task-list li input[type="checkbox"] {
 </tbody>
 </table>
 </section>
-<section id="модуль-lists-набор-справочников-содержащих-данные-которые-могут-быть-использованы-в-решения" class="level3">
-<h3 class="anchored" data-anchor-id="модуль-lists-набор-справочников-содержащих-данные-которые-могут-быть-использованы-в-решения">Модуль <code>lists</code> <em>(набор справочников содержащих данные которые могут быть использованы в решения)</em></h3>
+<section id="модуль-lists-набор-справочников-содержащих-данные-которые-могут-быть-использованы-в-решениях" class="level3">
+<h3 class="anchored" data-anchor-id="модуль-lists-набор-справочников-содержащих-данные-которые-могут-быть-использованы-в-решениях">Модуль <code>lists</code> <em>(набор справочников, содержащих данные, которые могут быть использованы в решениях)</em></h3>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -571,8 +571,8 @@ ul.task-list li input[type="checkbox"] {
 <td>Набор данных для сопоставления тегов OSM с русскими наименованиями типов зданий и их классами функциональной пожарной опасности КФПО</td>
 </tr>
 <tr class="odd">
-<td><code>kfpo</code></td>
-<td>Набор данных для сопоставления КФПО со справочными данными о теоретической частоты возникновения пожаров, оценочного коэффициента последствий от пожаров и спроса на услуги пожарной охраны</td>
+<td><code>kfpo.py</code></td>
+<td>Набор данных для сопоставления КФПО со справочными данными о теоретической частоте возникновения пожаров, оценочного коэффициента последствий от пожаров и спроса на услуги пожарной охраны</td>
 </tr>
 </tbody>
 </table>
@@ -582,23 +582,23 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="ядро-системы">Ядро системы</h2>
 <p>Ядром системы является модуль <code>genesis</code>, в котором реализованы базовые классы приложения и их частные реализации основных способов решения задач:</p>
 <ol type="1">
-<li>Задача определения наилучшей дислокации единственного подразделения (далее – <strong>BLP</strong>, от англ. <em>Best Location Problem</em>)</li>
-<li>Задача определения наилучшей дислокации множества подразделений (<strong>MCLP</strong> – <em>Maximal Covering Location Problem</em>)</li>
-<li>Задача определения количества подразделений при наилучшей дислокации (<strong>LSCP</strong> – <em>Location Set Covering Problem</em>)</li>
+<li>Задача определения наилучшей дислокации единственного подразделения (далее — <strong>BLP</strong>, от англ. <em>Best Location Problem</em>)</li>
+<li>Задача определения наилучшей дислокации множества подразделений (<strong>MCLP</strong> — <em>Maximal Covering Location Problem</em>)</li>
+<li>Задача определения количества подразделений при наилучшей дислокации (<strong>LSCP</strong> — <em>Location Set Covering Problem</em>)</li>
 </ol>
 <p>Для решения задач пространственной оптимизации на графах этого модуля достаточно. Однако для реализации конкретных методик пользователь может разрабатывать собственные решения, основанные на имеющихся в <code>genesis</code> классах.</p>
-<p>Например, для реализации описанных в данной работе моделей и алгоритмов в библиотеку добавлен модуль <code>fire_units</code>, который позволяет непосредственно решать задачи пространственной оптимизации подразделений пожарной охраны с учетом специфики законодательства Российской Федерации.</p>
+<p>Например, для реализации описанных в данной работе моделей и алгоритмов в библиотеку добавлен модуль <code>fire_units</code>, который позволяет непосредственно решать задачи пространственной оптимизации подразделений пожарной охраны с учётом специфики законодательства Российской Федерации.</p>
 </section>
 <section id="дополнительные-модули" class="level2">
 <h2 class="anchored" data-anchor-id="дополнительные-модули">Дополнительные модули</h2>
-<p><code>graphs</code> – содержит специальные инструменты для манипуляции графами дорожной сети (ГДС):</p>
+<p><code>graphs</code> — содержит специальные инструменты для манипуляции графами дорожной сети (ГДС):</p>
 <ul>
 <li>Загрузка графов.</li>
 <li>Добавление информации о скоростях и времени следования.</li>
 <li>Обрезка, склеивание.</li>
 <li>Выполнение операций из области теории графов.</li>
 </ul>
-<p><code>lists</code> – содержит справочные сведения используемые в работе решения. Например, позволяют упростить процесс интерпретации и перевода на русский язык назначения зданий в процессе выгрузки из OSM.</p>
+<p><code>lists</code> — содержит справочные сведения, используемые в работе решения. Например, позволяют упростить процесс интерпретации и перевода на русский язык назначения зданий в процессе выгрузки из OSM.</p>
 
 
 </section>
@@ -655,13 +655,14 @@ ul.task-list li input[type="checkbox"] {
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

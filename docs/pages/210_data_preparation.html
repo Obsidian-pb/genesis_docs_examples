@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.29">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,10 +10,16 @@
 
 <title>5&nbsp; Загрузка из OSM – genesis docs</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -59,7 +65,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </style>
 
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js" integrity="sha512-bLT0Qm9VnAYZDflyKcBaQ2gg0hSYNQrJ8RilYldYQ1FxQYoCLtUjuuRuZo+fjqhx/qtq/1itJ0C2ejDxltZVFg==" crossorigin="anonymous"></script><script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js" integrity="sha384-ZvpUoO/+PpLXR1lu4jmpXWu80pZlYUAfxl5NsBMWOEPSjUn/6Z/hRTt8+pR6L4N2" crossorigin="anonymous"></script><script src="../site_libs/quarto-nav/quarto-nav.js"></script>
 <script src="../site_libs/quarto-nav/headroom.min.js"></script>
 <script src="../site_libs/clipboard/clipboard.min.js"></script>
 <script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
@@ -74,10 +80,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-0815c480559380816a4d1ea211a47e91.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c27fdc8e5b00b532d2d5a75ada188648.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f07248834697d125d844cdaf4174b45d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -105,7 +111,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     "search-label": "Поиск"
   }
 }</script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js" integrity="sha512-c3Nl8+7g4LMSTdrm621y7kf9v3SDPnhxLNhcjFJbKECVnmZHTdo+IRO05sNLTH/D3vA6u1X32ehoLC7WFVdheg==" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/requirejs@2.3.6/require.min.js" integrity="sha384-c9c+LnTbwQ3aujuU7ULEPVvgLs+Fn6fJUvIGTsuu1ZcCf11fiEubah0ttpca4ntM sha384-6V1/AdqZRWk1KAlWbKBlGhN7VG4iE/yAZcO6NZPMF8od0vukrvr0tg4qY6NSrItx" crossorigin="anonymous"></script>
 
 <script type="application/javascript">define('jquery', [],function() {return window.jQuery;})</script>
 
@@ -272,7 +278,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/360_lscp_package.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчетов для нескольких населенных пунктов</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчётов для нескольких населённых пунктов</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -286,7 +292,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="../400_for_developers.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Для Разработчиков</span></a>
+ <span class="menu-text">Для разработчиков</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -325,7 +331,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/465_tools.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки используемые в расчетах</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки, используемые в расчётах</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -363,13 +369,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/900_references.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Ссылки</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../999_discussion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Обсуждение (закрытая часть)</span></a>
+ <span class="menu-text">Литературные источники</span></a>
   </div>
 </li>
     </ul>
@@ -383,7 +383,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
    
   <ul>
   <li><a href="#требуемые-библиотеки" id="toc-требуемые-библиотеки" class="nav-link active" data-scroll-target="#требуемые-библиотеки"><span class="header-section-number">5.1</span> Требуемые библиотеки</a></li>
-  <li><a href="#данные-о-границе-населенного-пункта" id="toc-данные-о-границе-населенного-пункта" class="nav-link" data-scroll-target="#данные-о-границе-населенного-пункта"><span class="header-section-number">5.2</span> Данные о границе населенного пункта</a></li>
+  <li><a href="#данные-о-границе-населённого-пункта" id="toc-данные-о-границе-населённого-пункта" class="nav-link" data-scroll-target="#данные-о-границе-населённого-пункта"><span class="header-section-number">5.2</span> Данные о границе населённого пункта</a></li>
   <li><a href="#граф-улично-дорожной-сети" id="toc-граф-улично-дорожной-сети" class="nav-link" data-scroll-target="#граф-улично-дорожной-сети"><span class="header-section-number">5.3</span> Граф улично-дорожной сети</a>
   <ul>
   <li><a href="#загрузка-гдс-в-пределах-полигона-границ-с-буферной-зоной" id="toc-загрузка-гдс-в-пределах-полигона-границ-с-буферной-зоной" class="nav-link" data-scroll-target="#загрузка-гдс-в-пределах-полигона-границ-с-буферной-зоной">Загрузка ГДС (в пределах полигона границ с буферной зоной)</a></li>
@@ -430,7 +430,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="требуемые-библиотеки" class="level2" data-number="5.1">
 <h2 data-number="5.1" class="anchored" data-anchor-id="требуемые-библиотеки"><span class="header-section-number">5.1</span> Требуемые библиотеки</h2>
 <div id="a9ec6e1c" class="cell" data-execution_count="1">
-<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> osmnx <span class="im">as</span> ox</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> osmnx <span class="im">as</span> ox</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> geopandas <span class="im">as</span> gpd</span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> contextily <span class="im">as</span> ctx</span>
@@ -441,7 +441,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>      <span class="st">'</span><span class="ch">\n</span><span class="st">GeoPandas:'</span>, gpd.__version__,</span>
 <span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>      <span class="st">'</span><span class="ch">\n</span><span class="st">Pandas:'</span>, pd.__version__,</span>
 <span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>      <span class="st">'</span><span class="ch">\n</span><span class="st">Contextily'</span>, ctx.__version__,</span>
-<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>      )</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>      )</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>OSMnx: 2.0.1 
 GeoPandas: 1.0.1 
@@ -450,12 +450,12 @@ Contextily 1.6.2</code></pre>
 </div>
 </div>
 </section>
-<section id="данные-о-границе-населенного-пункта" class="level2" data-number="5.2">
-<h2 data-number="5.2" class="anchored" data-anchor-id="данные-о-границе-населенного-пункта"><span class="header-section-number">5.2</span> Данные о границе населенного пункта</h2>
-<p>Название городов рекомендуется указывать в формате</p>
+<section id="данные-о-границе-населённого-пункта" class="level2" data-number="5.2">
+<h2 data-number="5.2" class="anchored" data-anchor-id="данные-о-границе-населённого-пункта"><span class="header-section-number">5.2</span> Данные о границе населённого пункта</h2>
+<p>Названия городов рекомендуется указывать в формате</p>
 <p><code>город</code>, <code>субъект</code>, <code>страна</code></p>
 <div id="37e49f43" class="cell" data-execution_count="5">
-<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Получение данных по названию населенного пункта</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Получение данных по названию населённого пункта</span></span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>city_name <span class="op">=</span> <span class="st">'Кемерово, Кемеровская область, Россия'</span></span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>borders <span class="op">=</span> ox.geocode_to_gdf(city_name)</span>
 <span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a></span>
@@ -465,7 +465,7 @@ Contextily 1.6.2</code></pre>
 <span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a><span class="co"># Просмотр карты</span></span>
 <span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>ax <span class="op">=</span> borders.plot()</span>
 <span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>ctx.add_basemap(ax, source<span class="op">=</span>ctx.providers.OpenStreetMap.Mapnik, crs<span class="op">=</span>borders.crs)</span>
-<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
@@ -479,10 +479,10 @@ Contextily 1.6.2</code></pre>
 <h2 data-number="5.3" class="anchored" data-anchor-id="граф-улично-дорожной-сети"><span class="header-section-number">5.3</span> Граф улично-дорожной сети</h2>
 <section id="загрузка-гдс-в-пределах-полигона-границ-с-буферной-зоной" class="level3">
 <h3 class="anchored" data-anchor-id="загрузка-гдс-в-пределах-полигона-границ-с-буферной-зоной">Загрузка ГДС (в пределах полигона границ с буферной зоной)</h3>
-<p>Название городов рекомендуется указывать в формате</p>
+<p>Названия городов рекомендуется указывать в формате</p>
 <p><code>город</code>, <code>субъект</code>, <code>страна</code></p>
 <div id="7257e7c7" class="cell" data-execution_count="4">
-<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Разрешаем выгружать данные частных дорог</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Разрешаем выгружать данные частных дорог</span></span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>ox.settings.default_access <span class="op">=</span> <span class="st">''</span></span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Размер буферной зоны в метрах</span></span>
@@ -500,17 +500,17 @@ Contextily 1.6.2</code></pre>
 <span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a>                        retain_all   <span class="op">=</span> <span class="va">False</span>,</span>
 <span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a>                        )</span>
 <span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a><span class="co"># Печать количества вершин и ребер ГДС</span></span>
+<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a><span class="co"># Печать количества вершин и рёбер ГДС</span></span>
 <span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Количество вершин:'</span>, <span class="bu">len</span>(G.nodes()))</span>
-<span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Количество ребер:'</span>, <span class="bu">len</span>(G.edges()))</span>
+<span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Количество рёбер:'</span>, <span class="bu">len</span>(G.edges()))</span>
 <span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-23"><a href="#cb4-23" aria-hidden="true" tabindex="-1"></a><span class="co"># Печать ГДС</span></span>
 <span id="cb4-24"><a href="#cb4-24" aria-hidden="true" tabindex="-1"></a>ax <span class="op">=</span> borders.boundary.plot(color<span class="op">=</span><span class="st">'r'</span>, linewidth<span class="op">=</span><span class="fl">0.2</span>, figsize<span class="op">=</span>(<span class="dv">10</span>,<span class="dv">10</span>))</span>
 <span id="cb4-25"><a href="#cb4-25" aria-hidden="true" tabindex="-1"></a>ox.plot_graph(G, node_size<span class="op">=</span><span class="dv">0</span>, edge_linewidth<span class="op">=</span><span class="fl">0.5</span>, bgcolor<span class="op">=</span><span class="st">'white'</span>, ax<span class="op">=</span>ax)</span>
-<span id="cb4-26"><a href="#cb4-26" aria-hidden="true" tabindex="-1"></a>ax.set_axis_off()</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb4-26"><a href="#cb4-26" aria-hidden="true" tabindex="-1"></a>ax.set_axis_off()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>Количество вершин: 54948
-Количество ребер: 113538</code></pre>
+Количество рёбер: 113538</code></pre>
 </div>
 <div class="cell-output cell-output-display">
 <div>
@@ -520,41 +520,41 @@ Contextily 1.6.2</code></pre>
 </div>
 </div>
 </div>
-<p>Буферная зона требуется для последующего корректного расчета параметров прибытия подразделений пожарной охраны. В данном случае, загрузка ГДС без буферной зоны приведет к тому, что северная часть города будет недоступна. Размер буферной зоны определяется исходя из особенностей конкретного населенного пункта, но опыт показывает, что он должен составлять не менее 1 000 м.</p>
+<p>Буферная зона требуется для последующего корректного расчёта параметров прибытия подразделений пожарной охраны. В данном случае загрузка ГДС без буферной зоны приведёт к тому, что северная часть города будет недоступна. Размер буферной зоны определяется исходя из особенностей конкретного населённого пункта, но опыт показывает, что он должен составлять не менее 1 000 м.</p>
 <p>Обратим внимание на аргументы функции <code>ox.graph_from_polygon</code>:</p>
 <pre><code>G = ox.graph_from_polygon(borders_buffer.union_all(),
                     network_type ='drive_service',
                     simplify     = False,
                     retain_all   = False,
                     )</code></pre>
-<p><code>network_type</code> - Определяет тип выгружаемых дорог. Может принимать <code>"all"</code>, <code>"all_public"</code>, <code>"bike"</code>, <code>"drive"</code>, <code>"drive_service"</code>, <code>"walk"</code>, однако для целей расчета параметров прибытия подразделений пожарной охраны приемлемым является только <code>"drive_service"</code>.</p>
-<p><code>simplify</code> - требуется ли упрощать граф. В ходе упрощения из ГДС удаляется ряд узлов не играющих роли в расчетах. Это существенно уменьшает его размер и ускоряет расчеты. Однако, делает расчет времени следования по ребрам ГДС менее точным. Поэтому рекомендуется после выгрузки ГДС сначала производить установку скоростей и времен следования и только затем упрощать ГДС.</p>
-<p><code>retain_all</code> - требуется ли включать в ГДС несвязные компоненты. В отдельных случаях может потребоваться учет районов населенного пункта не соединенных между собой. В таких случаях данных аргумент должен быть установлен в значение <code>True</code>. <em>По ситуации.</em></p>
+<p><code>network_type</code> — определяет тип выгружаемых дорог. Может принимать <code>"all"</code>, <code>"all_public"</code>, <code>"bike"</code>, <code>"drive"</code>, <code>"drive_service"</code>, <code>"walk"</code>, однако для целей расчёта параметров прибытия подразделений пожарной охраны приемлемым является только <code>"drive_service"</code>.</p>
+<p><code>simplify</code> — требуется ли упрощать граф. В ходе упрощения из ГДС удаляется ряд узлов, не играющих роли в расчётах. Это существенно уменьшает его размер и ускоряет расчёты. Однако делает расчёт времени следования по рёбрам ГДС менее точным. Поэтому рекомендуется после выгрузки ГДС сначала производить установку скоростей и времён следования и только затем упрощать ГДС.</p>
+<p><code>retain_all</code> — требуется ли включать в ГДС несвязные компоненты. В отдельных случаях может потребоваться учёт районов населённого пункта, не соединённых между собой. В таких случаях данный аргумент должен быть установлен в значение <code>True</code>. <em>По ситуации.</em></p>
 </section>
 <section id="загрузка-из-файлов-.osm" class="level3">
 <h3 class="anchored" data-anchor-id="загрузка-из-файлов-.osm">Загрузка из файлов .osm</h3>
-<p>Выгрузка крупных ГДС (например субъектов федерации) может потребовать чрезвычайно много времени, а иногда и вовсе невозможно по техническим причинам. В этих случаях более удобным будет загрузка ГДС из предварительно подготовленных файлов osm, представляющих собой базу данных OSM в формате <code>xml</code>.</p>
+<p>Выгрузка крупных ГДС (например, субъектов федерации) может потребовать чрезвычайно много времени, а иногда и вовсе невозможна по техническим причинам. В этих случаях более удобным будет загрузка ГДС из предварительно подготовленных файлов osm, представляющих собой базу данных OSM в формате <code>xml</code>.</p>
 <p>Пример загрузки данных</p>
 <pre><code>G = ox.graph_from_xml('Astrakhan Oblast.osm', simplify=False, retain_all=True)</code></pre>
-<p>Более подробно о подготовке файлов <code>.osm</code> написано в разделе <strong>Для разработчиков</strong></p>
+<p>Более подробно о подготовке файлов <code>.osm</code> написано в разделе <strong>Для разработчиков</strong>.</p>
 </section>
 <section id="сохранение-гдс" class="level3">
 <h3 class="anchored" data-anchor-id="сохранение-гдс">Сохранение ГДС</h3>
 <div id="57322d14" class="cell" data-execution_count="5">
-<div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Сохраняем в формате GraphML</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Сохраняем в формате GraphML</span></span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>ox.save_graphml(G, filepath<span class="op">=</span><span class="st">"data/kemerovo/gds.ml"</span>)</span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Сохраняем в формате GeoPackage</span></span>
-<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>ox.save_graph_geopackage(G, filepath<span class="op">=</span><span class="st">"data/kemerovo/gds.gpkg"</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>ox.save_graph_geopackage(G, filepath<span class="op">=</span><span class="st">"data/kemerovo/gds.gpkg"</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>Формат <code>GraphML</code> лучше всего подходит для хранения ГДС.</p>
-<p>В тоже время формат <code>GeoPackge</code> позволяет визуализировать и редактировать данные дорог в приложении <code>QGIS</code> и в дальнейшем собирать на их основе исправленный ГДС.</p>
+<p>В то же время формат <code>GeoPackage</code> позволяет визуализировать и редактировать данные дорог в приложении <code>QGIS</code> и в дальнейшем собирать на их основе исправленный ГДС.</p>
 </section>
 </section>
 <section id="данные-о-зданиях-и-сооружениях" class="level2" data-number="5.4">
 <h2 data-number="5.4" class="anchored" data-anchor-id="данные-о-зданиях-и-сооружениях"><span class="header-section-number">5.4</span> Данные о зданиях и сооружениях</h2>
 <div id="60c64113" class="cell" data-execution_count="6">
-<div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> fire_units.settings <span class="im">import</span> BUILDING_FIELDS</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> fire_units.settings <span class="im">import</span> BUILDING_FIELDS</span>
 <span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Тег OSM для зданий</span></span>
@@ -579,7 +579,7 @@ Contextily 1.6.2</code></pre>
 <span id="cb9-23"><a href="#cb9-23" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Набор зданий:'</span>, buildings.shape)</span>
 <span id="cb9-24"><a href="#cb9-24" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb9-25"><a href="#cb9-25" aria-hidden="true" tabindex="-1"></a><span class="co"># Печатаем случайные 2 записи</span></span>
-<span id="cb9-26"><a href="#cb9-26" aria-hidden="true" tabindex="-1"></a>buildings.sample(<span class="dv">2</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb9-26"><a href="#cb9-26" aria-hidden="true" tabindex="-1"></a>buildings.sample(<span class="dv">2</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>Набор зданий: (37530, 9)</code></pre>
 </div>
@@ -587,7 +587,7 @@ Contextily 1.6.2</code></pre>
 <div>
 
 
-<table class="dataframe caption-top table table-sm table-striped small" data-quarto-postprocess="true" data-border="1">
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
 <thead>
 <tr class="header">
 <th data-quarto-table-cell-role="th"></th>
@@ -616,7 +616,7 @@ Contextily 1.6.2</code></pre>
 </thead>
 <tbody>
 <tr class="odd">
-<td data-quarto-table-cell-role="th">358486359</td>
+<th data-quarto-table-cell-role="th">358486359</th>
 <td>Западный проезд</td>
 <td>NaN</td>
 <td>POLYGON ((85.97823 55.33963, 85.97846 55.33963...</td>
@@ -628,7 +628,7 @@ Contextily 1.6.2</code></pre>
 <td>NaN</td>
 </tr>
 <tr class="even">
-<td data-quarto-table-cell-role="th">244517214</td>
+<th data-quarto-table-cell-role="th">244517214</th>
 <td>Рыбинская улица</td>
 <td>NaN</td>
 <td>POLYGON ((86.05699 55.40633, 86.05711 55.40637...</td>
@@ -645,11 +645,11 @@ Contextily 1.6.2</code></pre>
 </div>
 </div>
 </div>
-<p>Данные полученные из OSM приведенным способом можно применять, однако, в случае если необходимо учитывать назначение зданий, можно произвести дополнительную обработку набора.</p>
+<p>Данные, полученные из OSM приведённым способом, можно применять, однако в случае, если необходимо учитывать назначение зданий, можно произвести дополнительную обработку набора.</p>
 <section id="данные-о-застройке" class="level3">
 <h3 class="anchored" data-anchor-id="данные-о-застройке">Данные о застройке</h3>
 <div id="b362bef7" class="cell" data-execution_count="7">
-<div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> fire_units.settings <span class="im">import</span> LANDUSE_TAGS</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> fire_units.settings <span class="im">import</span> LANDUSE_TAGS</span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Загрузка данных о границых застройки по полигону границ</span></span>
 <span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>landuses <span class="op">=</span> ox.features.features_from_polygon(borders.union_all(), LANDUSE_TAGS)</span>
@@ -669,7 +669,7 @@ Contextily 1.6.2</code></pre>
 <span id="cb11-18"><a href="#cb11-18" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(landuses.shape)</span>
 <span id="cb11-19"><a href="#cb11-19" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb11-20"><a href="#cb11-20" aria-hidden="true" tabindex="-1"></a><span class="co"># Печатаем карту</span></span>
-<span id="cb11-21"><a href="#cb11-21" aria-hidden="true" tabindex="-1"></a>landuses.plot(column<span class="op">=</span><span class="st">'landuse'</span>, legend<span class="op">=</span><span class="va">True</span>, figsize<span class="op">=</span>(<span class="dv">10</span>,<span class="dv">10</span>))</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb11-21"><a href="#cb11-21" aria-hidden="true" tabindex="-1"></a>landuses.plot(column<span class="op">=</span><span class="st">'landuse'</span>, legend<span class="op">=</span><span class="va">True</span>, figsize<span class="op">=</span>(<span class="dv">10</span>,<span class="dv">10</span>))</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>(888, 4)</code></pre>
 </div>
@@ -685,7 +685,7 @@ Contextily 1.6.2</code></pre>
 <section id="исправление-назначения-зданий" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="исправление-назначения-зданий">Исправление назначения зданий</h3>
 <div id="bee027ba" class="cell" data-execution_count="8">
-<div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> re</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> re</span>
 <span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.utils <span class="im">import</span> Progressbar</span>
 <span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> lists <span class="im">import</span> BUILDINGS_CLASS</span>
 <span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a></span>
@@ -725,7 +725,7 @@ Contextily 1.6.2</code></pre>
 <span id="cb13-38"><a href="#cb13-38" aria-hidden="true" tabindex="-1"></a>        buildings.loc[buildings[<span class="st">'building'</span>]<span class="op">==</span>bld_class, <span class="st">'building'</span>] <span class="op">=</span> <span class="st">'неизвестно'</span></span>
 <span id="cb13-39"><a href="#cb13-39" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb13-40"><a href="#cb13-40" aria-hidden="true" tabindex="-1"></a><span class="co"># Печать типов зданий исходя из назначения</span></span>
-<span id="cb13-41"><a href="#cb13-41" aria-hidden="true" tabindex="-1"></a>buildings.groupby(<span class="st">'building'</span>).count().sort_values(<span class="st">'geometry'</span>, ascending<span class="op">=</span><span class="va">False</span>)[<span class="st">'geometry'</span>]</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb13-41"><a href="#cb13-41" aria-hidden="true" tabindex="-1"></a>buildings.groupby(<span class="st">'building'</span>).count().sort_values(<span class="st">'geometry'</span>, ascending<span class="op">=</span><span class="va">False</span>)[<span class="st">'geometry'</span>]</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>|########################################| 100.0%
 |########################################| 100.0%</code></pre>
@@ -780,7 +780,7 @@ Name: geometry, dtype: int64</code></pre>
 <section id="сохранение-результатов" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="сохранение-результатов">Сохранение результатов</h3>
 <div id="ec9c32b0" class="cell" data-execution_count="9">
-<div class="sourceCode cell-code" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> lists <span class="im">import</span> ALLOTMENTS</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> lists <span class="im">import</span> ALLOTMENTS</span>
 <span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Переименовываем землепользование на русский язык</span></span>
 <span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a>landuses[<span class="st">'landuse'</span>] <span class="op">=</span> landuses[<span class="st">'landuse'</span>].replace(ALLOTMENTS)</span>
@@ -791,18 +791,18 @@ Name: geometry, dtype: int64</code></pre>
 <span id="cb16-9"><a href="#cb16-9" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb16-10"><a href="#cb16-10" aria-hidden="true" tabindex="-1"></a><span class="co"># Сохраняем</span></span>
 <span id="cb16-11"><a href="#cb16-11" aria-hidden="true" tabindex="-1"></a>buildings.to_file(<span class="st">'data/kemerovo/buildings.gpkg'</span>, layer<span class="op">=</span><span class="st">'здания'</span>)</span>
-<span id="cb16-12"><a href="#cb16-12" aria-hidden="true" tabindex="-1"></a>landuses.to_file(<span class="st">'data/kemerovo/landuse.gpkg'</span>, layer<span class="op">=</span><span class="st">'землепользование'</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb16-12"><a href="#cb16-12" aria-hidden="true" tabindex="-1"></a>landuses.to_file(<span class="st">'data/kemerovo/landuse.gpkg'</span>, layer<span class="op">=</span><span class="st">'землепользование'</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
 </section>
 <section id="данные-о-пожарных-подразделениях" class="level2" data-number="5.5">
 <h2 data-number="5.5" class="anchored" data-anchor-id="данные-о-пожарных-подразделениях"><span class="header-section-number">5.5</span> Данные о пожарных подразделениях</h2>
 <p>Данные о пожарных подразделениях могут быть загружены из OSM или из имеющихся таблиц (баз данных).</p>
-<p>Выгрузка из OSM не гарантирует наличия точных сведений, но часто это оказывается наиболее доступный способ.</p>
+<p>Выгрузка из OSM не гарантирует наличия точных сведений, но часто это оказывается наиболее доступным способом.</p>
 <section id="загрузка-из-openstreetmap" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="загрузка-из-openstreetmap">Загрузка из OpenStreetMap</h3>
 <div id="7aa4854d" class="cell">
-<div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Тег OSM для зданий</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Тег OSM для зданий</span></span>
 <span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>tags <span class="op">=</span> {<span class="st">'amenity'</span>: <span class="st">'fire_station'</span>}</span>
 <span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Словарь полей, которые следует оставить в наборе. Если не использовать, будут сохранены излишние данные</span></span>
@@ -834,7 +834,7 @@ Name: geometry, dtype: int64</code></pre>
 <span id="cb17-30"><a href="#cb17-30" aria-hidden="true" tabindex="-1"></a><span class="co"># Печать на карте</span></span>
 <span id="cb17-31"><a href="#cb17-31" aria-hidden="true" tabindex="-1"></a>ax <span class="op">=</span> borders.boundary.plot(figsize<span class="op">=</span>(<span class="dv">10</span>,<span class="dv">10</span>))</span>
 <span id="cb17-32"><a href="#cb17-32" aria-hidden="true" tabindex="-1"></a>units.plot(ax<span class="op">=</span>ax, markersize<span class="op">=</span><span class="dv">30</span>, marker<span class="op">=</span><span class="st">'*'</span>, color<span class="op">=</span><span class="st">'r'</span>)</span>
-<span id="cb17-33"><a href="#cb17-33" aria-hidden="true" tabindex="-1"></a>ax.set_axis_off()</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb17-33"><a href="#cb17-33" aria-hidden="true" tabindex="-1"></a>ax.set_axis_off()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stderr">
 <pre><code>C:\Users\obsid\AppData\Local\Temp\ipykernel_11396\2188691336.py:18: UserWarning: Geometry is in a geographic CRS. Results from 'centroid' are likely incorrect. Use 'GeoSeries.to_crs()' to re-project geometries to a projected CRS before this operation.
 
@@ -854,9 +854,9 @@ Name: geometry, dtype: int64</code></pre>
 </section>
 <section id="загрузка-из-файлов-csv" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="загрузка-из-файлов-csv">Загрузка из файлов csv</h3>
-<p>В ряде случаев данные о пожарных подразделениях могут храниться в таких форматах как Excel или csv. Ниже приведен приер загрузки данных о ПСЧ из файла csv.</p>
+<p>В ряде случаев данные о пожарных подразделениях могут храниться в таких форматах, как Excel или CSV. Ниже приведён пример загрузки данных о ПСЧ из файла CSV.</p>
 <div id="a7626cdf" class="cell" data-execution_count="10">
-<div class="sourceCode cell-code" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Загрузка из файла</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Загрузка из файла</span></span>
 <span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>units <span class="op">=</span> pd.read_csv(<span class="st">'data/kemerovo/fire_units.csv'</span>)</span>
 <span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Преобразование формата широты и долготы к float</span></span>
@@ -869,12 +869,12 @@ Name: geometry, dtype: int64</code></pre>
 <span id="cb20-11"><a href="#cb20-11" aria-hidden="true" tabindex="-1"></a>    )</span>
 <span id="cb20-12"><a href="#cb20-12" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb20-13"><a href="#cb20-13" aria-hidden="true" tabindex="-1"></a><span class="co"># Печать данных</span></span>
-<span id="cb20-14"><a href="#cb20-14" aria-hidden="true" tabindex="-1"></a>units</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb20-14"><a href="#cb20-14" aria-hidden="true" tabindex="-1"></a>units</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display" data-execution_count="10">
 <div>
 
 
-<table class="dataframe caption-top table table-sm table-striped small" data-quarto-postprocess="true" data-border="1">
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
 <thead>
 <tr class="header">
 <th data-quarto-table-cell-role="th"></th>
@@ -888,7 +888,7 @@ Name: geometry, dtype: int64</code></pre>
 </thead>
 <tbody>
 <tr class="odd">
-<td data-quarto-table-cell-role="th">0</td>
+<th data-quarto-table-cell-role="th">0</th>
 <td>4 ПСЧ 1 ПСО ФПС ГПС ГУ МЧС России по Кемеровск...</td>
 <td>ФПС</td>
 <td>55.410249</td>
@@ -897,7 +897,7 @@ Name: geometry, dtype: int64</code></pre>
 <td>POINT (86.12135 55.41025)</td>
 </tr>
 <tr class="even">
-<td data-quarto-table-cell-role="th">1</td>
+<th data-quarto-table-cell-role="th">1</th>
 <td>2 ПСЧ 1 ПСО ФПС ГПС ГУ МЧС России по Кемеровс...</td>
 <td>ФПС</td>
 <td>55.316790</td>
@@ -906,7 +906,7 @@ Name: geometry, dtype: int64</code></pre>
 <td>POINT (86.08378 55.31679)</td>
 </tr>
 <tr class="odd">
-<td data-quarto-table-cell-role="th">2</td>
+<th data-quarto-table-cell-role="th">2</th>
 <td>1 ПСЧ 1 ПСО ФПС ГПС ГУ МЧС России по Кемеровск...</td>
 <td>ФПС</td>
 <td>55.359574</td>
@@ -915,7 +915,7 @@ Name: geometry, dtype: int64</code></pre>
 <td>POINT (86.13807 55.35957)</td>
 </tr>
 <tr class="even">
-<td data-quarto-table-cell-role="th">3</td>
+<th data-quarto-table-cell-role="th">3</th>
 <td>5 ПСЧ 1 ПСО ФПС ГПС ГУ МЧС России по Кемеровск...</td>
 <td>ФПС</td>
 <td>55.333876</td>
@@ -924,7 +924,7 @@ Name: geometry, dtype: int64</code></pre>
 <td>POINT (86.14678 55.33388)</td>
 </tr>
 <tr class="odd">
-<td data-quarto-table-cell-role="th">4</td>
+<th data-quarto-table-cell-role="th">4</th>
 <td>3 ПСЧ 1 ПСО ФПС ГПС ГУ МЧС России по Кемеровск...</td>
 <td>ФПС</td>
 <td>55.400358</td>
@@ -933,7 +933,7 @@ Name: geometry, dtype: int64</code></pre>
 <td>POINT (86.00149 55.40036)</td>
 </tr>
 <tr class="even">
-<td data-quarto-table-cell-role="th">5</td>
+<th data-quarto-table-cell-role="th">5</th>
 <td>СПСЧ ФПС ГПС ГУ МЧС России по Кемеровской обла...</td>
 <td>ФПС</td>
 <td>55.352629</td>
@@ -942,7 +942,7 @@ Name: geometry, dtype: int64</code></pre>
 <td>POINT (86.05348 55.35263)</td>
 </tr>
 <tr class="odd">
-<td data-quarto-table-cell-role="th">6</td>
+<th data-quarto-table-cell-role="th">6</th>
 <td>7 ПСЧ 1 ПСО ФПС ГПС ГУ МЧС России по Кемеровск...</td>
 <td>ФПС</td>
 <td>55.522765</td>
@@ -951,7 +951,7 @@ Name: geometry, dtype: int64</code></pre>
 <td>POINT (86.10724 55.52276)</td>
 </tr>
 <tr class="even">
-<td data-quarto-table-cell-role="th">7</td>
+<th data-quarto-table-cell-role="th">7</th>
 <td>ОП 7 ПСЧ 1 ПСО ФПС ГПС ГУ МЧС России по Кемеро...</td>
 <td>ФПС</td>
 <td>55.499469</td>
@@ -966,10 +966,10 @@ Name: geometry, dtype: int64</code></pre>
 </div>
 </div>
 <div id="6b5c0d60" class="cell" data-execution_count="11">
-<div class="sourceCode cell-code" id="cb21"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Печать на карте</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Печать на карте</span></span>
 <span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>ax <span class="op">=</span> borders.boundary.plot(figsize<span class="op">=</span>(<span class="dv">10</span>,<span class="dv">10</span>))</span>
 <span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a>units.plot(ax<span class="op">=</span>ax, markersize<span class="op">=</span><span class="dv">30</span>, marker<span class="op">=</span><span class="st">'*'</span>, color<span class="op">=</span><span class="st">'r'</span>)</span>
-<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a>ax.set_axis_off()</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a>ax.set_axis_off()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
@@ -982,9 +982,9 @@ Name: geometry, dtype: int64</code></pre>
 <section id="сохранение-набора-данных" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="сохранение-набора-данных">Сохранение набора данных</h3>
 <div id="8486ed85" class="cell" data-execution_count="12">
-<div class="sourceCode cell-code" id="cb22"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>units.to_file(<span class="st">'data/kemerovo/fire_units.gpkg'</span>, layer<span class="op">=</span><span class="st">'подразделения'</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>units.to_file(<span class="st">'data/kemerovo/fire_units.gpkg'</span>, layer<span class="op">=</span><span class="st">'подразделения'</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p>Граф улично-дорожной сети (ГДС) является основным видом данных используемых в <code>genesis</code>. Он используется для расчета времени прибытия подразделений пожарной охраны и оценки параметров их прибытия на территории населенного пункта.</p>
+<p>Граф улично-дорожной сети (ГДС) является основным видом данных, используемых в <code>genesis</code>. Он используется для расчёта времени прибытия подразделений пожарной охраны и оценки параметров их прибытия на территории населённого пункта.</p>
 
 
 </section>
@@ -1042,13 +1042,14 @@ Name: geometry, dtype: int64</code></pre>
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

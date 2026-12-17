@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.29">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,10 +10,16 @@
 
 <title>13&nbsp; Работа с большими массивами данных в Osmosis – genesis docs</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -74,10 +80,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-0815c480559380816a4d1ea211a47e91.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c27fdc8e5b00b532d2d5a75ada188648.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f07248834697d125d844cdaf4174b45d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -269,7 +275,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/360_lscp_package.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчетов для нескольких населенных пунктов</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчётов для нескольких населённых пунктов</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -283,7 +289,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="../400_for_developers.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Для Разработчиков</span></a>
+ <span class="menu-text">Для разработчиков</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -322,7 +328,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/465_tools.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки используемые в расчетах</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки, используемые в расчётах</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -360,13 +366,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/900_references.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Ссылки</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../999_discussion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Обсуждение (закрытая часть)</span></a>
+ <span class="menu-text">Литературные источники</span></a>
   </div>
 </li>
     </ul>
@@ -396,11 +396,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#основные-способы-использования-osmosis" id="toc-основные-способы-использования-osmosis" class="nav-link" data-scroll-target="#основные-способы-использования-osmosis"><span class="header-section-number">13.2</span> 🛠️ Основные способы использования Osmosis</a>
   <ul>
   <li><a href="#получение-исходных-данных" id="toc-получение-исходных-данных" class="nav-link" data-scroll-target="#получение-исходных-данных">1. Получение исходных данных</a></li>
-  <li><a href="#получение-файла-pbf-в-котором-остались-только-данные-о-дорогах" id="toc-получение-файла-pbf-в-котором-остались-только-данные-о-дорогах" class="nav-link" data-scroll-target="#получение-файла-pbf-в-котором-остались-только-данные-о-дорогах">2. Получение файла pbf в котором остались только данные о дорогах</a></li>
+  <li><a href="#получение-файла-.pbf-в-котором-остались-только-данные-о-дорогах" id="toc-получение-файла-.pbf-в-котором-остались-только-данные-о-дорогах" class="nav-link" data-scroll-target="#получение-файла-.pbf-в-котором-остались-только-данные-о-дорогах">2. Получение файла <code>.pbf</code>, в котором остались только данные о дорогах</a></li>
   <li><a href="#обрезка-по-полигону-региона" id="toc-обрезка-по-полигону-региона" class="nav-link" data-scroll-target="#обрезка-по-полигону-региона">3. Обрезка по полигону региона</a></li>
   <li><a href="#обрезка-по-границам-прямоугольника" id="toc-обрезка-по-границам-прямоугольника" class="nav-link" data-scroll-target="#обрезка-по-границам-прямоугольника">4. Обрезка по границам прямоугольника</a></li>
   <li><a href="#выгрузка-границ-муниципальных-образований" id="toc-выгрузка-границ-муниципальных-образований" class="nav-link" data-scroll-target="#выгрузка-границ-муниципальных-образований">5. Выгрузка границ муниципальных образований</a></li>
-  <li><a href="#выгрузка-границ-населенных-пунктов" id="toc-выгрузка-границ-населенных-пунктов" class="nav-link" data-scroll-target="#выгрузка-границ-населенных-пунктов">6. Выгрузка границ населенных пунктов</a></li>
+  <li><a href="#выгрузка-границ-населённых-пунктов" id="toc-выгрузка-границ-населённых-пунктов" class="nav-link" data-scroll-target="#выгрузка-границ-населённых-пунктов">6. Выгрузка границ населённых пунктов</a></li>
   </ul></li>
   <li><a href="#полезные-ссылки" id="toc-полезные-ссылки" class="nav-link" data-scroll-target="#полезные-ссылки"><span class="header-section-number">13.3</span> 📚 Полезные ссылки</a></li>
   </ul>
@@ -428,10 +428,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>При работе с большими массивами данных - например пространственными данными для стран, регионов или крпных территориальных единиц - могут возникать проблемы с выгрузкой данных из OpenStreetMap с использованием инструментов OSMnx. Проблемы возникают из-за ограничений на размер файлов, которые могут быть обработаны в рамках одной сессии.</p>
-<p>В таких случаях рекомендуется использовать инструмент Osmosis. Данное консольное приложение позволяет обрабатывать большие объемы данных, используя многопоточность и параллельные вычисления. Это позволяет эффективно манипулировать большими объемами данных на локальных ПК не прибегая к сторонним сервисам.</p>
+<p>При работе с большими массивами данных — например, пространственными данными для стран, регионов или крупных территориальных единиц — могут возникать проблемы с выгрузкой данных из OpenStreetMap с использованием инструментов OSMnx. Проблемы возникают из-за ограничений на размер файлов, которые могут быть обработаны в рамках одной сессии.</p>
+<p>В таких случаях рекомендуется использовать инструмент Osmosis. Данное консольное приложение позволяет обрабатывать большие объёмы данных, используя многопоточность и параллельные вычисления. Это позволяет эффективно манипулировать большими объёмами данных на локальных ПК, не прибегая к сторонним сервисам.</p>
 <p>Osmosis оперирует файлами в форматах <code>.osm.pbf</code>. Наиболее универсальным источником данных является сервис <a href="https://download.geofabrik.de/">Geofabrik</a>.</p>
-<p>Ниже приведено подробное <strong>руководство по установке и основным способам использования приложения Osmosis</strong> на операционной системе <strong>Windows</strong>, основанное на информации с официальной страницы:<br>
+<p>Ниже приведено подробное <strong>руководство по установке и основным способам использования приложения Osmosis</strong> в операционной системе <strong>Windows</strong>, основанное на информации с официальной страницы:<br>
 <a href="https://wiki.openstreetmap.org/wiki/Osmosis/Quick_Install_(Windows)">https://wiki.openstreetmap.org/wiki/Osmosis/Quick_Install_(Windows)</a></p>
 <hr>
 <section id="установка-osmosis-на-windows" class="level2" data-number="13.1">
@@ -444,7 +444,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <ol type="1">
 <li><p>Откройте командную строку (нажмите Win + R → введите <code>cmd</code> → Enter)</p></li>
 <li><p>Введите команду:</p>
-<div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">java</span> <span class="at">-version</span></span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div></li>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">java</span> <span class="at">-version</span></span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>Если отобразится версия Java — всё готово.</p></li>
 <li><p>Если нет — скачайте JRE с официального сайта:<br>
 <a href="https://www.java.com/en/download/">https://www.java.com/en/download/</a><br>
@@ -458,7 +458,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <ol type="1">
 <li>Перейдите на страницу релизов Osmosis на GitHub:<br>
 <a href="https://github.com/openstreetmap/osmosis/releases">https://github.com/openstreetmap/osmosis/releases</a></li>
-<li>Найдите архив с названием <code>osmosis-&lt;version&gt;.zip</code> (настоятельно рекомендуется использовать версию, <code>osmosis-0.48.3.zip</code>)</li>
+<li>Найдите архив с названием <code>osmosis-&lt;version&gt;.zip</code> (настоятельно рекомендуется использовать версию <code>osmosis-0.48.3.zip</code>)</li>
 <li>Скачайте его и сохраните в удобное место (например, на рабочий стол)</li>
 </ol>
 <hr>
@@ -468,7 +468,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <ol type="1">
 <li><p>Распакуйте архив с помощью WinRAR, 7-Zip или проводника Windows.</p></li>
 <li><p>Удалите внешнюю папку <code>osmosis-latest</code>, если она есть.</p></li>
-<li><p>Переименуйте внутреннюю папку, убрав номер версии (например, из <code>osmosis-0.48.3</code> сделать просто <code>osmosis</code>)</p></li>
+<li><p>Переименуйте внутреннюю папку, убрав номер версии (например, из <code>osmosis-0.48.3</code> сделать просто <code>osmosis</code>).</p></li>
 <li><p>Переместите папку в удобное место, например:</p>
 <pre><code>C:\Program Files (x86)\osmosis</code></pre></li>
 </ol>
@@ -506,31 +506,31 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Osmosis — это мощный инструмент для обработки данных OpenStreetMap (OSM). Он позволяет фильтровать, объединять и преобразовывать данные в форматах <code>.osm.pbf</code>, <code>.osm.bz2</code> и др.</p>
 <section id="получение-исходных-данных" class="level3">
 <h3 class="anchored" data-anchor-id="получение-исходных-данных">1. Получение исходных данных</h3>
-<p>Для получения исходных данных можно воспользоваться сервисом <a href="https://download.geofabrik.de/">Geofabrik</a>. Для получения данных по конкретной стране, необходимо выбрать её в списке и нажать на кнопку <code>Download</code>.</p>
+<p>Для получения исходных данных можно воспользоваться сервисом <a href="https://download.geofabrik.de/">Geofabrik</a>. Для получения данных по конкретной стране необходимо выбрать её в списке и нажать кнопку <code>Download</code>.</p>
 </section>
-<section id="получение-файла-pbf-в-котором-остались-только-данные-о-дорогах" class="level3">
-<h3 class="anchored" data-anchor-id="получение-файла-pbf-в-котором-остались-только-данные-о-дорогах">2. Получение файла pbf в котором остались только данные о дорогах</h3>
-<div class="sourceCode" id="cb5"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="ex">osmosis</span> <span class="at">--read-pbf</span> russia-latest.osm.pbf <span class="at">--tf</span> accept-ways highway=motorway,motorway_link,trunk,trunk_link,primary,primary_link,secondary,secondary_link,road,unclassified,tertiary,tertiary_link,living_street,service,residential,corridor,cycleway <span class="at">--tf</span> reject-ways motor_vehicle=no motorcar=no <span class="at">--tf</span> reject-relations <span class="at">--used-node</span> <span class="at">--write-pbf</span> highways-russia.pbf</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<section id="получение-файла-.pbf-в-котором-остались-только-данные-о-дорогах" class="level3">
+<h3 class="anchored" data-anchor-id="получение-файла-.pbf-в-котором-остались-только-данные-о-дорогах">2. Получение файла <code>.pbf</code>, в котором остались только данные о дорогах</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="ex">osmosis</span> <span class="at">--read-pbf</span> russia-latest.osm.pbf <span class="at">--tf</span> accept-ways highway=motorway,motorway_link,trunk,trunk_link,primary,primary_link,secondary,secondary_link,road,unclassified,tertiary,tertiary_link,living_street,service,residential,corridor,cycleway <span class="at">--tf</span> reject-ways motor_vehicle=no motorcar=no <span class="at">--tf</span> reject-relations <span class="at">--used-node</span> <span class="at">--write-pbf</span> highways-russia.pbf</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="обрезка-по-полигону-региона" class="level3">
 <h3 class="anchored" data-anchor-id="обрезка-по-полигону-региона">3. Обрезка по полигону региона</h3>
 <p>Используются полигоны в формате <code>.poly</code>. Полигоны можно создать с использованием расширения для QGIS: <a href="https://docs.nextgis.ru/docs_ngqgis/source/osmpoly_export.html?ysclid=mbhr3vklq6481238900"><code>OSMPOLY_export</code></a></p>
 <p>В примере ниже используется полигон границ <em>Томской области</em>.</p>
-<div class="sourceCode" id="cb6"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="ex">osmosis</span> <span class="at">--read-pbf</span> file=highways-russia.pbf <span class="at">--bounding-polygon</span> file=Tomskaya_oblast.poly completeWays=yes <span class="at">--used-node</span> <span class="at">--write-xml</span> file=highways-tomskaya-obl.osm</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
-<p>В результате в папке <code>osmosis/bin</code> появится файл <code>highways-tomskaya-obl.osm</code> в котором остались только данные о дорогах, которые в дальнейшем можно использовать для построения графа. Этот файл в дальнейшем может быть загружен как ГДС при помощи функции <code>osmnx</code>:</p>
-<div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> ox.graph_from_xml(<span class="st">'osmosis/bin/highways-tomskaya-obl.osm'</span>, retain_all<span class="op">=</span><span class="va">True</span>, simplify<span class="op">=</span><span class="va">False</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="ex">osmosis</span> <span class="at">--read-pbf</span> file=highways-russia.pbf <span class="at">--bounding-polygon</span> file=Tomskaya_oblast.poly completeWays=yes <span class="at">--used-node</span> <span class="at">--write-xml</span> file=highways-tomskaya-obl.osm</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<p>В результате в папке <code>osmosis/bin</code> появится файл <code>highways-tomskaya-obl.osm</code>, в котором остались только данные о дорогах, которые в дальнейшем можно использовать для построения графа. Этот файл может быть загружен как ГДС при помощи функции <code>osmnx</code>:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> ox.graph_from_xml(<span class="st">'osmosis/bin/highways-tomskaya-obl.osm'</span>, retain_all<span class="op">=</span><span class="va">True</span>, simplify<span class="op">=</span><span class="va">False</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="обрезка-по-границам-прямоугольника" class="level3">
 <h3 class="anchored" data-anchor-id="обрезка-по-границам-прямоугольника">4. Обрезка по границам прямоугольника</h3>
-<div class="sourceCode" id="cb8"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="ex">osmosis</span> <span class="at">--read-pbf</span> file=highways-russia.pbf <span class="at">--bounding-box</span> bottom=55.1421745 top=56.0212238 left=36.8031012 right=37.268302 completeWays=yes <span class="at">--used-node</span> <span class="at">--write-xml</span> file=Moscow_bb.osm</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="ex">osmosis</span> <span class="at">--read-pbf</span> file=highways-russia.pbf <span class="at">--bounding-box</span> bottom=55.1421745 top=56.0212238 left=36.8031012 right=37.268302 completeWays=yes <span class="at">--used-node</span> <span class="at">--write-xml</span> file=Moscow_bb.osm</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="выгрузка-границ-муниципальных-образований" class="level3">
 <h3 class="anchored" data-anchor-id="выгрузка-границ-муниципальных-образований">5. Выгрузка границ муниципальных образований</h3>
-<div class="sourceCode" id="cb9"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="ex">osmosis</span> <span class="at">--read-pbf</span> russia-latest.osm.pbf <span class="at">--tf</span> accept-relations boundary=administrative admin_level=4,6 <span class="at">--write-pbf</span> bounds-4-6-russia.pbf</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="ex">osmosis</span> <span class="at">--read-pbf</span> russia-latest.osm.pbf <span class="at">--tf</span> accept-relations boundary=administrative admin_level=4,6 <span class="at">--write-pbf</span> bounds-4-6-russia.pbf</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
-<section id="выгрузка-границ-населенных-пунктов" class="level3">
-<h3 class="anchored" data-anchor-id="выгрузка-границ-населенных-пунктов">6. Выгрузка границ населенных пунктов</h3>
-<div class="sourceCode" id="cb10"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="ex">osmosis</span> <span class="at">--read-pbf</span> russia-latest.osm.pbf <span class="at">--tf</span> accept-relations place=city,town,village,hamlet,suburb,quarter,neighbourhood,island <span class="at">--write-pbf</span> places-russia.pbf</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<section id="выгрузка-границ-населённых-пунктов" class="level3">
+<h3 class="anchored" data-anchor-id="выгрузка-границ-населённых-пунктов">6. Выгрузка границ населённых пунктов</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="ex">osmosis</span> <span class="at">--read-pbf</span> russia-latest.osm.pbf <span class="at">--tf</span> accept-relations place=city,town,village,hamlet,suburb,quarter,neighbourhood,island <span class="at">--write-pbf</span> places-russia.pbf</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <hr>
 </section>
 </section>
@@ -597,13 +597,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy
@@ -947,13 +948,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../pages/360_lscp_package.html" class="pagination-link" aria-label="Проведение расчетов для нескольких населенных пунктов">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчетов для нескольких населенных пунктов</span></span>
+      <a href="../pages/360_lscp_package.html" class="pagination-link" aria-label="Проведение расчётов для нескольких населённых пунктов">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчётов для нескольких населённых пунктов</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../400_for_developers.html" class="pagination-link" aria-label="Для Разработчиков">
-        <span class="nav-page-text">Для Разработчиков</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../400_for_developers.html" class="pagination-link" aria-label="Для разработчиков">
+        <span class="nav-page-text">Для разработчиков</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

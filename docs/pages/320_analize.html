@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.29">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,10 +10,16 @@
 
 <title>8&nbsp; Анализ результатов моделирования – genesis docs</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -74,10 +80,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-0815c480559380816a4d1ea211a47e91.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c27fdc8e5b00b532d2d5a75ada188648.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f07248834697d125d844cdaf4174b45d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -272,7 +278,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/360_lscp_package.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчетов для нескольких населенных пунктов</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчётов для нескольких населённых пунктов</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -286,7 +292,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="../400_for_developers.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Для Разработчиков</span></a>
+ <span class="menu-text">Для разработчиков</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -325,7 +331,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/465_tools.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки используемые в расчетах</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки, используемые в расчётах</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -363,13 +369,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/900_references.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Ссылки</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../999_discussion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Обсуждение (закрытая часть)</span></a>
+ <span class="menu-text">Литературные источники</span></a>
   </div>
 </li>
     </ul>
@@ -419,7 +419,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <section id="общие-сведения" class="level2" data-number="8.1">
 <h2 data-number="8.1" class="anchored" data-anchor-id="общие-сведения"><span class="header-section-number">8.1</span> Общие сведения</h2>
-<p>Как видно из раздела <strong>Моделирование параметров прибытия подразделений пожарной охраны</strong>, пользователь может самостоятельно проанализировать результаты моделирования. Однако, для дальнейшего конструирования алгоритмов решения задач определения дислокации подразделений пожарной охраны требуются предопределенные функции. В роли таких функций выступают класс-функции метрик.</p>
+<p>Как видно из раздела <strong>Моделирование параметров прибытия подразделений пожарной охраны</strong>, пользователь может самостоятельно проанализировать результаты моделирования. Однако для дальнейшего конструирования алгоритмов решения задач определения дислокации подразделений пожарной охраны требуются предопределённые функции. В роли таких функций выступают класс-функции метрик.</p>
 <div class="cell" data-layout-align="default">
 <div class="cell-output-display">
 <div>
@@ -443,7 +443,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         ---
         Зоны прикрытия")
 
-  metrics[**МЕТРИКИ**]
+  metrics["**МЕТРИКИ**"]
         
   model -.-&gt; result
   metrics --&gt; analyze
@@ -455,13 +455,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<p>В <strong>Генезис</strong> реализованы следующие метрики: - Применительно к узлам ГДС (в практических расчетах интереса преимущественно не представляют, поэтому более подробно рассматриваются в разделе <strong>Для разработчиков</strong>): - <code>genesis.metrics.ArrivalTime</code>: метрики времени прибытия - <code>genesis.metrics.CoverIndex</code>: метрики индекса прикрытия - Применительно к зданиям: - <code>fire_units.metrics.ArrivalTimeBuilding</code>: метрики времени прибытия - <code>fire_units.metrics.CoverIndexBuilding</code>: метрики индекса прикрытия - <code>fire_units.metrics.CoverIndexValue</code>: метрики взвешенного индекса прикрытия</p>
+<p>В <strong>Генезис</strong> реализованы следующие метрики: - Применительно к узлам ГДС (в практических расчётах интереса преимущественно не представляют, поэтому более подробно рассматриваются в разделе <strong>Для разработчиков</strong>): - <code>genesis.metrics.ArrivalTime</code>: метрики времени прибытия - <code>genesis.metrics.CoverIndex</code>: метрики индекса прикрытия - Применительно к зданиям: - <code>fire_units.metrics.ArrivalTimeBuilding</code>: метрики времени прибытия - <code>fire_units.metrics.CoverIndexBuilding</code>: метрики индекса прикрытия - <code>fire_units.metrics.CoverIndexValue</code>: метрики взвешенного индекса прикрытия</p>
 </section>
 <section id="метрики" class="level2" data-number="8.2">
 <h2 data-number="8.2" class="anchored" data-anchor-id="метрики"><span class="header-section-number">8.2</span> Метрики</h2>
 <p>Загрузка основных библиотек</p>
 <div id="42be084d" class="cell" data-execution_count="1">
-<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> osmnx <span class="im">as</span> ox</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> geopandas <span class="im">as</span> gpd</span>
@@ -477,7 +477,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>      <span class="st">'</span><span class="ch">\n</span><span class="st">Pandas:'</span>, pd.__version__,</span>
 <span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>      <span class="st">'</span><span class="ch">\n</span><span class="st">Contextily'</span>, ctx.__version__,</span>
 <span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>      <span class="st">'</span><span class="ch">\n</span><span class="st">genesis:'</span>, genesis.__version__,</span>
-<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>      )</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>      )</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>OSMnx: 2.0.1 
 GeoPandas: 1.0.1 
@@ -486,9 +486,9 @@ Contextily 1.6.2
 genesis: 0.1.035</code></pre>
 </div>
 </div>
-<p>Расчет тестовых результатов моделирования (состояния)</p>
+<p>Расчёт тестовых результатов моделирования (состояния)</p>
 <div id="8aca449e" class="cell" data-execution_count="3">
-<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.states <span class="im">import</span> FirstArrivalUnitState</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.states <span class="im">import</span> FirstArrivalUnitState</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> graphs.speeds <span class="im">import</span> set_graph_travel_times, kmh_to_mm</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> fire_units.settings <span class="im">import</span> DEFAULT_SPEEDS</span>
 <span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a></span>
@@ -526,7 +526,7 @@ genesis: 0.1.035</code></pre>
 <span id="cb3-36"><a href="#cb3-36" aria-hidden="true" tabindex="-1"></a>                                              centroids.y</span>
 <span id="cb3-37"><a href="#cb3-37" aria-hidden="true" tabindex="-1"></a>                                              )</span>
 <span id="cb3-38"><a href="#cb3-38" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-39"><a href="#cb3-39" aria-hidden="true" tabindex="-1"></a><span class="co">## Загрузка границ населенного пункта</span></span>
+<span id="cb3-39"><a href="#cb3-39" aria-hidden="true" tabindex="-1"></a><span class="co">## Загрузка границ населённого пункта</span></span>
 <span id="cb3-40"><a href="#cb3-40" aria-hidden="true" tabindex="-1"></a>borders <span class="op">=</span> gpd.read_file(<span class="st">'data/kemerovo/borders.gpkg'</span>)</span>
 <span id="cb3-41"><a href="#cb3-41" aria-hidden="true" tabindex="-1"></a><span class="co">## Получение маски узлов графа (потенциальных мест возникновения пожара)</span></span>
 <span id="cb3-42"><a href="#cb3-42" aria-hidden="true" tabindex="-1"></a>g_nodes <span class="op">=</span> ox.graph_to_gdfs(G, edges<span class="op">=</span><span class="va">False</span>)</span>
@@ -535,23 +535,23 @@ genesis: 0.1.035</code></pre>
 <span id="cb3-45"><a href="#cb3-45" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-46"><a href="#cb3-46" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-47"><a href="#cb3-47" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. Сборка решения</span></span>
-<span id="cb3-48"><a href="#cb3-48" aria-hidden="true" tabindex="-1"></a><span class="co">## Выбор алгоритма моделирования </span></span>
-<span id="cb3-49"><a href="#cb3-49" aria-hidden="true" tabindex="-1"></a><span class="co">## (алгоритмы расчета расчета кратчайшего пути</span></span>
+<span id="cb3-48"><a href="#cb3-48" aria-hidden="true" tabindex="-1"></a><span class="co">## Выбор алгоритма моделирования</span></span>
+<span id="cb3-49"><a href="#cb3-49" aria-hidden="true" tabindex="-1"></a><span class="co">## Алгоритмы расчёта кратчайшего пути</span></span>
 <span id="cb3-50"><a href="#cb3-50" aria-hidden="true" tabindex="-1"></a><span class="co">## и времени следования установлены по умолчанию)</span></span>
 <span id="cb3-51"><a href="#cb3-51" aria-hidden="true" tabindex="-1"></a>state <span class="op">=</span> FirstArrivalUnitState()</span>
 <span id="cb3-52"><a href="#cb3-52" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-53"><a href="#cb3-53" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-54"><a href="#cb3-54" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. Моделирование параметров прибытия</span></span>
-<span id="cb3-55"><a href="#cb3-55" aria-hidden="true" tabindex="-1"></a>times, nearest <span class="op">=</span> state(env<span class="op">=</span>G, points<span class="op">=</span>units_dict, area<span class="op">=</span>nodes_mask)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb3-55"><a href="#cb3-55" aria-hidden="true" tabindex="-1"></a>times, nearest <span class="op">=</span> state(env<span class="op">=</span>G, points<span class="op">=</span>units_dict, area<span class="op">=</span>nodes_mask)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <section id="метрики-времени-прибытия" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="метрики-времени-прибытия">Метрики времени прибытия</h3>
 <p>Для оценки времени прибытия к зданиям используется функция <code>fire_units.metrics.ArrivalTimeBuilding</code>.</p>
 <div id="58cba397" class="cell" data-execution_count="4">
-<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> fire_units.metrics <span class="im">import</span> ArrivalTimeBuilding</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> fire_units.metrics <span class="im">import</span> ArrivalTimeBuilding</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчет среднего времени прибытия ко всем зданиям (по умолчанию)</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчёт среднего времени прибытия ко всем зданиям (по умолчанию)</span></span>
 <span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="co">## Настройка метрики</span></span>
 <span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>metric_function <span class="op">=</span> ArrivalTimeBuilding(buildings)</span>
 <span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a><span class="co">## Вычисление метрики</span></span>
@@ -560,7 +560,7 @@ genesis: 0.1.035</code></pre>
 <span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> <span class="bu">round</span>(result, <span class="dv">1</span>)</span>
 <span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Среднее время прибытия:     '</span>, result, <span class="st">'мин'</span>)</span>
 <span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчет максимального времени прибытия ко всем зданиям</span></span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчёт максимального времени прибытия ко всем зданиям</span></span>
 <span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a><span class="co">## Настройка метрики</span></span>
 <span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>metric_function <span class="op">=</span> ArrivalTimeBuilding(buildings, f <span class="op">=</span> np.<span class="bu">max</span>)</span>
 <span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a><span class="co">## Вычисление метрики</span></span>
@@ -569,7 +569,7 @@ genesis: 0.1.035</code></pre>
 <span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> <span class="bu">round</span>(result, <span class="dv">1</span>)</span>
 <span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Максимальное время прибытия:'</span>, result, <span class="st">'мин'</span>)</span>
 <span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчет медианного времени прибытия ко всем зданиям</span></span>
+<span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчёт медианного времени прибытия ко всем зданиям</span></span>
 <span id="cb4-23"><a href="#cb4-23" aria-hidden="true" tabindex="-1"></a><span class="co">## Настройка метрики</span></span>
 <span id="cb4-24"><a href="#cb4-24" aria-hidden="true" tabindex="-1"></a>metric_function <span class="op">=</span> ArrivalTimeBuilding(buildings, f <span class="op">=</span> np.median)</span>
 <span id="cb4-25"><a href="#cb4-25" aria-hidden="true" tabindex="-1"></a><span class="co">## Вычисление метрики</span></span>
@@ -578,14 +578,14 @@ genesis: 0.1.035</code></pre>
 <span id="cb4-28"><a href="#cb4-28" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> <span class="bu">round</span>(result, <span class="dv">1</span>)</span>
 <span id="cb4-29"><a href="#cb4-29" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Медиана времени прибытия:   '</span>, result, <span class="st">'мин'</span>)</span>
 <span id="cb4-30"><a href="#cb4-30" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-31"><a href="#cb4-31" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчет стандартного отклонения времени прибытия ко всем зданиям</span></span>
+<span id="cb4-31"><a href="#cb4-31" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчёт стандартного отклонения времени прибытия ко всем зданиям</span></span>
 <span id="cb4-32"><a href="#cb4-32" aria-hidden="true" tabindex="-1"></a><span class="co">## Настройка метрики</span></span>
 <span id="cb4-33"><a href="#cb4-33" aria-hidden="true" tabindex="-1"></a>metric_function <span class="op">=</span> ArrivalTimeBuilding(buildings, f <span class="op">=</span> np.std)</span>
 <span id="cb4-34"><a href="#cb4-34" aria-hidden="true" tabindex="-1"></a><span class="co">## Вычисление метрики</span></span>
 <span id="cb4-35"><a href="#cb4-35" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> metric_function(times)</span>
 <span id="cb4-36"><a href="#cb4-36" aria-hidden="true" tabindex="-1"></a><span class="co"># Округление</span></span>
 <span id="cb4-37"><a href="#cb4-37" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> <span class="bu">round</span>(result, <span class="dv">1</span>)</span>
-<span id="cb4-38"><a href="#cb4-38" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Ст.откл. времени прибытия:  '</span>, result, <span class="st">'мин'</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb4-38"><a href="#cb4-38" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Ст.откл. времени прибытия:  '</span>, result, <span class="st">'мин'</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>Среднее время прибытия:      9.1 мин
 Максимальное время прибытия: 28.4 мин
@@ -598,10 +598,10 @@ genesis: 0.1.035</code></pre>
 <h3 class="unnumbered anchored" data-anchor-id="метрики-индекса-прикрытия">Метрики индекса прикрытия</h3>
 <p>Для оценки индекса прикрытия зданий используется функция <code>fire_units.metrics.CoverIndexBuilding</code>.</p>
 <div id="b4e42d50" class="cell" data-execution_count="5">
-<div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> fire_units.metrics <span class="im">import</span> CoverIndexBuilding</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> fire_units.metrics <span class="im">import</span> CoverIndexBuilding</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчет индекса прикрытия для 10 минутной зоны (ИП-10, по умолчанию)</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчёт индекса прикрытия для 10-минутной зоны (ИП-10, по умолчанию)</span></span>
 <span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="co">## Настройка метрики</span></span>
 <span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>metric_function <span class="op">=</span> CoverIndexBuilding(buildings)</span>
 <span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a><span class="co">## Вычисление метрики</span></span>
@@ -610,14 +610,14 @@ genesis: 0.1.035</code></pre>
 <span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> <span class="bu">round</span>(result, <span class="dv">1</span>)</span>
 <span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'ИП-10: '</span>, result, <span class="st">'%'</span>)</span>
 <span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчет индекса прикрытия для 20 минутной зоны (ИП-20)</span></span>
+<span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчёт индекса прикрытия для 20-минутной зоны (ИП-20)</span></span>
 <span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a><span class="co">## Настройка метрики</span></span>
 <span id="cb6-15"><a href="#cb6-15" aria-hidden="true" tabindex="-1"></a>metric_function <span class="op">=</span> CoverIndexBuilding(buildings, ip_val<span class="op">=</span><span class="dv">20</span>)</span>
 <span id="cb6-16"><a href="#cb6-16" aria-hidden="true" tabindex="-1"></a><span class="co">## Вычисление метрики</span></span>
 <span id="cb6-17"><a href="#cb6-17" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> metric_function(times)</span>
 <span id="cb6-18"><a href="#cb6-18" aria-hidden="true" tabindex="-1"></a><span class="co"># Округление</span></span>
 <span id="cb6-19"><a href="#cb6-19" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> <span class="bu">round</span>(result, <span class="dv">1</span>)</span>
-<span id="cb6-20"><a href="#cb6-20" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'ИП-20: '</span>, result, <span class="st">'%'</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb6-20"><a href="#cb6-20" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'ИП-20: '</span>, result, <span class="st">'%'</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>ИП-10:  72.5 %
 ИП-20:  93.6 %</code></pre>
@@ -628,15 +628,15 @@ genesis: 0.1.035</code></pre>
 <h3 class="unnumbered anchored" data-anchor-id="метрика-взвешенного-индекса-прикрытия">Метрика взвешенного индекса прикрытия</h3>
 <p>Для оценки взвешенного индекса прикрытия используется функция <code>fire_units.metrics.CoverIndexValue</code>.</p>
 <p>Данная метрика подходит для определения индекса прикрытия не самих объектов, а некоторого их атрибутивного значения. В роли последнего может выступать, например, количество жильцов, этажность, значимость объекта или любые пользовательские значения.</p>
-<p>Данную метрику рекомендуется применять для оценки прикрытия населенных пунктов при расчете расчете потребности в ПСЧ крупных территориальных образований (муниципальные образования, субъекты Федерации и т.д.)</p>
-<div id="c4add4e2" class="cell" data-execution_count="6">
-<div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> fire_units.metrics <span class="im">import</span> CoverIndexValue</span>
+<p>Данную метрику рекомендуется применять для оценки прикрытия населённых пунктов при расчёте потребности в ПСЧ крупных территориальных образований (муниципальные образования, субъекты Федерации и т. д.).</p>
+<div id="c4add4e2" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.metrics <span class="im">import</span> CoverIndexValue</span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a><span class="co"># В качестве веса будем использовать площадь зданий:</span></span>
 <span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>buildings[<span class="st">'area'</span>] <span class="op">=</span> ox.projection.project_gdf(buildings).area</span>
 <span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчет взвешенного индекса прикрытия для 10 минутной зоны (ИП-10, по умолчанию)</span></span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчёт взвешенного индекса прикрытия для 10-минутной зоны (ИП-10, по умолчанию)</span></span>
 <span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a><span class="co">## Настройка метрики</span></span>
 <span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>metric_function <span class="op">=</span> CoverIndexValue(buildings, value_field<span class="op">=</span><span class="st">'area'</span>)</span>
 <span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a><span class="co">## Вычисление метрики</span></span>
@@ -645,14 +645,14 @@ genesis: 0.1.035</code></pre>
 <span id="cb8-13"><a href="#cb8-13" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> <span class="bu">round</span>(result, <span class="dv">1</span>)</span>
 <span id="cb8-14"><a href="#cb8-14" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'ИП-10 (по площади): '</span>, result, <span class="st">'%'</span>)</span>
 <span id="cb8-15"><a href="#cb8-15" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-16"><a href="#cb8-16" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчет взвешенного индекса прикрытия для 20 минутной зоны (ИП-20, по умолчанию)</span></span>
+<span id="cb8-16"><a href="#cb8-16" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчёт взвешенного индекса прикрытия для 20-минутной зоны (ИП-20, по умолчанию)</span></span>
 <span id="cb8-17"><a href="#cb8-17" aria-hidden="true" tabindex="-1"></a><span class="co">## Настройка метрики</span></span>
 <span id="cb8-18"><a href="#cb8-18" aria-hidden="true" tabindex="-1"></a>metric_function <span class="op">=</span> CoverIndexValue(buildings, value_field<span class="op">=</span><span class="st">'area'</span>, ip_val<span class="op">=</span><span class="dv">20</span>)</span>
 <span id="cb8-19"><a href="#cb8-19" aria-hidden="true" tabindex="-1"></a><span class="co">## Вычисление метрики</span></span>
 <span id="cb8-20"><a href="#cb8-20" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> metric_function(times)</span>
 <span id="cb8-21"><a href="#cb8-21" aria-hidden="true" tabindex="-1"></a><span class="co"># Округление</span></span>
 <span id="cb8-22"><a href="#cb8-22" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> <span class="bu">round</span>(result, <span class="dv">1</span>)</span>
-<span id="cb8-23"><a href="#cb8-23" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'ИП-20 (по площади): '</span>, result, <span class="st">'%'</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb8-23"><a href="#cb8-23" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'ИП-20 (по площади): '</span>, result, <span class="st">'%'</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>ИП-10 (по площади):  78.6 %
 ИП-20 (по площади):  96.9 %</code></pre>
@@ -664,21 +664,21 @@ genesis: 0.1.035</code></pre>
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Важно
+<span class="screen-reader-only">Важное уведомление</span>Важно
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Моделирование состояния прибытия пожарных подразделений с использованием <code>genesis.states.FirstArrivalUnitState</code> и <code>genesis.states.ArrivalTimeMatrixState</code> имеет существенные различия связанные с особенностями расчета, поэтому результаты анализа, полученные с их помощью могут незначительно отличаться.</p>
+<p>Моделирование состояния прибытия пожарных подразделений с использованием <code>genesis.states.FirstArrivalUnitState</code> и <code>genesis.states.ArrivalTimeMatrixState</code> имеет существенные различия, связанные с особенностями расчёта, поэтому результаты анализа, полученные с их помощью, могут незначительно отличаться.</p>
 </div>
 </div>
 </section>
 </section>
 <section id="анализ-областей-прикрытых-подразделениями" class="level2" data-number="8.3">
 <h2 data-number="8.3" class="anchored" data-anchor-id="анализ-областей-прикрытых-подразделениями"><span class="header-section-number">8.3</span> Анализ областей прикрытых подразделениями</h2>
-<p>Анализ выполняется путем построения карты на которой можно увидеть области в которые подразделения прибывают за нормативное время и в которые не успевают.</p>
+<p>Анализ выполняется путём построения карты, на которой можно увидеть области, в которые подразделения прибывают за нормативное время, и области, в которые они не успевают.</p>
 <p>Также полезно увидеть области обслуживания каждой ПСЧ.</p>
 <div id="2a320a8a" class="cell" data-execution_count="7">
-<div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Дополнение данных о зданиях данными результатами моделирования (по полю `node`)</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Дополнение данных о зданиях данными результатами моделирования (по полю `node`)</span></span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>buildings_s <span class="op">=</span> buildings.copy()</span>
 <span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>buildings_s <span class="op">=</span> buildings_s.merge(times, left_on<span class="op">=</span><span class="st">'node'</span>, right_index<span class="op">=</span><span class="va">True</span>)</span>
 <span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>buildings_s <span class="op">=</span> buildings_s.merge(nearest, left_on<span class="op">=</span><span class="st">'node'</span>, right_index<span class="op">=</span><span class="va">True</span>)</span>
@@ -706,7 +706,7 @@ genesis: 0.1.035</code></pre>
 <span id="cb10-26"><a href="#cb10-26" aria-hidden="true" tabindex="-1"></a>buildings_s.plot(ax<span class="op">=</span>ax2, facecolor<span class="op">=</span>bld_clrs, edgecolor<span class="op">=</span>bld_clrs)</span>
 <span id="cb10-27"><a href="#cb10-27" aria-hidden="true" tabindex="-1"></a>units.plot(ax<span class="op">=</span>ax2, color<span class="op">=</span><span class="st">'red'</span>, markersize<span class="op">=</span><span class="dv">50</span>, marker<span class="op">=</span><span class="st">'*'</span>, label<span class="op">=</span><span class="st">'Пожарные подразделения'</span>)</span>
 <span id="cb10-28"><a href="#cb10-28" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb10-29"><a href="#cb10-29" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb10-29"><a href="#cb10-29" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>Результатов моделирования: 16792
 Количество зданий: 37468</code></pre>
@@ -722,23 +722,23 @@ genesis: 0.1.035</code></pre>
 </section>
 <section id="анализ-областей-пересечения-зон-рекомендуемого-размещения-псч-по-сп-11.13130.2009" class="level2" data-number="8.4">
 <h2 data-number="8.4" class="anchored" data-anchor-id="анализ-областей-пересечения-зон-рекомендуемого-размещения-псч-по-сп-11.13130.2009"><span class="header-section-number">8.4</span> Анализ областей пересечения зон рекомендуемого размещения ПСЧ (по СП 11.13130.2009)</h2>
-<p>Для анализа требуется матрица прибытия, получаемая с использованием функции <code>genesis.states.get_atm</code>. Более подробно см. <strong>Моделирование параметров прибытия подразделений пожарной охраны</strong>.</p>
+<p>Для анализа требуется матрица прибытия, получаемая с использованием функции <code>genesis.states.get_atm</code>. Более подробно см. в разделе <strong>Моделирование параметров прибытия подразделений пожарной охраны</strong>.</p>
 <div id="0ef30cc9" class="cell">
-<div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.states <span class="im">import</span> get_atm</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.states <span class="im">import</span> get_atm</span>
 <span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>matrix <span class="op">=</span> get_atm(G, </span>
 <span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>                 data             <span class="op">=</span> buildings,</span>
-<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>                 data_sample_size <span class="op">=</span> <span class="dv">1000</span>,       <span class="co"># Размер выборки (чем меньше, тем быстрее расчет, но ниже точность)</span></span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>                 data_sample_size <span class="op">=</span> <span class="dv">1000</span>,       <span class="co"># Размер выборки (чем меньше, тем быстрее расчёт, но ниже точность)</span></span>
 <span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>                 cutoff           <span class="op">=</span> <span class="dv">10</span>,         <span class="co"># Допустимое время прибытия</span></span>
 <span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>                 )</span>
-<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Размер матрицы:'</span>, matrix.shape)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Размер матрицы:'</span>, matrix.shape)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>|########################################| 100.0%
 Размер матрицы: (901, 17766)</code></pre>
 </div>
 </div>
 <div id="a048529d" class="cell" data-execution_count="32">
-<div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Подсчитываем количество пространственных зон размещения пожарных депо</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Подсчитываем количество пространственных зон размещения пожарных депо</span></span>
 <span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a><span class="co"># пересекающихся в каждом из узлов ГДС</span></span>
 <span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>areas_count <span class="op">=</span> (matrix<span class="op">&lt;=</span><span class="dv">10</span>).<span class="bu">sum</span>(axis<span class="op">=</span><span class="dv">0</span>)</span>
 <span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a></span>
@@ -751,7 +751,7 @@ genesis: 0.1.035</code></pre>
 <span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a>borders.plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'#fcfcd9'</span>, edgecolor<span class="op">=</span><span class="st">'black'</span>)</span>
 <span id="cb14-12"><a href="#cb14-12" aria-hidden="true" tabindex="-1"></a>g_nodes.plot(ax<span class="op">=</span>ax, column<span class="op">=</span><span class="st">'areas_count'</span>, cmap<span class="op">=</span><span class="st">'viridis'</span>, markersize<span class="op">=</span><span class="dv">1</span>, legend<span class="op">=</span><span class="va">True</span>)</span>
 <span id="cb14-13"><a href="#cb14-13" aria-hidden="true" tabindex="-1"></a>ax.set_axis_off()</span>
-<span id="cb14-14"><a href="#cb14-14" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb14-14"><a href="#cb14-14" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
@@ -763,17 +763,17 @@ genesis: 0.1.035</code></pre>
 </section>
 <section id="определение-границ-районов-выезда" class="level2" data-number="8.5">
 <h2 data-number="8.5" class="anchored" data-anchor-id="определение-границ-районов-выезда"><span class="header-section-number">8.5</span> Определение границ районов выезда</h2>
-<p>Для большинства пользователей более удобным представляется использование для определения оптимальных границ районов выезда встроенных инструментов приложения QGIS. Расчет границ районов выезда с использованием Python приводится в разделе <strong>Для разработчиков</strong>.</p>
+<p>Для большинства пользователей более удобным представляется использование для определения оптимальных границ районов выезда встроенных инструментов приложения QGIS. Расчёт границ районов выезда с использованием Python приводится в разделе <strong>Для разработчиков</strong>.</p>
 <p>Шаг 1. Сохранение результатов моделирования как GeoPackage</p>
 <div id="7408c870" class="cell">
-<div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Дополнение данных о зданиях данными результатами моделирования (по полю `node`)</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Дополнение данных о зданиях данными результатами моделирования (по полю `node`)</span></span>
 <span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>buildings <span class="op">=</span> buildings.merge(nearest, left_on<span class="op">=</span><span class="st">'node'</span>, right_index<span class="op">=</span><span class="va">True</span>)</span>
 <span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Замена полигональной геометрии на центроиды с перепроецированием в локальную СК</span></span>
 <span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>buildings.geometry <span class="op">=</span> ox.projection.project_gdf(buildings).centroid</span>
 <span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Сохранение результатов моделирования</span></span>
-<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a>buildings[[<span class="st">'nearest'</span>, <span class="st">'geometry'</span>]].to_file(<span class="st">'data/kemerovo/buildings.gpkg'</span>, layer<span class="op">=</span><span class="st">'nearest'</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a>buildings[[<span class="st">'nearest'</span>, <span class="st">'geometry'</span>]].to_file(<span class="st">'data/kemerovo/buildings.gpkg'</span>, layer<span class="op">=</span><span class="st">'nearest'</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>Шаг 2. Добавление слоя с результатами моделирования на карту QGIS</p>
 <p><img src="imgs/borders_0.png" class="img-fluid"></p>
@@ -784,11 +784,11 @@ genesis: 0.1.035</code></pre>
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Ячейки Вороного
+<span class="screen-reader-only">Уведомление</span>Ячейки Вороного
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Такой способ разделения пространства при котором оно будет разбито на ячейки, каждая точка которой будет относиться к ближайшей к ней точке.</p>
+<p>Такой способ разделения пространства, при котором оно разбивается на ячейки, а каждая точка относится к ближайшей к ней точке.</p>
 </div>
 </div>
 <div id="fig-borders-menu" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -811,18 +811,18 @@ genesis: 0.1.035</code></pre>
 </figcaption>
 </figure>
 </div>
-<p>Рекомендуется указывать <strong>Область буфера</strong> более 0%, исходя из границ населенного пункта.</p>
+<p>Рекомендуется указывать <strong>Область буфера</strong> более 0%, исходя из границ населённого пункта.</p>
 <div id="fig-borders-voronoi" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-borders-voronoi-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="imgs/borders_3.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-borders-voronoi-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Рисунок&nbsp;8.3– Ячейки вороного
+Рисунок&nbsp;8.3– Ячейки Вороного
 </figcaption>
 </figure>
 </div>
-<p>Шаг 4. Объединение ячеек вороного по признаку ближайшего подразделения</p>
+<p>Шаг 4. Объединение ячеек Вороного по признаку ближайшего подразделения</p>
 <div id="fig-voronoi-menu" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-voronoi-menu-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -839,22 +839,22 @@ genesis: 0.1.035</code></pre>
 <img src="imgs/borders_5.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-voronoi-algset-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Рисунок&nbsp;8.5– Настройки алгоритма Объединения по признаку
+Рисунок&nbsp;8.5– Настройки алгоритма объединения по признаку
 </figcaption>
 </figure>
 </div>
-<p>В настройках алгоритма необходимо указать поле <code>nearest</code>, как признак объединения.</p>
+<p>В настройках алгоритма необходимо указать поле <code>nearest</code> как признак объединения.</p>
 <div id="fig-voronoi-result" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-voronoi-result-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="imgs/borders_6.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-voronoi-result-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Рисунок&nbsp;8.6– Объединенные ячейки - видно, что они выходят за границы населенного пункта
+Рисунок&nbsp;8.6– Объединённые ячейки — видно, что они выходят за границы населённого пункта
 </figcaption>
 </figure>
 </div>
-<p>Шаг 5. Обрезка полученных полигонов по границе населенного пункта.</p>
+<p>Шаг 5. Обрезка полученных полигонов по границе населённого пункта.</p>
 <div id="fig-cut-menu" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-cut-menu-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -881,7 +881,7 @@ genesis: 0.1.035</code></pre>
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Важно
+<span class="screen-reader-only">Важное уведомление</span>Важно
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -894,7 +894,7 @@ genesis: 0.1.035</code></pre>
 <img src="imgs/borders_9.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-cut-result-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Рисунок&nbsp;8.9– Результат обрезки по границам населенного пункта
+Рисунок&nbsp;8.9– Результат обрезки по границам населённого пункта
 </figcaption>
 </figure>
 </div>
@@ -954,13 +954,14 @@ genesis: 0.1.035</code></pre>
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

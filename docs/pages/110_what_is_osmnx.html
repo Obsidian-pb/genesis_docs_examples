@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.29">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,10 +10,16 @@
 
 <title>3&nbsp; Основные сведения о библиотеке OSMnx – genesis docs</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -79,7 +85,7 @@ div.csl-indent {
 }</style>
 
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js" integrity="sha512-bLT0Qm9VnAYZDflyKcBaQ2gg0hSYNQrJ8RilYldYQ1FxQYoCLtUjuuRuZo+fjqhx/qtq/1itJ0C2ejDxltZVFg==" crossorigin="anonymous"></script><script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js" integrity="sha384-ZvpUoO/+PpLXR1lu4jmpXWu80pZlYUAfxl5NsBMWOEPSjUn/6Z/hRTt8+pR6L4N2" crossorigin="anonymous"></script><script src="../site_libs/quarto-nav/quarto-nav.js"></script>
 <script src="../site_libs/quarto-nav/headroom.min.js"></script>
 <script src="../site_libs/clipboard/clipboard.min.js"></script>
 <script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
@@ -94,10 +100,10 @@ div.csl-indent {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-0815c480559380816a4d1ea211a47e91.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c27fdc8e5b00b532d2d5a75ada188648.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f07248834697d125d844cdaf4174b45d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -125,7 +131,7 @@ div.csl-indent {
     "search-label": "Поиск"
   }
 }</script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js" integrity="sha512-c3Nl8+7g4LMSTdrm621y7kf9v3SDPnhxLNhcjFJbKECVnmZHTdo+IRO05sNLTH/D3vA6u1X32ehoLC7WFVdheg==" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/requirejs@2.3.6/require.min.js" integrity="sha384-c9c+LnTbwQ3aujuU7ULEPVvgLs+Fn6fJUvIGTsuu1ZcCf11fiEubah0ttpca4ntM sha384-6V1/AdqZRWk1KAlWbKBlGhN7VG4iE/yAZcO6NZPMF8od0vukrvr0tg4qY6NSrItx" crossorigin="anonymous"></script>
 
 <script type="application/javascript">define('jquery', [],function() {return window.jQuery;})</script>
 
@@ -292,7 +298,7 @@ div.csl-indent {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/360_lscp_package.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчетов для нескольких населенных пунктов</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчётов для нескольких населённых пунктов</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -306,7 +312,7 @@ div.csl-indent {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="../400_for_developers.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Для Разработчиков</span></a>
+ <span class="menu-text">Для разработчиков</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -345,7 +351,7 @@ div.csl-indent {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/465_tools.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки используемые в расчетах</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки, используемые в расчётах</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -383,13 +389,7 @@ div.csl-indent {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/900_references.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Ссылки</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../999_discussion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Обсуждение (закрытая часть)</span></a>
+ <span class="menu-text">Литературные источники</span></a>
   </div>
 </li>
     </ul>
@@ -402,25 +402,25 @@ div.csl-indent {
     <h2 id="toc-title">Содержание</h2>
    
   <ul>
-  <li><a href="#общая-информация" id="toc-общая-информация" class="nav-link active" data-scroll-target="#общая-информация"><span class="header-section-number">3.1</span> 📚 Общая информация</a>
+  <li><a href="#общая-информация" id="toc-общая-информация" class="nav-link active" data-scroll-target="#общая-информация"><span class="header-section-number">3.1</span> Общая информация</a>
   <ul>
-  <li><a href="#что-такое-osmnx" id="toc-что-такое-osmnx" class="nav-link" data-scroll-target="#что-такое-osmnx">🔹 Что такое OSMnx?</a></li>
-  <li><a href="#основные-возможности" id="toc-основные-возможности" class="nav-link" data-scroll-target="#основные-возможности">🔹 Основные возможности:</a></li>
-  <li><a href="#примеры-использования" id="toc-примеры-использования" class="nav-link" data-scroll-target="#примеры-использования">🔹 Примеры использования:</a></li>
-  <li><a href="#основные-функции" id="toc-основные-функции" class="nav-link" data-scroll-target="#основные-функции">🔹 Основные функции:</a></li>
-  <li><a href="#техническая-информация" id="toc-техническая-информация" class="nav-link" data-scroll-target="#техническая-информация">🔹 Техническая информация:</a></li>
+  <li><a href="#что-такое-osmnx" id="toc-что-такое-osmnx" class="nav-link" data-scroll-target="#что-такое-osmnx">Что такое OSMnx?</a></li>
+  <li><a href="#основные-возможности" id="toc-основные-возможности" class="nav-link" data-scroll-target="#основные-возможности">Основные возможности:</a></li>
+  <li><a href="#примеры-использования" id="toc-примеры-использования" class="nav-link" data-scroll-target="#примеры-использования">Примеры использования:</a></li>
+  <li><a href="#основные-функции" id="toc-основные-функции" class="nav-link" data-scroll-target="#основные-функции">Основные функции:</a></li>
+  <li><a href="#техническая-информация" id="toc-техническая-информация" class="nav-link" data-scroll-target="#техническая-информация">Техническая информация:</a></li>
   </ul></li>
-  <li><a href="#основные-примеры-использования-библиотеки-osmnx" id="toc-основные-примеры-использования-библиотеки-osmnx" class="nav-link" data-scroll-target="#основные-примеры-использования-библиотеки-osmnx"><span class="header-section-number">3.2</span> Основные примеры использования библиотеки osmnx</a>
+  <li><a href="#основные-примеры-использования-библиотеки-osmnx" id="toc-основные-примеры-использования-библиотеки-osmnx" class="nav-link" data-scroll-target="#основные-примеры-использования-библиотеки-osmnx"><span class="header-section-number">3.2</span> Основные примеры использования библиотеки OSMnx</a>
   <ul>
   <li><a href="#загрузка-графа-дорог-по-названию-города" id="toc-загрузка-графа-дорог-по-названию-города" class="nav-link" data-scroll-target="#загрузка-графа-дорог-по-названию-города">Загрузка графа дорог по названию города</a></li>
-  <li><a href="#загрузка-полигона-границ-населенного-пункта" id="toc-загрузка-полигона-границ-населенного-пункта" class="nav-link" data-scroll-target="#загрузка-полигона-границ-населенного-пункта">Загрузка полигона границ населенного пункта</a></li>
+  <li><a href="#загрузка-полигона-границ-населённого-пункта" id="toc-загрузка-полигона-границ-населённого-пункта" class="nav-link" data-scroll-target="#загрузка-полигона-границ-населённого-пункта">Загрузка полигона границ населённого пункта</a></li>
   <li><a href="#загрузка-графа-дорог-в-пределах-полигона-границ" id="toc-загрузка-графа-дорог-в-пределах-полигона-границ" class="nav-link" data-scroll-target="#загрузка-графа-дорог-в-пределах-полигона-границ">Загрузка графа дорог в пределах полигона границ</a></li>
   <li><a href="#загрузка-графа-дорог-в-пределах-полигона-с-буфером-1000-м" id="toc-загрузка-графа-дорог-в-пределах-полигона-с-буфером-1000-м" class="nav-link" data-scroll-target="#загрузка-графа-дорог-в-пределах-полигона-с-буфером-1000-м">Загрузка графа дорог в пределах полигона с буфером 1000 м</a></li>
   <li><a href="#упрощение-гдс" id="toc-упрощение-гдс" class="nav-link" data-scroll-target="#упрощение-гдс">Упрощение ГДС</a></li>
   <li><a href="#установка-скоростей-следования-для-дорог" id="toc-установка-скоростей-следования-для-дорог" class="nav-link" data-scroll-target="#установка-скоростей-следования-для-дорог">Установка скоростей следования для дорог</a></li>
   <li><a href="#расчёт-кратчайшего-маршрута-и-времени-следования-между-точками" id="toc-расчёт-кратчайшего-маршрута-и-времени-следования-между-точками" class="nav-link" data-scroll-target="#расчёт-кратчайшего-маршрута-и-времени-следования-между-точками">Расчёт кратчайшего маршрута и времени следования между точками</a></li>
-  <li><a href="#загрузка-данных-о-зданиях-в-пределах-полигона-границ-населенного-пункта" id="toc-загрузка-данных-о-зданиях-в-пределах-полигона-границ-населенного-пункта" class="nav-link" data-scroll-target="#загрузка-данных-о-зданиях-в-пределах-полигона-границ-населенного-пункта">Загрузка данных о зданиях в пределах полигона границ населенного пункта</a></li>
-  <li><a href="#сопоставление-зданий-с-ближайшими-вершинами-графа-дорожной-сети" id="toc-сопоставление-зданий-с-ближайшими-вершинами-графа-дорожной-сети" class="nav-link" data-scroll-target="#сопоставление-зданий-с-ближайшими-вершинами-графа-дорожной-сети">Сопоставление зданий с ближайшими вершинами графа дорожной сети</a></li>
+  <li><a href="#загрузка-данных-о-зданиях-в-пределах-полигона-границ-населённого-пункта" id="toc-загрузка-данных-о-зданиях-в-пределах-полигона-границ-населённого-пункта" class="nav-link" data-scroll-target="#загрузка-данных-о-зданиях-в-пределах-полигона-границ-населённого-пункта">Загрузка данных о зданиях в пределах полигона границ населённого пункта</a></li>
+  <li><a href="#сопоставление-зданий-с-ближайшими-узлами-графа-дорожной-сети" id="toc-сопоставление-зданий-с-ближайшими-узлами-графа-дорожной-сети" class="nav-link" data-scroll-target="#сопоставление-зданий-с-ближайшими-узлами-графа-дорожной-сети">Сопоставление зданий с ближайшими узлами графа дорожной сети</a></li>
   <li><a href="#сохранение-графа-дорог-в-graphml-и-geopackage" id="toc-сохранение-графа-дорог-в-graphml-и-geopackage" class="nav-link" data-scroll-target="#сохранение-графа-дорог-в-graphml-и-geopackage">Сохранение графа дорог в GraphML и GeoPackage</a></li>
   <li><a href="#загрузка-графа-дорог-из-graphml" id="toc-загрузка-графа-дорог-из-graphml" class="nav-link" data-scroll-target="#загрузка-графа-дорог-из-graphml">Загрузка графа дорог из GraphML</a></li>
   <li><a href="#сохранение-полигона-границ-и-данных-о-зданиях-в-файлы-geopackage" id="toc-сохранение-полигона-границ-и-данных-о-зданиях-в-файлы-geopackage" class="nav-link" data-scroll-target="#сохранение-полигона-границ-и-данных-о-зданиях-в-файлы-geopackage">Сохранение полигона границ и данных о зданиях в файлы GeoPackage</a></li>
@@ -451,14 +451,14 @@ div.csl-indent {
 
 
 <section id="общая-информация" class="level2" data-number="3.1">
-<h2 data-number="3.1" class="anchored" data-anchor-id="общая-информация"><span class="header-section-number">3.1</span> 📚 Общая информация</h2>
+<h2 data-number="3.1" class="anchored" data-anchor-id="общая-информация"><span class="header-section-number">3.1</span> Общая информация</h2>
 <section id="что-такое-osmnx" class="level3 unnumbered">
-<h3 class="unnumbered anchored" data-anchor-id="что-такое-osmnx">🔹 Что такое OSMnx?</h3>
+<h3 class="unnumbered anchored" data-anchor-id="что-такое-osmnx">Что такое OSMnx?</h3>
 <p><strong>OSMNx</strong> — это библиотека на языке <strong>Python</strong>, предназначенная для <strong>загрузки, анализа и визуализации графов улично-дорожных сетей</strong> из проекта <a href="https://www.openstreetmap.org">OpenStreetMap (OSM)</a>. Помимо графов улично-дорожных сетей позволяет работать со зданиями, границами районов и другими пространственными объектами.</p>
 <hr>
 </section>
 <section id="основные-возможности" class="level3 unnumbered">
-<h3 class="unnumbered anchored" data-anchor-id="основные-возможности">🔹 Основные возможности:</h3>
+<h3 class="unnumbered anchored" data-anchor-id="основные-возможности">Основные возможности:</h3>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 54%">
@@ -472,42 +472,42 @@ div.csl-indent {
 </thead>
 <tbody>
 <tr class="odd">
-<td>🗺️ Загрузка графов улиц</td>
+<td>Загрузка графов улиц</td>
 <td>Можно загрузить дорожную сеть любого города или района</td>
 </tr>
 <tr class="even">
-<td>🧭 Поддержка разных типов дорог</td>
+<td>Поддержка разных типов дорог</td>
 <td>Автомобильные, пешеходные, велосипедные и другие сети</td>
 </tr>
 <tr class="odd">
-<td>🏙️ Работа с объектами</td>
-<td>Загрузка зданий, границ населенных пунктов, водоёмов и других объектов</td>
+<td>Работа с объектами</td>
+<td>Загрузка зданий, границ населённых пунктов, водоёмов и других объектов</td>
 </tr>
 <tr class="even">
-<td>📐 Анализ графов</td>
+<td>Анализ графов</td>
 <td>Поиск кратчайших путей, расчёт плотности сети, анализ топологии</td>
 </tr>
 <tr class="odd">
-<td>🎨 Визуализация</td>
+<td>Визуализация</td>
 <td>Отрисовка карт и маршрутов с помощью Matplotlib</td>
 </tr>
 <tr class="even">
-<td>🌐 Интеграция с другими библиотеками</td>
+<td>Интеграция с другими библиотеками</td>
 <td>Совместимость с NetworkX, GeoPandas, Folium, Contextily и др.</td>
 </tr>
 <tr class="odd">
-<td>💾 Сохранение данных</td>
-<td>Графы можно сохранить в форматах: GraphML, Shapefile, GeoJSON</td>
+<td>Сохранение данных</td>
+<td>Графы можно сохранить в форматах GraphML, Shapefile, GeoJSON</td>
 </tr>
 </tbody>
 </table>
 <hr>
 </section>
 <section id="примеры-использования" class="level3 unnumbered">
-<h3 class="unnumbered anchored" data-anchor-id="примеры-использования">🔹 Примеры использования:</h3>
+<h3 class="unnumbered anchored" data-anchor-id="примеры-использования">Примеры использования:</h3>
 <ul>
 <li>Загрузка и анализ улично-дорожных сетей</li>
-<li>Анализ ориентации улиц населенных пунктов</li>
+<li>Анализ ориентации улиц населённых пунктов</li>
 <li>Расчёт маршрутов между точками</li>
 <li>Исследование доступности общественного транспорта</li>
 <li>Образование и научные исследования в области геоинформатики</li>
@@ -516,7 +516,7 @@ div.csl-indent {
 <hr>
 </section>
 <section id="основные-функции" class="level3 unnumbered">
-<h3 class="unnumbered anchored" data-anchor-id="основные-функции">🔹 Основные функции:</h3>
+<h3 class="unnumbered anchored" data-anchor-id="основные-функции">Основные функции:</h3>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 42%">
@@ -562,7 +562,7 @@ div.csl-indent {
 <hr>
 </section>
 <section id="техническая-информация" class="level3 unnumbered">
-<h3 class="unnumbered anchored" data-anchor-id="техническая-информация">🔹 Техническая информация:</h3>
+<h3 class="unnumbered anchored" data-anchor-id="техническая-информация">Техническая информация:</h3>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -600,23 +600,23 @@ div.csl-indent {
 </section>
 </section>
 <section id="основные-примеры-использования-библиотеки-osmnx" class="level2" data-number="3.2">
-<h2 data-number="3.2" class="anchored" data-anchor-id="основные-примеры-использования-библиотеки-osmnx"><span class="header-section-number">3.2</span> Основные примеры использования библиотеки osmnx</h2>
+<h2 data-number="3.2" class="anchored" data-anchor-id="основные-примеры-использования-библиотеки-osmnx"><span class="header-section-number">3.2</span> Основные примеры использования библиотеки OSMnx</h2>
 <p>Рекомендуемая версия <code>osmnx</code> для использования примеров: <code>2.0.1</code>.</p>
 <section id="загрузка-графа-дорог-по-названию-города" class="level3">
 <h3 class="anchored" data-anchor-id="загрузка-графа-дорог-по-названию-города">Загрузка графа дорог по названию города</h3>
 <div id="83f2fad6" class="cell" data-execution_count="1">
-<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> osmnx <span class="im">as</span> ox</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Версия osmnx:'</span>, ox.__version__)</span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Разрешаем выгружать данные частных дорог</span></span>
 <span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>ox.settings.default_access <span class="op">=</span> <span class="st">''</span></span>
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co"># Загружаем дорожный граф по названию населенного пункта</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co"># Загружаем дорожный граф по названию населённого пункта</span></span>
 <span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> ox.graph_from_place(<span class="st">"Сосновоборск, Красноярский край, Россия"</span>, network_type<span class="op">=</span><span class="st">"drive_service"</span>)</span>
 <span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="co"># Визуализируем граф</span></span>
-<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> ox.plot_graph(G, node_size<span class="op">=</span><span class="dv">0</span>, edge_color<span class="op">=</span><span class="st">'gray'</span>, bgcolor<span class="op">=</span><span class="st">'white'</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> ox.plot_graph(G, node_size<span class="op">=</span><span class="dv">0</span>, edge_color<span class="op">=</span><span class="st">'gray'</span>, bgcolor<span class="op">=</span><span class="st">'white'</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>Версия osmnx: 2.0.1</code></pre>
 </div>
@@ -638,21 +638,21 @@ div.csl-indent {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>По умолчанию osmnx фильтрует дороги с пометкой <code>private</code> (частные). Для подразделений пожарной охраны это несущественно, т.к. они могут следовать в том числе и по частной территории. Поэтому при выгрузке ГДС рекомендуется использовать код:</p>
+<p>По умолчанию osmnx фильтрует дороги с пометкой <code>private</code> (частные). Для подразделений пожарной охраны это несущественно, так как они могут следовать в том числе и по частной территории. Поэтому при выгрузке ГДС рекомендуется использовать код:</p>
 <pre><code>ox.settings.default_access = ''</code></pre>
 </div>
 </div>
 </section>
-<section id="загрузка-полигона-границ-населенного-пункта" class="level3">
-<h3 class="anchored" data-anchor-id="загрузка-полигона-границ-населенного-пункта">Загрузка полигона границ населенного пункта</h3>
+<section id="загрузка-полигона-границ-населённого-пункта" class="level3">
+<h3 class="anchored" data-anchor-id="загрузка-полигона-границ-населённого-пункта">Загрузка полигона границ населённого пункта</h3>
 <div id="5a1ce896" class="cell" data-execution_count="3">
-<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Загружаем полигон границы Сосновоборска</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Загружаем полигон границы Сосновоборска</span></span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>boundary <span class="op">=</span> ox.geocode_to_gdf(<span class="st">"Сосновоборск, Красноярский край, Россия"</span>)</span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Визуализируем полигон</span></span>
 <span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>ax <span class="op">=</span> boundary.plot(facecolor<span class="op">=</span><span class="st">'lightblue'</span>, edgecolor<span class="op">=</span><span class="st">'black'</span>, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
 <span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>ax.set_title(<span class="st">"Границы Сосновоборска"</span>)</span>
-<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
@@ -665,13 +665,13 @@ div.csl-indent {
 <section id="загрузка-графа-дорог-в-пределах-полигона-границ" class="level3">
 <h3 class="anchored" data-anchor-id="загрузка-графа-дорог-в-пределах-полигона-границ">Загрузка графа дорог в пределах полигона границ</h3>
 <div id="99833ab9" class="cell" data-execution_count="4">
-<div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Используем ранее загруженный полигон для фильтрации графа</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Используем ранее загруженный полигон для фильтрации графа</span></span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> ox.graph_from_polygon(boundary.union_all(), network_type<span class="op">=</span><span class="st">"drive_service"</span>, retain_all<span class="op">=</span><span class="va">True</span>)</span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Визуализируем</span></span>
 <span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>ax <span class="op">=</span> boundary.boundary.plot(color<span class="op">=</span><span class="st">'r'</span>)</span>
 <span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>ox.plot_graph(G, ax<span class="op">=</span>ax, node_size<span class="op">=</span><span class="dv">0</span>, edge_color<span class="op">=</span><span class="st">'grey'</span>, bgcolor<span class="op">=</span><span class="st">'white'</span>)</span>
-<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
@@ -684,18 +684,18 @@ div.csl-indent {
 <section id="загрузка-графа-дорог-в-пределах-полигона-с-буфером-1000-м" class="level3">
 <h3 class="anchored" data-anchor-id="загрузка-графа-дорог-в-пределах-полигона-с-буфером-1000-м">Загрузка графа дорог в пределах полигона с буфером 1000 м</h3>
 <div id="55054d4e" class="cell" data-execution_count="14">
-<div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Создаем буфер вокруг полигона (в метрах)</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Создаем буфер вокруг полигона (в метрах)</span></span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>buffered_polygon <span class="op">=</span> ox.projection.project_gdf(boundary).copy()</span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>buffered_polygon.geometry <span class="op">=</span> buffered_polygon.geometry.<span class="bu">buffer</span>(<span class="dv">1000</span>)</span>
 <span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>buffered_polygon <span class="op">=</span> ox.projection.project_gdf(buffered_polygon, to_latlong<span class="op">=</span><span class="va">True</span>)</span>
 <span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a><span class="co"># Загружаем граф с учетом буфера</span></span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a><span class="co"># Загружаем граф с учётом буфера</span></span>
 <span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> ox.graph_from_polygon(buffered_polygon.union_all(), network_type<span class="op">=</span><span class="st">"drive_service"</span>)</span>
 <span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a><span class="co"># Рисуем результат</span></span>
 <span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> ox.plot_graph(G, node_size<span class="op">=</span><span class="dv">0</span>, edge_color<span class="op">=</span><span class="st">'grey'</span>, bgcolor<span class="op">=</span><span class="st">'white'</span>, close<span class="op">=</span><span class="va">False</span>, show<span class="op">=</span><span class="va">False</span>)</span>
 <span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a>boundary.boundary.plot(color<span class="op">=</span><span class="st">'r'</span>, ax<span class="op">=</span>ax)</span>
-<span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
@@ -707,30 +707,30 @@ div.csl-indent {
 </section>
 <section id="упрощение-гдс" class="level3">
 <h3 class="anchored" data-anchor-id="упрощение-гдс">Упрощение ГДС</h3>
-<p>Упрощение графа заключается в удалении промежуточных узлов, не влияющих на результаты расчета. Это позволяет существенно (до 4 раз сократить размер графа), что в свою очередь положительно сказывается на скорости моделирования.</p>
-<p>Функции выгрузки графа, такие как <code>ox.graph_from_polygon</code> по умолчанию выгружают ГДС упрощенный граф. Установка аргумента <code>simplify=False</code> позволяет выгрузить неупрощенный граф:</p>
+<p>Упрощение графа заключается в удалении промежуточных узлов, не влияющих на результаты расчёта. Это позволяет существенно (до 4 раз) сократить размер графа, что в свою очередь положительно сказывается на скорости моделирования.</p>
+<p>Функции выгрузки графа, такие как <code>ox.graph_from_polygon</code> по умолчанию выгружают упрощённый граф ГДС. Установка аргумента <code>simplify=False</code> позволяет выгрузить неупрощённый граф:</p>
 <pre><code>G = ox.graph_from_place("Сосновоборск, Красноярский край, Россия",
     network_type="drive_service",
     simplify=False)</code></pre>
-<p>Установку скоростного режима рекомендуется выполнять применительно к неупрощенному ГДС, после чего можно выполнить процедуру упрощения:</p>
+<p>Установку скоростного режима рекомендуется выполнять применительно к неупрощённому ГДС, после чего можно выполнить процедуру упрощения:</p>
 <pre><code>G = ox.simplification.simplify_graph(G)</code></pre>
 <div id="e099b4e5" class="cell" data-execution_count="15">
-<div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> ox.graph_from_place(<span class="st">"Сосновоборск, Красноярский край, Россия"</span>,</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> ox.graph_from_place(<span class="st">"Сосновоборск, Красноярский край, Россия"</span>,</span>
 <span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>        network_type<span class="op">=</span><span class="st">"drive_service"</span>,</span>
 <span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>        simplify<span class="op">=</span><span class="va">False</span>)</span>
-<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Неупрощенный граф:  Количество узлов:'</span>, <span class="bu">len</span>(G.nodes()), <span class="st">'Количество ребер:'</span>, <span class="bu">len</span>(G.edges()))</span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Неупрощённый граф:  Количество узлов:'</span>, <span class="bu">len</span>(G.nodes()), <span class="st">'Количество рёбер:'</span>, <span class="bu">len</span>(G.edges()))</span>
 <span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> ox.simplification.simplify_graph(G)</span>
-<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Упрощенный граф:    Количество узлов:'</span>, <span class="bu">len</span>(G.nodes()), <span class="st">'Количество ребер:'</span>, <span class="bu">len</span>(G.edges()))</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Упрощённый граф:    Количество узлов:'</span>, <span class="bu">len</span>(G.nodes()), <span class="st">'Количество рёбер:'</span>, <span class="bu">len</span>(G.edges()))</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>Неупрощенный граф:  Количество узлов: 1904 Количество ребер: 4167
-Упрощенный граф:    Количество узлов: 651 Количество ребер: 1688</code></pre>
+<pre><code>Неупрощённый граф:  Количество узлов: 1904 Количество рёбер: 4167
+Упрощённый граф:    Количество узлов: 651 Количество рёбер: 1688</code></pre>
 </div>
 </div>
 </section>
 <section id="установка-скоростей-следования-для-дорог" class="level3">
 <h3 class="anchored" data-anchor-id="установка-скоростей-следования-для-дорог">Установка скоростей следования для дорог</h3>
 <div id="0c378ea9" class="cell" data-execution_count="7">
-<div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Загрузка графа. Для наглядности граф не упрощается.</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Загрузка графа. Для наглядности граф не упрощается.</span></span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> ox.graph_from_place(<span class="st">"Сосновоборск, Красноярский край, Россия"</span>, network_type<span class="op">=</span><span class="st">"drive_service"</span>, simplify<span class="op">=</span><span class="va">False</span>)</span>
 <span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Добавляем скорость к каждому ребру графа</span></span>
@@ -742,7 +742,7 @@ div.csl-indent {
 <span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a><span class="co"># Оцениваем присвоенные параметры</span></span>
 <span id="cb11-11"><a href="#cb11-11" aria-hidden="true" tabindex="-1"></a>g_edges <span class="op">=</span> ox.graph_to_gdfs(G, nodes<span class="op">=</span><span class="va">False</span>)</span>
 <span id="cb11-12"><a href="#cb11-12" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(g_edges.groupby(<span class="st">'highway'</span>)[[<span class="st">'speed_kph'</span>, <span class="st">'travel_time'</span>]].mean())</span>
-<span id="cb11-13"><a href="#cb11-13" aria-hidden="true" tabindex="-1"></a>g_edges[[<span class="st">'highway'</span>, <span class="st">'speed_kph'</span>, <span class="st">'length'</span>, <span class="st">'travel_time'</span>]].head()</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb11-13"><a href="#cb11-13" aria-hidden="true" tabindex="-1"></a>g_edges[[<span class="st">'highway'</span>, <span class="st">'speed_kph'</span>, <span class="st">'length'</span>, <span class="st">'travel_time'</span>]].head()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>              speed_kph  travel_time
 highway                             
@@ -756,7 +756,7 @@ unclassified  41.666667     6.842930</code></pre>
 <div>
 
 
-<table class="dataframe caption-top table table-sm table-striped small" data-quarto-postprocess="true" data-border="1">
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
 <thead>
 <tr class="header">
 <th data-quarto-table-cell-role="th"></th>
@@ -779,43 +779,43 @@ unclassified  41.666667     6.842930</code></pre>
 </thead>
 <tbody>
 <tr class="odd">
-<td data-quarto-table-cell-role="th">360828220</td>
-<td data-quarto-table-cell-role="th">2468412831</td>
-<td data-quarto-table-cell-role="th">0</td>
+<th data-quarto-table-cell-role="th">360828220</th>
+<th data-quarto-table-cell-role="th">2468412831</th>
+<th data-quarto-table-cell-role="th">0</th>
 <td>unclassified</td>
 <td>41.666667</td>
 <td>12.279499</td>
 <td>1.060949</td>
 </tr>
 <tr class="even">
-<td rowspan="3" data-quarto-table-cell-role="th" data-valign="top">426923792</td>
-<td data-quarto-table-cell-role="th">6222357764</td>
-<td data-quarto-table-cell-role="th">0</td>
+<th rowspan="3" data-quarto-table-cell-role="th" data-valign="top">426923792</th>
+<th data-quarto-table-cell-role="th">6222357764</th>
+<th data-quarto-table-cell-role="th">0</th>
 <td>secondary</td>
 <td>50.000000</td>
 <td>540.015188</td>
 <td>38.881094</td>
 </tr>
 <tr class="odd">
-<td data-quarto-table-cell-role="th">5574296097</td>
-<td data-quarto-table-cell-role="th">0</td>
+<th data-quarto-table-cell-role="th">5574296097</th>
+<th data-quarto-table-cell-role="th">0</th>
 <td>secondary</td>
 <td>50.000000</td>
 <td>20.609225</td>
 <td>1.483864</td>
 </tr>
 <tr class="even">
-<td data-quarto-table-cell-role="th">2468412836</td>
-<td data-quarto-table-cell-role="th">0</td>
+<th data-quarto-table-cell-role="th">2468412836</th>
+<th data-quarto-table-cell-role="th">0</th>
 <td>unclassified</td>
 <td>41.666667</td>
 <td>22.369596</td>
 <td>1.932733</td>
 </tr>
 <tr class="odd">
-<td data-quarto-table-cell-role="th">426923793</td>
-<td data-quarto-table-cell-role="th">1296599760</td>
-<td data-quarto-table-cell-role="th">0</td>
+<th data-quarto-table-cell-role="th">426923793</th>
+<th data-quarto-table-cell-role="th">1296599760</th>
+<th data-quarto-table-cell-role="th">0</th>
 <td>secondary</td>
 <td>50.000000</td>
 <td>11.611146</td>
@@ -828,10 +828,10 @@ unclassified  41.666667     6.842930</code></pre>
 </div>
 </div>
 <ul>
-<li><code>highway</code> - класс дороги</li>
-<li><code>speed_kph</code> - Скорости следования, км/ч</li>
-<li><code>travel_time</code> - Время следования по участку дороги, сек</li>
-<li><code>length</code> - Длина участка дороги, м</li>
+<li><code>highway</code> — класс дороги</li>
+<li><code>speed_kph</code> — Скорости следования, км/ч</li>
+<li><code>travel_time</code> — Время следования по участку дороги, сек</li>
+<li><code>length</code> — Длина участка дороги, м</li>
 </ul>
 <div class="callout callout-style-default callout-important callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -844,14 +844,14 @@ unclassified  41.666667     6.842930</code></pre>
 </div>
 <div class="callout-body-container callout-body">
 <p>Встроенная функция <code>osmnx.add_edge_travel_times()</code> рассчитывает для <code>travel_time</code> время следования в <strong>секундах</strong>!</p>
-<p>Функционал же <code>genesis</code> использует время в минутах. Поэтому в расчетах с использованием <code>genesis</code> необходимо использовать функцию <code>set_graph_travel_times</code> модуля <code>graphs.speeds</code>. Подробнее об этом см. в соответствующем разделе руководства.</p>
+<p>Функционал же <code>genesis</code> использует время в минутах. Поэтому в расчётах с использованием <code>genesis</code> необходимо использовать функцию <code>set_graph_travel_times</code> модуля <code>graphs.speeds</code>. Подробнее об этом см. в соответствующем разделе руководства.</p>
 </div>
 </div>
 </section>
 <section id="расчёт-кратчайшего-маршрута-и-времени-следования-между-точками" class="level3">
 <h3 class="anchored" data-anchor-id="расчёт-кратчайшего-маршрута-и-времени-следования-между-точками">Расчёт кратчайшего маршрута и времени следования между точками</h3>
 <div id="15a44c80" class="cell" data-execution_count="8">
-<div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Выберем два случайных узла из графа</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Выберем два случайных узла из графа</span></span>
 <span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>origin, destination <span class="op">=</span> <span class="bu">list</span>(G.nodes())[<span class="dv">2</span>], <span class="bu">list</span>(G.nodes())[<span class="dv">10</span>]</span>
 <span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Найдём маршрут скорейший по времени прибытия</span></span>
@@ -863,7 +863,7 @@ unclassified  41.666667     6.842930</code></pre>
 <span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Длина маршрута:  '</span>, route_gdf[<span class="st">'length'</span>].<span class="bu">sum</span>(), <span class="st">'м'</span>)</span>
 <span id="cb13-11"><a href="#cb13-11" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb13-12"><a href="#cb13-12" aria-hidden="true" tabindex="-1"></a><span class="co"># Рисуем маршрут по длине</span></span>
-<span id="cb13-13"><a href="#cb13-13" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> ox.plot_graph_route(G, route, node_size<span class="op">=</span><span class="dv">0</span>, bgcolor<span class="op">=</span><span class="st">'white'</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb13-13"><a href="#cb13-13" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> ox.plot_graph_route(G, route, node_size<span class="op">=</span><span class="dv">0</span>, bgcolor<span class="op">=</span><span class="st">'white'</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>Время следования: 135.3555412018432 сек.
 Длина маршрута:   1858.2466468504206 м</code></pre>
@@ -877,10 +877,10 @@ unclassified  41.666667     6.842930</code></pre>
 </div>
 </div>
 </section>
-<section id="загрузка-данных-о-зданиях-в-пределах-полигона-границ-населенного-пункта" class="level3">
-<h3 class="anchored" data-anchor-id="загрузка-данных-о-зданиях-в-пределах-полигона-границ-населенного-пункта">Загрузка данных о зданиях в пределах полигона границ населенного пункта</h3>
+<section id="загрузка-данных-о-зданиях-в-пределах-полигона-границ-населённого-пункта" class="level3">
+<h3 class="anchored" data-anchor-id="загрузка-данных-о-зданиях-в-пределах-полигона-границ-населённого-пункта">Загрузка данных о зданиях в пределах полигона границ населённого пункта</h3>
 <div id="39d56c35" class="cell" data-execution_count="9">
-<div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Тег OSM для зданий</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Тег OSM для зданий</span></span>
 <span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>tags <span class="op">=</span> {<span class="st">'building'</span>: <span class="va">True</span>}</span>
 <span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Словарь полей, которые следует оставить в наборе. Если не использовать, будут сохранены излишние данные</span></span>
@@ -914,7 +914,7 @@ unclassified  41.666667     6.842930</code></pre>
 <span id="cb15-32"><a href="#cb15-32" aria-hidden="true" tabindex="-1"></a>ax <span class="op">=</span> buildings.plot(edgecolor<span class="op">=</span><span class="st">'black'</span>, facecolor<span class="op">=</span><span class="st">'lightgray'</span>, alpha<span class="op">=</span><span class="fl">0.7</span>)</span>
 <span id="cb15-33"><a href="#cb15-33" aria-hidden="true" tabindex="-1"></a>ax.set_title(<span class="st">"Здания в Сосновоборске"</span>)</span>
 <span id="cb15-34"><a href="#cb15-34" aria-hidden="true" tabindex="-1"></a>ax.set_axis_off()</span>
-<span id="cb15-35"><a href="#cb15-35" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb15-35"><a href="#cb15-35" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>Набор зданий: (603, 8)</code></pre>
 </div>
@@ -927,11 +927,11 @@ unclassified  41.666667     6.842930</code></pre>
 </div>
 </div>
 </section>
-<section id="сопоставление-зданий-с-ближайшими-вершинами-графа-дорожной-сети" class="level3">
-<h3 class="anchored" data-anchor-id="сопоставление-зданий-с-ближайшими-вершинами-графа-дорожной-сети">Сопоставление зданий с ближайшими вершинами графа дорожной сети</h3>
-<p>Данная операция необходима для расчета скорейшего маршрута между зданиями (по узлам ГДС)</p>
+<section id="сопоставление-зданий-с-ближайшими-узлами-графа-дорожной-сети" class="level3">
+<h3 class="anchored" data-anchor-id="сопоставление-зданий-с-ближайшими-узлами-графа-дорожной-сети">Сопоставление зданий с ближайшими узлами графа дорожной сети</h3>
+<p>Данная операция необходима для расчёта скорейшего маршрута между зданиями (по узлам ГДС).</p>
 <div id="c9a4c776" class="cell" data-execution_count="10">
-<div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Получаем центроиды зданий</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Получаем центроиды зданий</span></span>
 <span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>points <span class="op">=</span> ox.projection.project_gdf(buildings).centroid</span>
 <span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Находим ближайшие узлы графа</span></span>
@@ -941,12 +941,12 @@ unclassified  41.666667     6.842930</code></pre>
 <span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a>buildings[<span class="st">'nearest_node'</span>] <span class="op">=</span> nodes</span>
 <span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb17-10"><a href="#cb17-10" aria-hidden="true" tabindex="-1"></a><span class="co"># Выводим первые строки</span></span>
-<span id="cb17-11"><a href="#cb17-11" aria-hidden="true" tabindex="-1"></a>buildings[[<span class="st">'addr:street'</span>, <span class="st">'addr:housenumber'</span>, <span class="st">'nearest_node'</span>]].sample(<span class="dv">5</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb17-11"><a href="#cb17-11" aria-hidden="true" tabindex="-1"></a>buildings[[<span class="st">'addr:street'</span>, <span class="st">'addr:housenumber'</span>, <span class="st">'nearest_node'</span>]].sample(<span class="dv">5</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display" data-execution_count="10">
 <div>
 
 
-<table class="dataframe caption-top table table-sm table-striped small" data-quarto-postprocess="true" data-border="1">
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
 <thead>
 <tr class="header">
 <th data-quarto-table-cell-role="th"></th>
@@ -963,31 +963,31 @@ unclassified  41.666667     6.842930</code></pre>
 </thead>
 <tbody>
 <tr class="odd">
-<td data-quarto-table-cell-role="th">448863582</td>
+<th data-quarto-table-cell-role="th">448863582</th>
 <td>NaN</td>
 <td>NaN</td>
 <td>1555148571</td>
 </tr>
 <tr class="even">
-<td data-quarto-table-cell-role="th">493159193</td>
+<th data-quarto-table-cell-role="th">493159193</th>
 <td>Садовый переулок</td>
 <td>6</td>
 <td>5574240376</td>
 </tr>
 <tr class="odd">
-<td data-quarto-table-cell-role="th">493159208</td>
+<th data-quarto-table-cell-role="th">493159208</th>
 <td>Центральный переулок</td>
 <td>7</td>
 <td>2586140423</td>
 </tr>
 <tr class="even">
-<td data-quarto-table-cell-role="th">493159203</td>
+<th data-quarto-table-cell-role="th">493159203</th>
 <td>Дружный переулок</td>
 <td>20</td>
 <td>4850965300</td>
 </tr>
 <tr class="odd">
-<td data-quarto-table-cell-role="th">114547734</td>
+<th data-quarto-table-cell-role="th">114547734</th>
 <td>улица Труда</td>
 <td>15</td>
 <td>1548375965</td>
@@ -1011,8 +1011,8 @@ unclassified  41.666667     6.842930</code></pre>
 <p>Настоятельно рекомендуется проецировать наборы пространственных данных в единую систему координат (СК).</p>
 <p>В <code>osmnx</code> для этой цели используются функции:</p>
 <ul>
-<li><code>ox.projection.project_gdf</code> - для проецирования наборов пространственных данных (<code>GeoDataFrame</code>)</li>
-<li><code>ox.project_graph</code> - для проецирования графов.</li>
+<li><code>ox.projection.project_gdf</code> — для проецирования наборов пространственных данных (<code>GeoDataFrame</code>)</li>
+<li><code>ox.project_graph</code> — для проецирования графов.</li>
 </ul>
 <p>Более подробно о проецировании см. документацию: https://osmnx.readthedocs.io/en/stable/user-reference.html#module-osmnx.projection</p>
 </div>
@@ -1021,21 +1021,21 @@ unclassified  41.666667     6.842930</code></pre>
 <section id="сохранение-графа-дорог-в-graphml-и-geopackage" class="level3">
 <h3 class="anchored" data-anchor-id="сохранение-графа-дорог-в-graphml-и-geopackage">Сохранение графа дорог в GraphML и GeoPackage</h3>
 <div id="c2e8e3ea" class="cell" data-execution_count="11">
-<div class="sourceCode cell-code" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Сохраняем в формате GraphML</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Сохраняем в формате GraphML</span></span>
 <span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>ox.save_graphml(G, filepath<span class="op">=</span><span class="st">"data/graph_sosnovoborsk.ml"</span>)</span>
 <span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Сохраняем в формате GeoPackage</span></span>
-<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>ox.save_graph_geopackage(G, filepath<span class="op">=</span><span class="st">"data/graph_sosnovoborsk.gpkg"</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>ox.save_graph_geopackage(G, filepath<span class="op">=</span><span class="st">"data/graph_sosnovoborsk.gpkg"</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
 <section id="загрузка-графа-дорог-из-graphml" class="level3">
 <h3 class="anchored" data-anchor-id="загрузка-графа-дорог-из-graphml">Загрузка графа дорог из GraphML</h3>
 <div id="31cd5e24" class="cell" data-execution_count="12">
-<div class="sourceCode cell-code" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Загружаем граф обратно из файла</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Загружаем граф обратно из файла</span></span>
 <span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> ox.load_graphml(filepath<span class="op">=</span><span class="st">"data/graph_sosnovoborsk.ml"</span>)</span>
 <span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Рисуем загруженный граф</span></span>
-<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> ox.plot_graph(G, node_size<span class="op">=</span><span class="dv">0</span>, bgcolor<span class="op">=</span><span class="st">'white'</span>)<span class="op">;</span></span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> ox.plot_graph(G, node_size<span class="op">=</span><span class="dv">0</span>, bgcolor<span class="op">=</span><span class="st">'white'</span>)<span class="op">;</span></span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
@@ -1047,13 +1047,13 @@ unclassified  41.666667     6.842930</code></pre>
 </section>
 <section id="сохранение-полигона-границ-и-данных-о-зданиях-в-файлы-geopackage" class="level3">
 <h3 class="anchored" data-anchor-id="сохранение-полигона-границ-и-данных-о-зданиях-в-файлы-geopackage">Сохранение полигона границ и данных о зданиях в файлы GeoPackage</h3>
-<p>Как правило для последующей работы требуется сохранять данные о зданиях и границах в формат пригодный для работы в приложении QGIS. Для этого можно использовать описанный код.</p>
+<p>Как правило, для последующей работы требуется сохранять данные о зданиях и границах в формат, пригодный для работы в приложении QGIS. Для этого можно использовать описанный код.</p>
 <div id="0fe090ab" class="cell" data-execution_count="13">
-<div class="sourceCode cell-code" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Сохраняем границы в GeoPackage</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Сохраняем границы в GeoPackage</span></span>
 <span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>boundary.to_file(<span class="st">"data/boundary_sosnovoborsk.gpkg"</span>, driver<span class="op">=</span><span class="st">"GPKG"</span>)</span>
 <span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Сохраняем здания в тот же или новый GeoPackage</span></span>
-<span id="cb20-5"><a href="#cb20-5" aria-hidden="true" tabindex="-1"></a>buildings.to_file(<span class="st">"data/buildings_sosnovoborsk.gpkg"</span>, driver<span class="op">=</span><span class="st">"GPKG"</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb20-5"><a href="#cb20-5" aria-hidden="true" tabindex="-1"></a>buildings.to_file(<span class="st">"data/buildings_sosnovoborsk.gpkg"</span>, driver<span class="op">=</span><span class="st">"GPKG"</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 
 
@@ -1120,13 +1120,14 @@ unclassified  41.666667     6.842930</code></pre>
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

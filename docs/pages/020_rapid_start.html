@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.29">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,10 +10,16 @@
 
 <title>2&nbsp; Быстрый старт – genesis docs</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -94,10 +100,10 @@ div.csl-indent {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-0815c480559380816a4d1ea211a47e91.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c27fdc8e5b00b532d2d5a75ada188648.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f07248834697d125d844cdaf4174b45d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -289,7 +295,7 @@ div.csl-indent {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/360_lscp_package.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчетов для нескольких населенных пунктов</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчётов для нескольких населённых пунктов</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -303,7 +309,7 @@ div.csl-indent {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="../400_for_developers.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Для Разработчиков</span></a>
+ <span class="menu-text">Для разработчиков</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -342,7 +348,7 @@ div.csl-indent {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/465_tools.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки используемые в расчетах</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки, используемые в расчётах</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -380,13 +386,7 @@ div.csl-indent {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/900_references.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Ссылки</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../999_discussion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Обсуждение (закрытая часть)</span></a>
+ <span class="menu-text">Литературные источники</span></a>
   </div>
 </li>
     </ul>
@@ -399,13 +399,13 @@ div.csl-indent {
     <h2 id="toc-title">Содержание</h2>
    
   <ul>
-  <li><a href="#расчет-оптимальной-дислокации-одной-псч-blp" id="toc-расчет-оптимальной-дислокации-одной-псч-blp" class="nav-link active" data-scroll-target="#расчет-оптимальной-дислокации-одной-псч-blp"><span class="header-section-number">2.1</span> Расчет оптимальной дислокации одной ПСЧ (BLP)</a></li>
-  <li><a href="#расчет-оптимальной-дислокации-2-псч-mclp" id="toc-расчет-оптимальной-дислокации-2-псч-mclp" class="nav-link" data-scroll-target="#расчет-оптимальной-дислокации-2-псч-mclp"><span class="header-section-number">2.2</span> Расчет оптимальной дислокации 2 ПСЧ (MCLP)</a>
+  <li><a href="#расчёт-оптимальной-дислокации-одной-псч-blp" id="toc-расчёт-оптимальной-дислокации-одной-псч-blp" class="nav-link active" data-scroll-target="#расчёт-оптимальной-дислокации-одной-псч-blp"><span class="header-section-number">2.1</span> Расчёт оптимальной дислокации одной ПСЧ (BLP)</a></li>
+  <li><a href="#расчёт-оптимальной-дислокации-2-псч-mclp" id="toc-расчёт-оптимальной-дислокации-2-псч-mclp" class="nav-link" data-scroll-target="#расчёт-оптимальной-дислокации-2-псч-mclp"><span class="header-section-number">2.2</span> Расчёт оптимальной дислокации 2 ПСЧ (MCLP)</a>
   <ul>
-  <li><a href="#без-учета-существующих-псч" id="toc-без-учета-существующих-псч" class="nav-link" data-scroll-target="#без-учета-существующих-псч">Без учета существующих ПСЧ</a></li>
-  <li><a href="#с-учетом-существующих-псч" id="toc-с-учетом-существующих-псч" class="nav-link" data-scroll-target="#с-учетом-существующих-псч">С учетом существующих ПСЧ</a></li>
+  <li><a href="#без-учёта-существующих-псч" id="toc-без-учёта-существующих-псч" class="nav-link" data-scroll-target="#без-учёта-существующих-псч">Без учёта существующих ПСЧ</a></li>
+  <li><a href="#с-учётом-существующих-псч" id="toc-с-учётом-существующих-псч" class="nav-link" data-scroll-target="#с-учётом-существующих-псч">С учётом существующих ПСЧ</a></li>
   </ul></li>
-  <li><a href="#расчет-оптимальной-дислокации-и-требуемого-количества-псч-lscp" id="toc-расчет-оптимальной-дислокации-и-требуемого-количества-псч-lscp" class="nav-link" data-scroll-target="#расчет-оптимальной-дислокации-и-требуемого-количества-псч-lscp"><span class="header-section-number">2.3</span> Расчет оптимальной дислокации и требуемого количества ПСЧ (LSCP)</a></li>
+  <li><a href="#расчёт-оптимальной-дислокации-и-требуемого-количества-псч-lscp" id="toc-расчёт-оптимальной-дислокации-и-требуемого-количества-псч-lscp" class="nav-link" data-scroll-target="#расчёт-оптимальной-дислокации-и-требуемого-количества-псч-lscp"><span class="header-section-number">2.3</span> Расчёт оптимальной дислокации и требуемого количества ПСЧ (LSCP)</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.dev/Obsidian-pb/genesis/blob/main/pages/020_rapid_start.ipynb" class="toc-action"><i class="bi bi-github"></i>Редактировать страницу</a></li></ul></div></nav>
     </div>
@@ -431,25 +431,25 @@ div.csl-indent {
 </header>
 
 
-<p>Ниже приведен ряд максимально быстрого и простого использования библиотеки genesis.</p>
+<p>Ниже приведён ряд примеров максимально быстрого и простого использования библиотеки genesis.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Прим.
+<span class="screen-reader-only">Уведомление</span>Прим.
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Целевыми объектами являются <em>узлы графа</em> улично-дорожной сети. Примеры расчета для <em>зданий</em> рассмотрены в основных разделах документации.</p>
+<p>Целевыми объектами являются <em>узлы графа</em> улично-дорожной сети. Примеры расчёта для <em>зданий</em> рассмотрены в основных разделах документации.</p>
 </div>
 </div>
-<section id="расчет-оптимальной-дислокации-одной-псч-blp" class="level2" data-number="2.1">
-<h2 data-number="2.1" class="anchored" data-anchor-id="расчет-оптимальной-дислокации-одной-псч-blp"><span class="header-section-number">2.1</span> Расчет оптимальной дислокации одной ПСЧ (BLP)</h2>
-<p>Расчет осуществляется с использованием <strong>алгоритма обезьяньего поиска (MSA)</strong>. Целевой функцией является <strong>среднее время прибытия</strong> пожарного подразделения в любую точку графа улично-дорожной сети. Используется стандартный <strong>скоростной режим</strong> (<code>DEFAULT_SPEEDS = [49, 37, 26, 16, 5]</code> км/ч).</p>
+<section id="расчёт-оптимальной-дислокации-одной-псч-blp" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="расчёт-оптимальной-дислокации-одной-псч-blp"><span class="header-section-number">2.1</span> Расчёт оптимальной дислокации одной ПСЧ (BLP)</h2>
+<p>Расчёт осуществляется с использованием <strong>алгоритма обезьяньего поиска (MSA)</strong>. Целевой функцией является <strong>среднее время прибытия</strong> пожарного подразделения в любую точку графа улично-дорожной сети. Используется стандартный <strong>скоростной режим</strong> (<code>DEFAULT_SPEEDS = [49, 37, 26, 16, 5]</code> км/ч).</p>
 <div id="af168889" class="cell" data-execution_count="1">
-<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> osmnx <span class="im">as</span> ox</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> osmnx <span class="im">as</span> ox</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.best_points <span class="im">import</span> BestNodeMonkey</span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.metrics <span class="im">import</span> ArrivalTime</span>
@@ -466,7 +466,7 @@ div.csl-indent {
 <span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="co"># Установка скоростного режима</span></span>
 <span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>set_graph_travel_times(G, DEFAULT_SPEEDS, kmh_to_mm)</span>
 <span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a><span class="co"># Упрощаем граф для ускорения расчета</span></span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a><span class="co"># Упрощаем граф для ускорения расчёта</span></span>
 <span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> ox.simplify_graph(G)</span>
 <span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a><span class="co"># Использование алгоритма Обезьяньего поиска</span></span>
@@ -475,7 +475,7 @@ div.csl-indent {
 <span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>    metric_function <span class="op">=</span> ArrivalTime(),</span>
 <span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>    )</span>
 <span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчет лучшего размещения</span></span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчёт лучшего размещения</span></span>
 <span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>best_node, best_metric <span class="op">=</span> blp(G)</span>
 <span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a><span class="co"># Печать результата</span></span>
@@ -484,7 +484,7 @@ div.csl-indent {
 <span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a><span class="co"># Визуализация ГДС с оптимальной точкой размещения</span></span>
 <span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> ox.plot_graph(G, node_size<span class="op">=</span><span class="dv">0</span>, edge_linewidth<span class="op">=</span><span class="fl">0.2</span>, show<span class="op">=</span><span class="va">False</span>, close<span class="op">=</span><span class="va">False</span>, bgcolor<span class="op">=</span><span class="st">'white'</span>)</span>
-<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a>ox.graph_to_gdfs(G, edges<span class="op">=</span><span class="va">False</span>).loc[[best_node]].plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'red'</span>)<span class="op">;</span></span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a>ox.graph_to_gdfs(G, edges<span class="op">=</span><span class="va">False</span>).loc[[best_node]].plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'red'</span>)<span class="op">;</span></span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>Наиболее выгодная точка размещения: 1577701962
 Среднее время следования в любую точку города: 4.110610741363095 мин</code></pre>
@@ -499,12 +499,12 @@ div.csl-indent {
 </div>
 <p>Визуализация поверх карты местности 🗺</p>
 <div id="66a54ba8" class="cell" data-execution_count="16">
-<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> contextily <span class="im">as</span> ctx</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> contextily <span class="im">as</span> ctx</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> ox.plot_graph(G, node_size<span class="op">=</span><span class="dv">0</span>, edge_linewidth<span class="op">=</span><span class="fl">0.2</span>, show<span class="op">=</span><span class="va">False</span>, close<span class="op">=</span><span class="va">False</span>, bgcolor<span class="op">=</span><span class="st">'white'</span>)</span>
 <span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>ox.graph_to_gdfs(G, edges<span class="op">=</span><span class="va">False</span>).loc[[best_node]].plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'red'</span>)</span>
-<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>ctx.add_basemap(ax, source<span class="op">=</span>ctx.providers.OpenStreetMap.Mapnik, crs<span class="op">=</span>G.graph[<span class="st">'crs'</span>])<span class="op">;</span></span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>ctx.add_basemap(ax, source<span class="op">=</span>ctx.providers.OpenStreetMap.Mapnik, crs<span class="op">=</span>G.graph[<span class="st">'crs'</span>])<span class="op">;</span></span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
@@ -514,12 +514,12 @@ div.csl-indent {
 </div>
 </div>
 </section>
-<section id="расчет-оптимальной-дислокации-2-псч-mclp" class="level2" data-number="2.2">
-<h2 data-number="2.2" class="anchored" data-anchor-id="расчет-оптимальной-дислокации-2-псч-mclp"><span class="header-section-number">2.2</span> Расчет оптимальной дислокации 2 ПСЧ (MCLP)</h2>
-<section id="без-учета-существующих-псч" class="level3">
-<h3 class="anchored" data-anchor-id="без-учета-существующих-псч">Без учета существующих ПСЧ</h3>
+<section id="расчёт-оптимальной-дислокации-2-псч-mclp" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="расчёт-оптимальной-дислокации-2-псч-mclp"><span class="header-section-number">2.2</span> Расчёт оптимальной дислокации 2 ПСЧ (MCLP)</h2>
+<section id="без-учёта-существующих-псч" class="level3">
+<h3 class="anchored" data-anchor-id="без-учёта-существующих-псч">Без учёта существующих ПСЧ</h3>
 <div id="93e36e76" class="cell">
-<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> osmnx <span class="im">as</span> ox</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> osmnx <span class="im">as</span> ox</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.metrics <span class="im">import</span> ArrivalTime</span>
 <span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.states <span class="im">import</span> FirstArrivalUnitState</span>
@@ -537,7 +537,7 @@ div.csl-indent {
 <span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a><span class="co"># Установка скоростного режима</span></span>
 <span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a>set_graph_travel_times(G, DEFAULT_SPEEDS, kmh_to_mm)</span>
 <span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a><span class="co"># Упрощаем граф для ускорения расчета</span></span>
+<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a><span class="co"># Упрощаем граф для ускорения расчёта</span></span>
 <span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> ox.simplify_graph(G)</span>
 <span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a></span>
@@ -561,7 +561,7 @@ div.csl-indent {
 <span id="cb4-40"><a href="#cb4-40" aria-hidden="true" tabindex="-1"></a>)</span>
 <span id="cb4-41"><a href="#cb4-41" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">''</span>)</span>
 <span id="cb4-42"><a href="#cb4-42" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-43"><a href="#cb4-43" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчет лучшего размещения</span></span>
+<span id="cb4-43"><a href="#cb4-43" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчёт лучшего размещения</span></span>
 <span id="cb4-44"><a href="#cb4-44" aria-hidden="true" tabindex="-1"></a>best_nodes, best_metric <span class="op">=</span> mclp(</span>
 <span id="cb4-45"><a href="#cb4-45" aria-hidden="true" tabindex="-1"></a>    env           <span class="op">=</span> G,</span>
 <span id="cb4-46"><a href="#cb4-46" aria-hidden="true" tabindex="-1"></a>    dynamic_nodes <span class="op">=</span> start_nodes)</span>
@@ -577,7 +577,7 @@ div.csl-indent {
 <span id="cb4-56"><a href="#cb4-56" aria-hidden="true" tabindex="-1"></a><span class="co"># Визуализация ГДС с оптимальной точкой размещения</span></span>
 <span id="cb4-57"><a href="#cb4-57" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> ox.plot_graph(G, node_size<span class="op">=</span><span class="dv">0</span>, edge_linewidth<span class="op">=</span><span class="fl">0.2</span>, show<span class="op">=</span><span class="va">False</span>, close<span class="op">=</span><span class="va">False</span>, bgcolor<span class="op">=</span><span class="st">'white'</span>)</span>
 <span id="cb4-58"><a href="#cb4-58" aria-hidden="true" tabindex="-1"></a>nodes_gdf.loc[start_nodes.keys()].plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'r'</span>)</span>
-<span id="cb4-59"><a href="#cb4-59" aria-hidden="true" tabindex="-1"></a>nodes_gdf.loc[best_nodes.keys()].plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'g'</span>, marker<span class="op">=</span><span class="st">'x'</span>, markersize<span class="op">=</span><span class="dv">50</span>)<span class="op">;</span></span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb4-59"><a href="#cb4-59" aria-hidden="true" tabindex="-1"></a>nodes_gdf.loc[best_nodes.keys()].plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'g'</span>, marker<span class="op">=</span><span class="st">'x'</span>, markersize<span class="op">=</span><span class="dv">50</span>)<span class="op">;</span></span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>
 Наиболее выгодные точки размещения:
@@ -596,11 +596,11 @@ Name: geometry, dtype: geometry
 </div>
 </div>
 </section>
-<section id="с-учетом-существующих-псч" class="level3">
-<h3 class="anchored" data-anchor-id="с-учетом-существующих-псч">С учетом существующих ПСЧ</h3>
-<p>Использован подход тот же что выше, но добавлено произвольное размещение имеющихся ПСЧ.</p>
+<section id="с-учётом-существующих-псч" class="level3">
+<h3 class="anchored" data-anchor-id="с-учётом-существующих-псч">С учётом существующих ПСЧ</h3>
+<p>Использован тот же подход, что и выше, но добавлено произвольное размещение имеющихся ПСЧ.</p>
 <div id="b92dced5" class="cell">
-<div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> osmnx <span class="im">as</span> ox</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> osmnx <span class="im">as</span> ox</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.metrics <span class="im">import</span> ArrivalTime</span>
@@ -620,7 +620,7 @@ Name: geometry, dtype: geometry
 <span id="cb6-18"><a href="#cb6-18" aria-hidden="true" tabindex="-1"></a><span class="co">## Установка скоростного режима</span></span>
 <span id="cb6-19"><a href="#cb6-19" aria-hidden="true" tabindex="-1"></a>set_graph_travel_times(G, DEFAULT_SPEEDS, kmh_to_mm)</span>
 <span id="cb6-20"><a href="#cb6-20" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-21"><a href="#cb6-21" aria-hidden="true" tabindex="-1"></a><span class="co">## Упрощаем граф для ускорения расчета</span></span>
+<span id="cb6-21"><a href="#cb6-21" aria-hidden="true" tabindex="-1"></a><span class="co">## Упрощаем граф для ускорения расчёта</span></span>
 <span id="cb6-22"><a href="#cb6-22" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> ox.simplify_graph(G)</span>
 <span id="cb6-23"><a href="#cb6-23" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-24"><a href="#cb6-24" aria-hidden="true" tabindex="-1"></a><span class="co">## Создание стартового (произвольного) размещения ПСЧ</span></span>
@@ -635,7 +635,7 @@ Name: geometry, dtype: geometry
 <span id="cb6-33"><a href="#cb6-33" aria-hidden="true" tabindex="-1"></a>    nodes[<span class="dv">400</span>]: <span class="st">'ПСЧ 20'</span>,</span>
 <span id="cb6-34"><a href="#cb6-34" aria-hidden="true" tabindex="-1"></a>}</span>
 <span id="cb6-35"><a href="#cb6-35" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-36"><a href="#cb6-36" aria-hidden="true" tabindex="-1"></a><span class="co"># Подготовка алгоритмов расчета</span></span>
+<span id="cb6-36"><a href="#cb6-36" aria-hidden="true" tabindex="-1"></a><span class="co"># Подготовка алгоритмов расчёта</span></span>
 <span id="cb6-37"><a href="#cb6-37" aria-hidden="true" tabindex="-1"></a><span class="co">## Использование Генетического алгоритма</span></span>
 <span id="cb6-38"><a href="#cb6-38" aria-hidden="true" tabindex="-1"></a>mclp <span class="op">=</span> BestNodesGA(</span>
 <span id="cb6-39"><a href="#cb6-39" aria-hidden="true" tabindex="-1"></a>    state_function     <span class="op">=</span> FirstArrivalUnitState(),</span>
@@ -648,8 +648,8 @@ Name: geometry, dtype: geometry
 <span id="cb6-46"><a href="#cb6-46" aria-hidden="true" tabindex="-1"></a>)</span>
 <span id="cb6-47"><a href="#cb6-47" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">''</span>)</span>
 <span id="cb6-48"><a href="#cb6-48" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-49"><a href="#cb6-49" aria-hidden="true" tabindex="-1"></a><span class="co"># Проведение расчета</span></span>
-<span id="cb6-50"><a href="#cb6-50" aria-hidden="true" tabindex="-1"></a><span class="co">## Расчет лучшего размещения</span></span>
+<span id="cb6-49"><a href="#cb6-49" aria-hidden="true" tabindex="-1"></a><span class="co"># Проведение расчёта</span></span>
+<span id="cb6-50"><a href="#cb6-50" aria-hidden="true" tabindex="-1"></a><span class="co">## Расчёт лучшего размещения</span></span>
 <span id="cb6-51"><a href="#cb6-51" aria-hidden="true" tabindex="-1"></a>best_nodes, best_metric <span class="op">=</span> mclp(</span>
 <span id="cb6-52"><a href="#cb6-52" aria-hidden="true" tabindex="-1"></a>    env           <span class="op">=</span> G,</span>
 <span id="cb6-53"><a href="#cb6-53" aria-hidden="true" tabindex="-1"></a>    dynamic_nodes <span class="op">=</span> start_nodes,</span>
@@ -662,7 +662,7 @@ Name: geometry, dtype: geometry
 <span id="cb6-60"><a href="#cb6-60" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Среднее время следования в любую точку города:'</span>, best_metric, <span class="st">'мин'</span>)</span>
 <span id="cb6-61"><a href="#cb6-61" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-62"><a href="#cb6-62" aria-hidden="true" tabindex="-1"></a><span class="co"># Визуализация ГДС с оптимальной точкой размещения</span></span>
-<span id="cb6-63"><a href="#cb6-63" aria-hidden="true" tabindex="-1"></a><span class="co">## Расчет времени для существующих подразделений и точек размещения</span></span>
+<span id="cb6-63"><a href="#cb6-63" aria-hidden="true" tabindex="-1"></a><span class="co">## Расчёт времени для существующих подразделений и точек размещения</span></span>
 <span id="cb6-64"><a href="#cb6-64" aria-hidden="true" tabindex="-1"></a>times, nearest <span class="op">=</span> FirstArrivalUnitState()(G, {<span class="op">**</span>best_nodes, <span class="op">**</span>existing_nodes})</span>
 <span id="cb6-65"><a href="#cb6-65" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-66"><a href="#cb6-66" aria-hidden="true" tabindex="-1"></a><span class="co">## Объединение датафрейма вершин ГДС и ближайшего к ним подразделения</span></span>
@@ -672,7 +672,7 @@ Name: geometry, dtype: geometry
 <span id="cb6-70"><a href="#cb6-70" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> ox.plot_graph(G, node_size<span class="op">=</span><span class="dv">0</span>, edge_linewidth<span class="op">=</span><span class="fl">0.2</span>, show<span class="op">=</span><span class="va">False</span>, close<span class="op">=</span><span class="va">False</span>, bgcolor<span class="op">=</span><span class="st">'white'</span>)</span>
 <span id="cb6-71"><a href="#cb6-71" aria-hidden="true" tabindex="-1"></a>nodes_gdf.plot(ax<span class="op">=</span>ax, column<span class="op">=</span><span class="st">'nearest'</span>, legend<span class="op">=</span><span class="va">True</span>, markersize<span class="op">=</span><span class="dv">1</span>)</span>
 <span id="cb6-72"><a href="#cb6-72" aria-hidden="true" tabindex="-1"></a>nodes_gdf.loc[existing_nodes.keys()].plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'k'</span>, marker<span class="op">=</span><span class="st">'*'</span>, markersize<span class="op">=</span><span class="dv">50</span>)</span>
-<span id="cb6-73"><a href="#cb6-73" aria-hidden="true" tabindex="-1"></a>nodes_gdf.loc[best_nodes.keys()].plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'g'</span>, marker<span class="op">=</span><span class="st">'x'</span>, markersize<span class="op">=</span><span class="dv">50</span>)<span class="op">;</span></span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb6-73"><a href="#cb6-73" aria-hidden="true" tabindex="-1"></a>nodes_gdf.loc[best_nodes.keys()].plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'g'</span>, marker<span class="op">=</span><span class="st">'x'</span>, markersize<span class="op">=</span><span class="dv">50</span>)<span class="op">;</span></span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>
 Наиболее выгодные точки размещения:
@@ -696,11 +696,11 @@ Name: geometry, dtype: geometry
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Важно
+<span class="screen-reader-only">Важное уведомление</span>Важно
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Генетический алгоритм (GA) в чистом виде не подходит для решения задачи размещения одной ПСЧ, т.к. в таком случае он вырождается в случайный поиск, что влечет неоправданное увеличение временных затрат и не гарантирует нахождение точного решения.</p>
+<p>Генетический алгоритм (GA) в чистом виде не подходит для решения задачи размещения одной ПСЧ, так как в таком случае он вырождается в случайный поиск, что влечёт неоправданное увеличение временных затрат и не гарантирует нахождение точного решения.</p>
 <p>Для такой постановки задачи лучше использовать другие алгоритмы MCLP:</p>
 <ul>
 <li>Имитация отжига (SAA): <code>genesis.mclp.BestNodesSA</code></li>
@@ -708,30 +708,30 @@ Name: geometry, dtype: geometry
 <li>Жадное добавление (ADD): <code>genesis.lscp.LSCP_ADD</code></li>
 <li>Гибрид GA+Генезис: <code>fire_units.mclp.BestNodesGAKopt</code></li>
 </ul>
-<p>Более подробно, см. в соответствующих разделах руководства.</p>
+<p>Более подробно см. в соответствующих разделах руководства.</p>
 </div>
 </div>
 </section>
 </section>
-<section id="расчет-оптимальной-дислокации-и-требуемого-количества-псч-lscp" class="level2" data-number="2.3">
-<h2 data-number="2.3" class="anchored" data-anchor-id="расчет-оптимальной-дислокации-и-требуемого-количества-псч-lscp"><span class="header-section-number">2.3</span> Расчет оптимальной дислокации и требуемого количества ПСЧ (LSCP)</h2>
-<p>Используется алгоритм жадного добавления (ADD), соответствующий Методике определения числа и мест дислокации подразделений пожарной охраны изложенной в п. 4 <span class="citation" data-cites="SP_11">[<a href="900_references.html#ref-SP_11" role="doc-biblioref">1</a>]</span>.</p>
+<section id="расчёт-оптимальной-дислокации-и-требуемого-количества-псч-lscp" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="расчёт-оптимальной-дислокации-и-требуемого-количества-псч-lscp"><span class="header-section-number">2.3</span> Расчёт оптимальной дислокации и требуемого количества ПСЧ (LSCP)</h2>
+<p>Используется алгоритм жадного добавления (ADD), соответствующий Методике определения числа и мест дислокации подразделений пожарной охраны, изложенной в п. 4 <span class="citation" data-cites="SP_11">[<a href="900_references.html#ref-SP_11" role="doc-biblioref">1</a>]</span>.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Прим.
+<span class="screen-reader-only">Уведомление</span>Прим.
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>В данном случае для наглядности, с учетом небольшого ГДС, взят <strong>ИП-5</strong> (индекс прикрытия для 5-ти минутной зоны).</p>
-<p>При проведении реальных расчетов следует использовать <strong>ИП-10</strong> или <strong>ИП-20</strong> для расчета в соответствии со статьей 76 <span class="citation" data-cites="FZ123">[<a href="900_references.html#ref-FZ123" role="doc-biblioref">2</a>]</span>, или матрицу прибытия полученную с учетом максимально допустимых расстояний от объекта предполагаемого пожара до ближайшего пожарного депо в соответствии с п. 5 <span class="citation" data-cites="SP_11">[<a href="900_references.html#ref-SP_11" role="doc-biblioref">1</a>]</span>.</p>
+<p>В данном случае для наглядности, с учётом небольшого ГДС, взят <strong>ИП-5</strong> (индекс прикрытия для 5-минутной зоны).</p>
+<p>При проведении реальных расчётов следует использовать <strong>ИП-10</strong> или <strong>ИП-20</strong> для расчёта в соответствии со статьей 76 <span class="citation" data-cites="FZ123">[<a href="900_references.html#ref-FZ123" role="doc-biblioref">2</a>]</span>, или матрицу прибытия, полученную с учётом максимально допустимых расстояний от объекта предполагаемого пожара до ближайшего пожарного депо в соответствии с п. 5 <span class="citation" data-cites="SP_11">[<a href="900_references.html#ref-SP_11" role="doc-biblioref">1</a>]</span>.</p>
 </div>
 </div>
 <div id="d78e0c37" class="cell" data-execution_count="1">
-<div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> osmnx <span class="im">as</span> ox</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> osmnx <span class="im">as</span> ox</span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a></span>
@@ -752,7 +752,7 @@ Name: geometry, dtype: geometry
 <span id="cb8-19"><a href="#cb8-19" aria-hidden="true" tabindex="-1"></a><span class="co">## Установка скоростного режима</span></span>
 <span id="cb8-20"><a href="#cb8-20" aria-hidden="true" tabindex="-1"></a>set_graph_travel_times(G, DEFAULT_SPEEDS, kmh_to_mm)</span>
 <span id="cb8-21"><a href="#cb8-21" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-22"><a href="#cb8-22" aria-hidden="true" tabindex="-1"></a><span class="co">## Упрощаем граф для ускорения расчета</span></span>
+<span id="cb8-22"><a href="#cb8-22" aria-hidden="true" tabindex="-1"></a><span class="co">## Упрощаем граф для ускорения расчёта</span></span>
 <span id="cb8-23"><a href="#cb8-23" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> ox.simplify_graph(G)</span>
 <span id="cb8-24"><a href="#cb8-24" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-25"><a href="#cb8-25" aria-hidden="true" tabindex="-1"></a><span class="co">## Создание размещения существующих подразделений (условно)</span></span>
@@ -763,8 +763,8 @@ Name: geometry, dtype: geometry
 <span id="cb8-30"><a href="#cb8-30" aria-hidden="true" tabindex="-1"></a>}</span>
 <span id="cb8-31"><a href="#cb8-31" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-32"><a href="#cb8-32" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-33"><a href="#cb8-33" aria-hidden="true" tabindex="-1"></a><span class="co"># Подготовка алгоритмов расчета</span></span>
-<span id="cb8-34"><a href="#cb8-34" aria-hidden="true" tabindex="-1"></a><span class="co">## Расчет матрицы прибытия</span></span>
+<span id="cb8-33"><a href="#cb8-33" aria-hidden="true" tabindex="-1"></a><span class="co"># Подготовка алгоритмов расчёта</span></span>
+<span id="cb8-34"><a href="#cb8-34" aria-hidden="true" tabindex="-1"></a><span class="co">## Расчёт матрицы прибытия</span></span>
 <span id="cb8-35"><a href="#cb8-35" aria-hidden="true" tabindex="-1"></a>g_nodes <span class="op">=</span> ox.graph_to_gdfs(G, edges<span class="op">=</span><span class="va">False</span>)</span>
 <span id="cb8-36"><a href="#cb8-36" aria-hidden="true" tabindex="-1"></a>g_nodes[<span class="st">'node'</span>] <span class="op">=</span> g_nodes.index</span>
 <span id="cb8-37"><a href="#cb8-37" aria-hidden="true" tabindex="-1"></a>matrix <span class="op">=</span> get_atm(G, g_nodes)</span>
@@ -778,8 +778,8 @@ Name: geometry, dtype: geometry
 <span id="cb8-45"><a href="#cb8-45" aria-hidden="true" tabindex="-1"></a>    )</span>
 <span id="cb8-46"><a href="#cb8-46" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-47"><a href="#cb8-47" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-48"><a href="#cb8-48" aria-hidden="true" tabindex="-1"></a><span class="co"># Проведение расчета</span></span>
-<span id="cb8-49"><a href="#cb8-49" aria-hidden="true" tabindex="-1"></a><span class="co">## Расчет лучшего размещения</span></span>
+<span id="cb8-48"><a href="#cb8-48" aria-hidden="true" tabindex="-1"></a><span class="co"># Проведение расчёта</span></span>
+<span id="cb8-49"><a href="#cb8-49" aria-hidden="true" tabindex="-1"></a><span class="co">## Расчёт лучшего размещения</span></span>
 <span id="cb8-50"><a href="#cb8-50" aria-hidden="true" tabindex="-1"></a>best_nodes, best_metric <span class="op">=</span> add(</span>
 <span id="cb8-51"><a href="#cb8-51" aria-hidden="true" tabindex="-1"></a>    env          <span class="op">=</span> G,</span>
 <span id="cb8-52"><a href="#cb8-52" aria-hidden="true" tabindex="-1"></a>    static_nodes <span class="op">=</span> existing_nodes</span>
@@ -792,7 +792,7 @@ Name: geometry, dtype: geometry
 <span id="cb8-59"><a href="#cb8-59" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(nodes_gdf.loc[best_nodes.keys()].geometry)</span>
 <span id="cb8-60"><a href="#cb8-60" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'ИП-5:'</span>, best_metric, <span class="st">'%'</span>)</span>
 <span id="cb8-61"><a href="#cb8-61" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-62"><a href="#cb8-62" aria-hidden="true" tabindex="-1"></a><span class="co">## Расчет времени прибытия для существующих подразделений и полученных точек размещения</span></span>
+<span id="cb8-62"><a href="#cb8-62" aria-hidden="true" tabindex="-1"></a><span class="co">## Расчёт времени прибытия для существующих подразделений и полученных точек размещения</span></span>
 <span id="cb8-63"><a href="#cb8-63" aria-hidden="true" tabindex="-1"></a>times, nearest <span class="op">=</span> FirstArrivalUnitState()(G, {<span class="op">**</span>best_nodes, <span class="op">**</span>existing_nodes})</span>
 <span id="cb8-64"><a href="#cb8-64" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Среднее время следования в любую точку города:'</span>, <span class="bu">round</span>(ArrivalTime()(times),<span class="dv">1</span>), <span class="st">'мин'</span>)</span>
 <span id="cb8-65"><a href="#cb8-65" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Максимальное время следования в любую точку города:'</span>, <span class="bu">round</span>(ArrivalTime(np.<span class="bu">max</span>)(times),<span class="dv">1</span>), <span class="st">'мин'</span>)</span>
@@ -802,7 +802,7 @@ Name: geometry, dtype: geometry
 <span id="cb8-69"><a href="#cb8-69" aria-hidden="true" tabindex="-1"></a><span class="co">## Печать карты</span></span>
 <span id="cb8-70"><a href="#cb8-70" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> ox.plot_graph(G, node_size<span class="op">=</span><span class="dv">0</span>, edge_linewidth<span class="op">=</span><span class="fl">0.2</span>, show<span class="op">=</span><span class="va">False</span>, close<span class="op">=</span><span class="va">False</span>, bgcolor<span class="op">=</span><span class="st">'white'</span>)</span>
 <span id="cb8-71"><a href="#cb8-71" aria-hidden="true" tabindex="-1"></a>nodes_gdf.loc[existing_nodes.keys()].plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'k'</span>, marker<span class="op">=</span><span class="st">'*'</span>, markersize<span class="op">=</span><span class="dv">50</span>)</span>
-<span id="cb8-72"><a href="#cb8-72" aria-hidden="true" tabindex="-1"></a>nodes_gdf.loc[best_nodes.keys()].plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'g'</span>, marker<span class="op">=</span><span class="st">'x'</span>, markersize<span class="op">=</span><span class="dv">50</span>)<span class="op">;</span></span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb8-72"><a href="#cb8-72" aria-hidden="true" tabindex="-1"></a>nodes_gdf.loc[best_nodes.keys()].plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'g'</span>, marker<span class="op">=</span><span class="st">'x'</span>, markersize<span class="op">=</span><span class="dv">50</span>)<span class="op">;</span></span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>|########################################| 100.0%
 Наиболее выгодные точки размещения:
@@ -892,13 +892,14 @@ Name: geometry, dtype: geometry
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

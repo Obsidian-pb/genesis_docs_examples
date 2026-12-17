@@ -2,12 +2,9 @@
 Подключение наиболее важных функций
 '''
 
-# from lists.buildings import BUILDINGS as BUILDINGS
-# from lists.allotments import ALLOTMENTS as ALLOTMENTS
-# from lists.kfpo import KFPO as KFPO
-from .buildings import BUILDINGS as BUILDINGS
-from .allotments import ALLOTMENTS as ALLOTMENTS
-from .kfpo import KFPO as KFPO
+from lists.buildings import BUILDINGS as BUILDINGS
+from lists.allotments import ALLOTMENTS as ALLOTMENTS
+from lists.kfpo import KFPO as KFPO
 
 
 

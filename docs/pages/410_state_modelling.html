@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.29">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,10 +10,16 @@
 
 <title>15&nbsp; Моделирование параметров прибытия подразделений пожарной охраны – genesis docs</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -74,10 +80,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-0815c480559380816a4d1ea211a47e91.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c27fdc8e5b00b532d2d5a75ada188648.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f07248834697d125d844cdaf4174b45d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -118,7 +124,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../400_for_developers.html">Для Разработчиков</a></li><li class="breadcrumb-item"><a href="../pages/410_state_modelling.html"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Моделирование параметров прибытия подразделений пожарной охраны</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../400_for_developers.html">Для разработчиков</a></li><li class="breadcrumb-item"><a href="../pages/410_state_modelling.html"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Моделирование параметров прибытия подразделений пожарной охраны</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Поиск" onclick="window.quartoOpenSearch();">
@@ -269,7 +275,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/360_lscp_package.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчетов для нескольких населенных пунктов</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчётов для нескольких населённых пунктов</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -283,7 +289,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="../400_for_developers.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Для Разработчиков</span></a>
+ <span class="menu-text">Для разработчиков</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -322,7 +328,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/465_tools.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки используемые в расчетах</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки, используемые в расчётах</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -360,13 +366,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/900_references.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Ссылки</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../999_discussion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Обсуждение (закрытая часть)</span></a>
+ <span class="menu-text">Литературные источники</span></a>
   </div>
 </li>
     </ul>
@@ -394,7 +394,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../400_for_developers.html">Для Разработчиков</a></li><li class="breadcrumb-item"><a href="../pages/410_state_modelling.html"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Моделирование параметров прибытия подразделений пожарной охраны</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../400_for_developers.html">Для разработчиков</a></li><li class="breadcrumb-item"><a href="../pages/410_state_modelling.html"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Моделирование параметров прибытия подразделений пожарной охраны</span></a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Моделирование параметров прибытия подразделений пожарной охраны</span></h1>
 </div>
@@ -417,87 +417,87 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h2 data-number="15.1" class="anchored" data-anchor-id="алгоритмы-моделирования"><span class="header-section-number">15.1</span> Алгоритмы моделирования</h2>
 <p>В <strong>Генезис</strong> реализованы следующие алгоритмы:</p>
 <ul>
-<li><code>genesis.states.FirstArrivalUnitState</code>: алгоритм расчета на основе определения времени прибытия от каждой указанной ПСЧ до каждого из узлов ГДС по кратчайшему маршруту (прямая задача)</li>
-<li><code>genesis.states.ArrivalTimeMatrixState</code>: алгоритм расчета на основе заранее рассчитанной матрицы прибытия к каждому из узлов ГДС (обратная задача)</li>
+<li><code>genesis.states.FirstArrivalUnitState</code>: алгоритм расчёта на основе определения времени прибытия от каждой указанной ПСЧ до каждого из узлов ГДС по кратчайшему маршруту (прямая задача)</li>
+<li><code>genesis.states.ArrivalTimeMatrixState</code>: алгоритм расчёта на основе заранее рассчитанной матрицы прибытия к каждому из узлов ГДС (обратная задача)</li>
 </ul>
 <section id="интерфейс" class="level3">
 <h3 class="anchored" data-anchor-id="интерфейс">Интерфейс</h3>
 <p>Алгоритмы моделирования параметров прибытия подразделений пожарной охраны наследуются от класса <code>genesis.core.StateBase</code>.</p>
 <div id="7260a985" class="cell">
-<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> StateBase():</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> StateBase():</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> <span class="fu">__init__</span>(<span class="va">self</span>, state_algorithm, <span class="op">**</span>kwargs):</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>        ...</span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> <span class="fu">__call__</span>(<span class="va">self</span>, env, points, area<span class="op">=</span><span class="va">None</span>, <span class="op">**</span>kwargs):</span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>        ...</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>        ...</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
 <section id="genesis.states.firstarrivalunitstate" class="level3">
 <h3 class="anchored" data-anchor-id="genesis.states.firstarrivalunitstate">genesis.states.FirstArrivalUnitState</h3>
 <p><strong>АРГУМЕНТЫ ИНИЦИАЛИЗАЦИИ</strong></p>
 <div id="7565fc54" class="cell">
-<div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>FirstArrivalUnitState(</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>FirstArrivalUnitState(</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>    state_algorithm <span class="op">=</span> MSF,</span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>    weight          <span class="op">=</span> <span class="st">'travel_time'</span>,</span>
-<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>    delay           <span class="op">=</span> DELAY_TIME)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>    delay           <span class="op">=</span> DELAY_TIME)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <ul>
-<li><code>state_algorithm</code> – Функция расчета кратчайших путей от множества источников. По умолчанию передается реализация алгоритма Дейкстры <code>multi_source_dijkstra</code> из библиотеки <code>networkx</code>, указанная в <code>genesis.swiss_knife.MSF</code></li>
-<li><code>weight</code> – Алгоритм расчета времени следования ПА. По умолчанию - <code>"travel_time"</code></li>
-<li><code>delay</code> – Задержка. Например на обслуживание вызова на пожар. По умолчанию указана в <code>genesis.swiss_knife.DELAY_TIME</code> и равна 1 мин.</li>
+<li><code>state_algorithm</code> — функция расчёта кратчайших путей от множества источников. По умолчанию передаётся реализация алгоритма Дейкстры <code>multi_source_dijkstra</code> из библиотеки <code>networkx</code>, указанная в <code>genesis.swiss_knife.MSF</code></li>
+<li><code>weight</code> — алгоритм расчёта времени следования ПА. По умолчанию — <code>"travel_time"</code></li>
+<li><code>delay</code> — задержка. Например, на обслуживание вызова на пожар. По умолчанию указана в <code>genesis.swiss_knife.DELAY_TIME</code> и равна 1 мин.</li>
 </ul>
 <p><strong>АРГУМЕНТЫ ВЫЗОВА</strong></p>
 <div id="a7ca1184" class="cell">
-<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>FirstArrivalUnitState(...)(</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>FirstArrivalUnitState(...)(</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    env,</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>    points,</span>
 <span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>    area   <span class="op">=</span> <span class="va">None</span></span>
-<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>    )</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>    )</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <ul>
-<li><code>env</code> (nx.Graph) – Граф улично-дорожной сети.</li>
-<li><code>points</code> (dict) – Стартовые узлы. Словарь вида dict(int:str), где ключ - идентификатор узла, значение - его наименование. Может использоваться для указания узлов в которых расположены пожарные подразделения: {1234:‘ПСЧ-1’}</li>
-<li><code>area</code> (pd.Series) – Маска узлов ГДС. Значениями True отмечены узлы ГДС для которых требуется вернуть результат расчета. Если не указана, расчет производится для всех узлов ГДС.</li>
+<li><code>env</code> (nx.Graph) — граф улично-дорожной сети.</li>
+<li><code>points</code> (dict) — стартовые узлы. Словарь вида dict(int:str), где ключ — идентификатор узла, значение — его наименование. Может использоваться для указания узлов, в которых расположены пожарные подразделения: {1234:‘ПСЧ-1’}</li>
+<li><code>area</code> (pd.Series) — маска узлов ГДС. Значениями True отмечены узлы ГДС, для которых требуется вернуть результат расчёта. Если не указана, расчёт производится для всех узлов ГДС.</li>
 </ul>
 <p><strong>ВОЗВРАЩАЕТ</strong></p>
-<p>times, nearest -&gt; tuple[Series[float], Series[str] | Series]. * times - Время прибытия первого подразделения в каждый из узлов ГДС. * nearest - Соответствие узлов первому прибывающему подразделению.</p>
+<p>times, nearest -&gt; tuple[Series[float], Series[str] | Series]. * times — время прибытия первого подразделения в каждый из узлов ГДС. * nearest — соответствие узлов первому прибывающему подразделению.</p>
 </section>
 <section id="genesis.states.arrivaltimematrixstate" class="level3">
 <h3 class="anchored" data-anchor-id="genesis.states.arrivaltimematrixstate">genesis.states.ArrivalTimeMatrixState</h3>
 <p><strong>АРГУМЕНТЫ ИНИЦИАЛИЗАЦИИ</strong></p>
 <div id="c49db3d4" class="cell">
-<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>ArrivalTimeMatrixState(</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>ArrivalTimeMatrixState(</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>    matrix,</span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    state_algorithm <span class="op">=</span> np.<span class="bu">min</span>,</span>
 <span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>    delay           <span class="op">=</span> <span class="dv">0</span></span>
-<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>    )</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>    )</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <ul>
-<li><code>matrix</code> (pd.DataFrame) – Матрица времен прибытия, отражающая время прибытия к каждому из объектов из каждого из узлов.</li>
-<li><code>state_algorithm</code> – Функция оценки времени прибытия из всех возможных стартовых узлов <code>points</code>. По умолчанию - <code>np.min</code>, что отражает время прибытия первого подразделения.</li>
-<li><code>delay</code> – Задержка в расчете. Например на обслуживание вызова на пожар. <strong>Предполагается, что уже учтена в <code>matrix</code>, поэтому не рекомендуется использовать!</strong></li>
+<li><code>matrix</code> (pd.DataFrame) — матрица времён прибытия, отражающая время прибытия к каждому из объектов из каждого из узлов.</li>
+<li><code>state_algorithm</code> — функция оценки времени прибытия из всех возможных стартовых узлов <code>points</code>. По умолчанию — <code>np.min</code>, что отражает время прибытия первого подразделения.</li>
+<li><code>delay</code> — задержка в расчёте. Например, на обслуживание вызова на пожар. <strong>Предполагается, что уже учтена в <code>matrix</code>, поэтому не рекомендуется использовать!</strong></li>
 </ul>
 <p><strong>ВОЗВРАЩАЕТ</strong></p>
-<p>times, nearest -&gt; tuple[Series[float], Series[str] | Series]. * times - Время прибытия первого подразделения в каждый из узлов ГДС. * nearest - Соответствие узлов первому прибывающему подразделению.</p>
+<p>times, nearest -&gt; tuple[Series[float], Series[str] | Series]. * times — время прибытия первого подразделения в каждый из узлов ГДС. * nearest — соответствие узлов первому прибывающему подразделению.</p>
 <p><strong>АРГУМЕНТЫ ВЫЗОВА</strong></p>
 <div id="8f6c9935" class="cell">
-<div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>ArrivalTimeMatrixState(...)(</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>ArrivalTimeMatrixState(...)(</span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>    env    <span class="op">=</span> <span class="va">None</span>,</span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>    points <span class="op">=</span> <span class="va">None</span>,</span>
 <span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>    area   <span class="op">=</span> <span class="va">None</span></span>
-<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>    )</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>    )</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <ul>
-<li><code>env</code> – Не используется.</li>
-<li><code>points</code> (dict) – Стартовые узлы. Словарь вида dict(int:str), где ключ - идентификатор узла, значение - его наименование. Может использоваться для указания узлов в которых расположены пожарные подразделения: {1234:‘ПСЧ-1’}</li>
-<li><code>area</code> (pd.Series) – Маска узлов ГДС. Значениями True отмечены узлы ГДС для которых требуется вернуть результат расчета. Если не указана, расчет производится для всех узлов ГДС.</li>
+<li><code>env</code> — не используется.</li>
+<li><code>points</code> (dict) — стартовые узлы. Словарь вида dict(int:str), где ключ — идентификатор узла, значение — его наименование. Может использоваться для указания узлов, в которых расположены пожарные подразделения: {1234:‘ПСЧ-1’}</li>
+<li><code>area</code> (pd.Series) — маска узлов ГДС. Значениями True отмечены узлы ГДС, для которых требуется вернуть результат расчёта. Если не указана, расчёт производится для всех узлов ГДС.</li>
 </ul>
 </section>
 <section id="genesis.states.get_atm" class="level3">
 <h3 class="anchored" data-anchor-id="genesis.states.get_atm">genesis.states.get_atm</h3>
-<p>Функция предназначена для расчета матрицы прибытия, используемой в <code>ArrivalTimeMatrixState</code>.</p>
+<p>Функция предназначена для расчёта матрицы прибытия, используемой в <code>ArrivalTimeMatrixState</code>.</p>
 <p><strong>АРГУМЕНТЫ ВЫЗОВА</strong></p>
 <div id="46eb6e5f" class="cell">
-<div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>get_atm(G,</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>get_atm(G,</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>            data: pd.DataFrame    <span class="op">=</span> <span class="va">None</span>,</span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>            data_sample_size: <span class="bu">int</span> <span class="op">=</span> <span class="va">None</span>,</span>
 <span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>            data_node_field: <span class="bu">str</span>  <span class="op">=</span> <span class="st">'node'</span>,</span>
@@ -505,16 +505,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>            cutoff: <span class="bu">float</span>         <span class="op">=</span> <span class="va">None</span>,</span>
 <span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>            delay: <span class="bu">float</span>          <span class="op">=</span> DELAY_TIME,</span>
 <span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>            target_set: <span class="bu">set</span>       <span class="op">=</span> <span class="va">None</span>,</span>
-<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>            )</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>            )</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <ul>
 <li><code>G</code>: nx.MultiDiGraph Граф сети городского пожарного хозяйства</li>
-<li><code>data</code>: pd.DataFrame = None Данные для расчета. Может быть указан набор данных для которых следует рассчитать, например, здания, или набор узлов графа. По умолчанию используются все узлы графа</li>
-<li><code>data_sample_size</code>: int = None Размер выборки данных для расчета. Количество записей data ,которые будут учтены при расчете.</li>
-<li><code>data_node_field</code>: Поле в котором хранится индекс узла, для которого производится расчет.</li>
-<li><code>weight</code>:str или callable = “travel_time” Имя поля содержащего вес ребер, или функция позволяющая вычислять вес динамически.</li>
-<li><code>delay</code>: float, optional = None Задержка в расчете. Например на обслуживание вызова на пожар. По умолчанию указана в swiss_knife.DELAY_TIME</li>
-<li><code>target_set</code>: set = None Целевой сет узлов графа, которые рассматриваются в качестве потенциальных мест размещения.</li>
+<li><code>data</code>: pd.DataFrame = None Данные для расчёта. Может быть указан набор данных, для которых следует рассчитать, например, здания, или набор узлов графа. По умолчанию используются все узлы графа</li>
+<li><code>data_sample_size</code>: int = None Размер выборки данных для расчёта. Количество записей data, которые будут учтены при расчёте.</li>
+<li><code>data_node_field</code>: Поле, в котором хранится индекс узла, для которого производится расчёт.</li>
+<li><code>weight</code>:str или callable = “travel_time” Имя поля, содержащего вес рёбер, или функция, позволяющая вычислять вес динамически.</li>
+<li><code>delay</code>: float, optional = None Задержка в расчёте. Например, на обслуживание вызова на пожар. По умолчанию указана в swiss_knife.DELAY_TIME</li>
+<li><code>target_set</code>: set = None Целевой набор узлов графа, которые рассматриваются в качестве потенциальных мест размещения.</li>
 </ul>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -522,12 +522,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Прим.
+<span class="screen-reader-only">Уведомление</span>Прим.
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Помните, что аргументы имеющие значение “по умолчанию”, нет необходимости повторно указывать явным образом.</p>
-<p>Поэтому в большинстве случаев достаточно использовать сокращенный синтаксис, например:</p>
+<p>Помните, что аргументы, имеющие значение «по умолчанию», нет необходимости повторно указывать явным образом.</p>
+<p>Поэтому в большинстве случаев достаточно использовать сокращённый синтаксис, например:</p>
 <pre><code>FirstArrivalUnitState()</code></pre>
 <p>вместо:</p>
 <pre><code>FirstArrivalUnitState(state_algorithm = MSF,
@@ -540,40 +540,41 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="модель-оценки-времени-следования" class="level2" data-number="15.2">
 <h2 data-number="15.2" class="anchored" data-anchor-id="модель-оценки-времени-следования"><span class="header-section-number">15.2</span> Модель оценки времени следования</h2>
-<p>По умолчанию в алгоритмах Генезис используется аргумент <code>weight = 'travel_time'</code>. Это означает, что при расчете длины маршрута (в данном случае будет использовано значение времени следования по каждому из ребер).</p>
-<p>Пользователь может указать иное значение соответствующее названию атрибута данных ребер ГДС. Например, при указании <code>weight = 'length'</code>, расчет будет выполнен для кратчайшего расстояния в метрах (длина ребер ГДС).</p>
-<p>Это упрощенная модель не учитывающая множества дополнительных факторов оказывающих влияние на время прибытия.</p>
+<p>По умолчанию в алгоритмах Генезис используется аргумент <code>weight = 'travel_time'</code>. Это означает, что при расчёте длины маршрута будет использовано значение времени следования по каждому из рёбер.</p>
+<p>Пользователь может указать иное значение, соответствующее названию атрибута данных рёбер ГДС. Например, при указании <code>weight = 'length'</code> расчёт будет выполнен для кратчайшего расстояния в метрах (длина рёбер ГДС).</p>
+<p>Это упрощённая модель, не учитывающая множества дополнительных факторов, оказывающих влияние на время прибытия.</p>
 <p>Однако пользователь может использовать и более сложные модели оценки. Так, например, в качестве аргумента <code>weight</code> может быть передана функция с интерфейсом:</p>
 <div id="6c85f100" class="cell">
-<div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> func(u, v, d):</span>
-<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Получаем вес ребра по `travel_time`</span></span>
-<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>    edge_wt <span class="op">=</span> d.get(<span class="st">"travel_time"</span>, <span class="dv">1</span>)</span>
-<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Проверяем не является ли целевой узел узлом на котором имеется светофор</span></span>
-<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>    node_type <span class="op">=</span> G.nodes[v].get(<span class="st">"highway"</span>, <span class="va">None</span>)</span>
-<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Если светофор:</span></span>
-<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> node_type <span class="op">==</span> <span class="st">'traffic_signals'</span>:</span>
-<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>        <span class="co"># То добавляем к времени следования штраф за задержку 0.1 мин</span></span>
-<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> edge_wt <span class="op">+</span> <span class="fl">0.1</span></span>
-<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Если нет, то возвращаем только время следования по ребру ГДС</span></span>
-<span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> edge_wt</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> func(u, v, d):</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Для MultiDiGraph в `d` приходит словарь параллельных рёбер {key: атрибуты ребра},</span></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>    <span class="co"># поэтому берем самое быстрое из них по `travel_time`</span></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>    edge_wt <span class="op">=</span> <span class="bu">min</span>(attrs.get(<span class="st">"travel_time"</span>, <span class="dv">1</span>) <span class="cf">for</span> attrs <span class="kw">in</span> d.values())</span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Проверяем, не является ли целевой узел узлом, на котором имеется светофор</span></span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>    node_type <span class="op">=</span> G.nodes[v].get(<span class="st">"highway"</span>, <span class="va">None</span>)</span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Если светофор:</span></span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> node_type <span class="op">==</span> <span class="st">'traffic_signals'</span>:</span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a>        <span class="co"># То добавляем к времени следования штраф за задержку 0.1 мин</span></span>
+<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> edge_wt <span class="op">+</span> <span class="fl">0.1</span></span>
+<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Если нет, то возвращаем только время следования по ребру ГДС</span></span>
+<span id="cb9-14"><a href="#cb9-14" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> edge_wt</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p>Данная функция позволяет модифицировать модель расчета времени следования подразделений пожарной охраны за счет внедрения учета штрафа за преодоление участков уличной сети с наличием светофоров.</p>
-<p>Более подробно о <code>weight</code> можно прочесть в <a href="https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.shortest_paths.weighted.dijkstra_path.html#networkx.algorithms.shortest_paths.weighted.dijkstra_path">документации networkx</a></p>
+<p>Данная функция позволяет модифицировать модель расчёта времени следования подразделений пожарной охраны за счёт внедрения учёта штрафа за преодоление участков уличной сети с наличием светофоров.</p>
+<p>Более подробно о <code>weight</code> можно прочесть в <a href="https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.shortest_paths.weighted.dijkstra_path.html#networkx.algorithms.shortest_paths.weighted.dijkstra_path">документации networkx</a>.</p>
 </section>
 <section id="алгоритмы-поиска-кратчайшего-пути" class="level2" data-number="15.3">
 <h2 data-number="15.3" class="anchored" data-anchor-id="алгоритмы-поиска-кратчайшего-пути"><span class="header-section-number">15.3</span> Алгоритмы поиска кратчайшего пути</h2>
-<p>По умолчанию в <strong>Генезис</strong> используется алгоритм Дейкстры в его реализации для расчета вех маршрутов от нескольких стартовых точек <a href="https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.shortest_paths.weighted.multi_source_dijkstra.html">nx.multi_source_dijkstra</a>.</p>
+<p>По умолчанию в <strong>Генезис</strong> используется алгоритм Дейкстры в его реализации для расчёта всех маршрутов от нескольких стартовых точек <a href="https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.shortest_paths.weighted.multi_source_dijkstra.html">nx.multi_source_dijkstra</a>.</p>
 <p>Данный алгоритм имеет интерфейс:</p>
 <div id="7304f7ee" class="cell">
-<div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>func(G: Graph, sources: Any, target: Any <span class="op">|</span> <span class="va">None</span> <span class="op">=</span> <span class="va">None</span>, cutoff: Any <span class="op">|</span> <span class="va">None</span> <span class="op">=</span> <span class="va">None</span>, </span>
-<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>                                    weight: <span class="bu">str</span> <span class="op">=</span> <span class="st">"weight"</span>) <span class="op">-&gt;</span> (<span class="bu">dict</span>, <span class="bu">dict</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>func(G: Graph, sources: Any, target: Any <span class="op">|</span> <span class="va">None</span> <span class="op">=</span> <span class="va">None</span>, cutoff: Any <span class="op">|</span> <span class="va">None</span> <span class="op">=</span> <span class="va">None</span>, </span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>                                    weight: <span class="bu">str</span> <span class="op">=</span> <span class="st">"weight"</span>) <span class="op">-&gt;</span> (<span class="bu">dict</span>, <span class="bu">dict</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>При необходимости пользователь может:</p>
 <ol type="1">
-<li><p>Доработать существующий алгоритм воспользовавшись исходным кодом библиотеки <code>networkx</code> (при условии соблюдения правил использования прописанных в лицензионных соглашениях)</p></li>
-<li><p>Написать собственный соблюдая интерфейс функции.</p></li>
+<li><p>Доработать существующий алгоритм, воспользовавшись исходным кодом библиотеки <code>networkx</code> (при условии соблюдения правил использования, прописанных в лицензионных соглашениях)</p></li>
+<li><p>Написать собственный, соблюдая интерфейс функции.</p></li>
 </ol>
 
 
@@ -631,13 +632,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.29">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,10 +10,16 @@
 
 <title>20&nbsp; Разработка пользовательских функций – genesis docs</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -74,10 +80,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-0815c480559380816a4d1ea211a47e91.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c27fdc8e5b00b532d2d5a75ada188648.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f07248834697d125d844cdaf4174b45d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -107,7 +113,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 }</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -120,7 +126,7 @@ const typesetMath = (el) => {
     var macros = [];
     for (var i = 0; i < mathElements.length; i++) {
       var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN") {
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
         window.katex.render(texText.data, mathElements[i], {
           displayMode: mathElements[i].classList.contains('display'),
           throwOnError: false,
@@ -147,7 +153,7 @@ window.Quarto = {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../400_for_developers.html">Для Разработчиков</a></li><li class="breadcrumb-item"><a href="../pages/470_custom_classes.html"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Разработка пользовательских функций</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../400_for_developers.html">Для разработчиков</a></li><li class="breadcrumb-item"><a href="../pages/470_custom_classes.html"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Разработка пользовательских функций</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Поиск" onclick="window.quartoOpenSearch();">
@@ -298,7 +304,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/360_lscp_package.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчетов для нескольких населенных пунктов</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Проведение расчётов для нескольких населённых пунктов</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -312,7 +318,7 @@ window.Quarto = {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="../400_for_developers.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Для Разработчиков</span></a>
+ <span class="menu-text">Для разработчиков</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -351,7 +357,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/465_tools.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки используемые в расчетах</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки, используемые в расчётах</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -389,13 +395,7 @@ window.Quarto = {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pages/900_references.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Ссылки</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../999_discussion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Обсуждение (закрытая часть)</span></a>
+ <span class="menu-text">Литературные источники</span></a>
   </div>
 </li>
     </ul>
@@ -417,7 +417,7 @@ window.Quarto = {
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../400_for_developers.html">Для Разработчиков</a></li><li class="breadcrumb-item"><a href="../pages/470_custom_classes.html"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Разработка пользовательских функций</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../400_for_developers.html">Для разработчиков</a></li><li class="breadcrumb-item"><a href="../pages/470_custom_classes.html"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Разработка пользовательских функций</span></a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Разработка пользовательских функций</span></h1>
 </div>
@@ -437,12 +437,12 @@ window.Quarto = {
 
 
 <p>По желанию пользователь может разрабатывать и тестировать новые алгоритмы и функции.</p>
-<p>Для этого необходимо создать класс-функцию наследующую от соответсвующего базового класса-функции (в зависимости от поставленной задачи)</p>
+<p>Для этого необходимо создать класс-функцию, наследующую от соответствующего базового класса-функции (в зависимости от поставленной задачи).</p>
 <p>В Генезис реализованы следующие базовые классы:</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
-<th>Базовый Класс-функция</th>
+<th>Базовый класс-функция</th>
 <th>Описание</th>
 </tr>
 </thead>
@@ -479,32 +479,32 @@ window.Quarto = {
 </table>
 <section id="пример-реализации-пользовательского-алгоритма-blp" class="level2" data-number="20.1">
 <h2 data-number="20.1" class="anchored" data-anchor-id="пример-реализации-пользовательского-алгоритма-blp"><span class="header-section-number">20.1</span> Пример реализации пользовательского алгоритма BLP</h2>
-<p>В качестве примера рассмотри создание алгоритма поиска лучшего узла графа методом рекурсивного деления области на квадраты.</p>
+<p>В качестве примера рассмотрим создание алгоритма поиска лучшего узла графа методом рекурсивного деления области на квадраты.</p>
 <p>Логика алгоритма будет следующая:</p>
-<p>Дан граф улично-дорожной сети в формате <code>networkx.MultiDiGraph</code>, веса ребер определены полем <code>travel_time</code> и представляют время следования по участку дороги в минутах.</p>
+<p>Дан граф улично-дорожной сети в формате <code>networkx.MultiDiGraph</code>, веса рёбер определены полем <code>travel_time</code> и представляют время следования по участку дороги в минутах.</p>
 <p>Алгоритм:</p>
 <ol type="1">
-<li>Граф проецируется в локальную систему координат при помощи <code>osmnx.project_graph</code></li>
-<li>Определяется основной прямоугольник <code>P</code> в который вписаны все узлы графа</li>
-<li>Основной прямоугольник разбивается на некоторое количество квадратов меньшего размера. Размер стороны квадратов определется как половина наименьшего измерения прямоугольника <code>P</code></li>
-<li>В пределах каждого из меньших квадратов определяется <code>n</code> узлов, для каждого из них при помощи <code>genesis.Best_points.NodeMetric</code> определяется значение метрики времени среднего времени прибытия <code>genesis.metrics.ArrivalTime</code></li>
-<li>Выбирается квадрат в пределах которого находится узел с наилучшей метрикой</li>
-<li>Если в пределах квадрата содержится больше узлов чем некоторое минимальное значение <code>n_min_count</code> задаваемое как гиперпараметр алгоритма, то шаги 4,5,6 повторяются</li>
-<li>Алгоритм возвращает узел с лучшей метрикой</li>
+<li>Граф проецируется в локальную систему координат при помощи <code>osmnx.project_graph</code>.</li>
+<li>Определяется основной прямоугольник <code>P</code>, в который вписаны все узлы графа.</li>
+<li>Основной прямоугольник разбивается на некоторое количество квадратов меньшего размера. Размер стороны квадратов определяется как половина наименьшего измерения прямоугольника <code>P</code>.</li>
+<li>В пределах каждого из меньших квадратов определяется <code>n</code> узлов, для каждого из них при помощи <code>genesis.best_points.NodeMetric</code> определяется значение метрики среднего времени прибытия <code>genesis.metrics.ArrivalTime</code>.</li>
+<li>Выбирается квадрат, в пределах которого находится узел с наилучшей метрикой.</li>
+<li>Если в пределах квадрата содержится больше узлов, чем некоторое минимальное значение <code>n_min_count</code>, задаваемое как гиперпараметр алгоритма, то шаги 4, 5, 6 повторяются.</li>
+<li>Алгоритм возвращает узел с лучшей метрикой.</li>
 </ol>
-<p>Алгоритм должен реализован как наследник класса <code>genesis.core.BestPointsBase</code> и реализует соответсвующий интерфейс.</p>
+<p>Алгоритм должен быть реализован как наследник класса <code>genesis.core.BestPointsBase</code> и реализовывать соответствующий интерфейс.</p>
 <p>Подключение необходимых библиотек</p>
 <div id="cell-5" class="cell" data-execution_count="33">
-<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> networkx <span class="im">as</span> nx</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> networkx <span class="im">as</span> nx</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> osmnx <span class="im">as</span> ox</span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> geopandas <span class="im">as</span> gpd</span>
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> shapely</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> shapely</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>Загрузка исходных данных</p>
 <div id="cell-7" class="cell" data-execution_count="2">
-<div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> graphs.speeds <span class="im">import</span> set_graph_travel_times, kmh_to_mm</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> graphs.speeds <span class="im">import</span> set_graph_travel_times, kmh_to_mm</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> fire_units.settings <span class="im">import</span> DEFAULT_SPEEDS</span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a></span>
@@ -521,12 +521,12 @@ window.Quarto = {
 <span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a><span class="co">## Упрощение графа (уменьшение количества узлов)</span></span>
 <span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> ox.simplification.simplify_graph(G)</span>
 <span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a><span class="co">## Загрузка границ населенного пункта</span></span>
-<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a>borders <span class="op">=</span> gpd.read_file(<span class="st">'data/kemerovo/borders.gpkg'</span>)</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a><span class="co">## Загрузка границ населённого пункта</span></span>
+<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a>borders <span class="op">=</span> gpd.read_file(<span class="st">'data/kemerovo/borders.gpkg'</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>Реализация алгоритма</p>
 <div id="cell-9" class="cell">
-<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> random</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> random</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.core <span class="im">import</span> BestPointsBase, StateBase, MetricBase</span>
 <span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.best_points <span class="im">import</span> NodeMetric</span>
@@ -549,8 +549,8 @@ window.Quarto = {
 <span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a>                n_min_count: <span class="bu">int</span> <span class="op">=</span> <span class="dv">5</span>,</span>
 <span id="cb3-22"><a href="#cb3-22" aria-hidden="true" tabindex="-1"></a>                <span class="op">**</span>kwargs):</span>
 <span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a>        <span class="co">"""</span></span>
-<span id="cb3-24"><a href="#cb3-24" aria-hidden="true" tabindex="-1"></a><span class="co">        `state_function`: StateBase — функция расчета состояния окружения.</span></span>
-<span id="cb3-25"><a href="#cb3-25" aria-hidden="true" tabindex="-1"></a><span class="co">        `metric_function`: MetricBase — функция расчета метрики.</span></span>
+<span id="cb3-24"><a href="#cb3-24" aria-hidden="true" tabindex="-1"></a><span class="co">        `state_function`: StateBase — функция расчёта состояния окружения.</span></span>
+<span id="cb3-25"><a href="#cb3-25" aria-hidden="true" tabindex="-1"></a><span class="co">        `metric_function`: MetricBase — функция расчёта метрики.</span></span>
 <span id="cb3-26"><a href="#cb3-26" aria-hidden="true" tabindex="-1"></a><span class="co">        `n_samples`: int — максимальное число узлов для оценки в каждом квадрате.</span></span>
 <span id="cb3-27"><a href="#cb3-27" aria-hidden="true" tabindex="-1"></a><span class="co">        `n_min_count`: int — минимальное число узлов для останова рекурсии.</span></span>
 <span id="cb3-28"><a href="#cb3-28" aria-hidden="true" tabindex="-1"></a><span class="co">        """</span></span>
@@ -649,7 +649,7 @@ window.Quarto = {
 <span id="cb3-121"><a href="#cb3-121" aria-hidden="true" tabindex="-1"></a>            <span class="bu">print</span>(<span class="ss">f'level </span><span class="sc">{</span>level<span class="sc">}</span><span class="ss"> - </span><span class="sc">{</span>best_node<span class="sc">}</span><span class="ss">, </span><span class="sc">{</span>best_metric<span class="sc">}</span><span class="ss">'</span>)</span>
 <span id="cb3-122"><a href="#cb3-122" aria-hidden="true" tabindex="-1"></a>            level <span class="op">+=</span> <span class="dv">1</span></span>
 <span id="cb3-123"><a href="#cb3-123" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-124"><a href="#cb3-124" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> best_node, best_metric, best_squares</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb3-124"><a href="#cb3-124" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> best_node, best_metric, best_squares</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="callout callout-style-default callout-important callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -661,12 +661,12 @@ window.Quarto = {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>В данном случае функционал алгоритма был расширен за счет добавления в перечень возвращаемых переменных списка квадратов в пределах которых обнаружен лучший узел.</p>
-<p>Это сделано для визуализации хода расчета и отладки. В готовых решениях изменение перечня возвращаемых аргументов строго воспрещено логикой и будет приводить к ошибке при использовании алгоритма в составе гибридных решений.</p>
+<p>В данном случае функционал алгоритма был расширен за счёт добавления в перечень возвращаемых переменных списка квадратов, в пределах которых обнаружен лучший узел.</p>
+<p>Это сделано для визуализации хода расчёта и отладки. В готовых решениях изменение перечня возвращаемых аргументов запрещено логикой и приведёт к ошибке при использовании алгоритма в составе гибридных решений.</p>
 </div>
 </div>
 <div id="cell-11" class="cell" data-execution_count="38">
-<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Инициализация алгоритма</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Инициализация алгоритма</span></span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>blp <span class="op">=</span> BestNodeSquareZoom(</span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    state_function  <span class="op">=</span> FirstArrivalUnitState(),</span>
 <span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>    metric_function <span class="op">=</span> ArrivalTime(),</span>
@@ -674,7 +674,7 @@ window.Quarto = {
 <span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>    n_min_count     <span class="op">=</span> <span class="dv">10</span>,</span>
 <span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>    )</span>
 <span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчет лучшего размещения</span></span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчёт лучшего размещения</span></span>
 <span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a>best_node, best_metric, best_squares <span class="op">=</span> blp(G)</span>
 <span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a></span>
@@ -694,7 +694,7 @@ window.Quarto = {
 <span id="cb4-26"><a href="#cb4-26" aria-hidden="true" tabindex="-1"></a>boxes.boundary.plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'red'</span>, linewidth<span class="op">=</span><span class="fl">0.5</span>)</span>
 <span id="cb4-27"><a href="#cb4-27" aria-hidden="true" tabindex="-1"></a>ox.graph_to_gdfs(G, edges<span class="op">=</span><span class="va">False</span>).loc[[best_node]].plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'g'</span>, marker<span class="op">=</span><span class="st">'x'</span>, </span>
 <span id="cb4-28"><a href="#cb4-28" aria-hidden="true" tabindex="-1"></a>                                                       markersize<span class="op">=</span><span class="dv">50</span>, zorder<span class="op">=</span><span class="dv">10</span>)</span>
-<span id="cb4-29"><a href="#cb4-29" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb4-29"><a href="#cb4-29" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>square 1 - 10731791184, 16.59093751929235
 square 2 - 10731791184, 16.59093751929235
@@ -753,10 +753,10 @@ square 6 - 390616687, 15.007016683613063
 </div>
 </div>
 </div>
-<p>Проверка расчета для метрики ИП-10.</p>
-<p>Дополнительно используем функцию <code>genesis.untils.timing</code> для вывода времени ваыполнения алгоритма.</p>
+<p>Проверка расчёта для метрики ИП-10.</p>
+<p>Дополнительно используем функцию <code>genesis.utils.timing</code> для вывода времени выполнения алгоритма.</p>
 <div id="cell-13" class="cell" data-execution_count="39">
-<div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Использование алгоритма Обезьяньего поиска</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Использование алгоритма Обезьяньего поиска</span></span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.metrics <span class="im">import</span> CoverIndex</span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.utils <span class="im">import</span> timing</span>
 <span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a></span>
@@ -767,7 +767,7 @@ square 6 - 390616687, 15.007016683613063
 <span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>    n_min_count     <span class="op">=</span> <span class="dv">5</span>,</span>
 <span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>    ))</span>
 <span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчет лучшего размещения</span></span>
+<span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчёт лучшего размещения</span></span>
 <span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a>best_node, best_metric, _ <span class="op">=</span> blp(env<span class="op">=</span>G)</span>
 <span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-15"><a href="#cb6-15" aria-hidden="true" tabindex="-1"></a><span class="co"># Печать результата</span></span>
@@ -776,7 +776,7 @@ square 6 - 390616687, 15.007016683613063
 <span id="cb6-18"><a href="#cb6-18" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-19"><a href="#cb6-19" aria-hidden="true" tabindex="-1"></a><span class="co"># Визуализация ГДС с оптимальной точкой размещения</span></span>
 <span id="cb6-20"><a href="#cb6-20" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> ox.plot_graph(G, node_size<span class="op">=</span><span class="dv">0</span>, edge_linewidth<span class="op">=</span><span class="fl">0.2</span>, show<span class="op">=</span><span class="va">False</span>, close<span class="op">=</span><span class="va">False</span>, bgcolor<span class="op">=</span><span class="st">'white'</span>)</span>
-<span id="cb6-21"><a href="#cb6-21" aria-hidden="true" tabindex="-1"></a>ox.graph_to_gdfs(G, edges<span class="op">=</span><span class="va">False</span>).loc[[best_node]].plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'red'</span>)<span class="op">;</span></span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb6-21"><a href="#cb6-21" aria-hidden="true" tabindex="-1"></a>ox.graph_to_gdfs(G, edges<span class="op">=</span><span class="va">False</span>).loc[[best_node]].plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">'red'</span>)<span class="op">;</span></span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>square 1 - 10560741809, 25.791531303342328
 square 2 - 10560741809, 25.791531303342328
@@ -830,7 +830,7 @@ square 6 - 9107440367, 33.01580309454325
 </div>
 </div>
 </div>
-<p>Аналогичным образом можно разрабатывать и иные решения наследующие базовые классы и в дальнейшем эффективно их применять.</p>
+<p>Аналогичным образом можно разрабатывать и иные решения, наследующие базовые классы, и в дальнейшем эффективно их применять.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -847,21 +847,21 @@ square 6 - 9107440367, 33.01580309454325
 </section>
 <section id="пример-реализации-пользовательской-метрики" class="level2" data-number="20.2">
 <h2 data-number="20.2" class="anchored" data-anchor-id="пример-реализации-пользовательской-метрики"><span class="header-section-number">20.2</span> Пример реализации пользовательской метрики</h2>
-<p>Пользователь имеет возможность реализации собственных функций расчета метрик.</p>
-<p>Ниже приведен пример реализации метрики оценивающей неравномерность нагрузки на ПСЧ.</p>
-<p>Для этого будем оценивать значение стандартного отклонения количества прикрываемых каждым подразделением.</p>
+<p>Пользователь имеет возможность реализовать собственные функции расчёта метрик.</p>
+<p>Ниже приведён пример реализации метрики, оценивающей неравномерность нагрузки на ПСЧ.</p>
+<p>Для этого будем оценивать значение стандартного отклонения количества прикрываемых каждым подразделением узлов.</p>
 <p>Стандартное отклонение рассчитывается по формуле:</p>
 <p><span class="math display">\[\sigma = \sqrt{\frac{\sum(x - \mu)^2}{N}}\]</span></p>
-<p>где: - <span class="math inline">\(\sigma\)</span> - стандартное отклонение - <span class="math inline">\(x\)</span> - значение в выборке - <span class="math inline">\(\mu\)</span> - среднее арифметическое выборки - <span class="math inline">\(N\)</span> - размер выборки</p>
+<p>где: - <span class="math inline">\(\sigma\)</span> — стандартное отклонение - <span class="math inline">\(x\)</span> — значение в выборке - <span class="math inline">\(\mu\)</span> — среднее арифметическое выборки - <span class="math inline">\(N\)</span> — размер выборки</p>
 <div id="cell-17" class="cell" data-execution_count="47">
-<div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> StdIndex(MetricBase):</span>
 <span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> <span class="fu">__init__</span>(<span class="va">self</span>, comp_func:<span class="bu">callable</span><span class="op">=</span><span class="bu">min</span>) <span class="op">-&gt;</span> <span class="va">None</span>:</span>
 <span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>        <span class="co">'''</span></span>
-<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a><span class="co">        Функция comp_func отвечает за сравнение значений полученных при помощи метрики.</span></span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a><span class="co">        Функция comp_func отвечает за сравнение значений, полученных при помощи метрики.</span></span>
 <span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a><span class="co">        '''</span></span>
 <span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a>        <span class="bu">super</span>().<span class="fu">__init__</span>(comp_func)</span>
@@ -870,12 +870,12 @@ square 6 - 9107440367, 33.01580309454325
 <span id="cb8-14"><a href="#cb8-14" aria-hidden="true" tabindex="-1"></a>        <span class="co">'''</span></span>
 <span id="cb8-15"><a href="#cb8-15" aria-hidden="true" tabindex="-1"></a><span class="co">        `state` (`состояние`): pd.Series</span></span>
 <span id="cb8-16"><a href="#cb8-16" aria-hidden="true" tabindex="-1"></a><span class="co">            В данном случае это будет серия идентификаторов ближайших подразделений.</span></span>
-<span id="cb8-17"><a href="#cb8-17" aria-hidden="true" tabindex="-1"></a><span class="co">            получаемая в результате работы функций расчета состояния.</span></span>
+<span id="cb8-17"><a href="#cb8-17" aria-hidden="true" tabindex="-1"></a><span class="co">            получаемая в результате работы функций расчёта состояния.</span></span>
 <span id="cb8-18"><a href="#cb8-18" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-19"><a href="#cb8-19" aria-hidden="true" tabindex="-1"></a><span class="co">                times, nearest = FirstArrivalUnitState()(env=G, area=area)</span></span>
 <span id="cb8-20"><a href="#cb8-20" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-21"><a href="#cb8-21" aria-hidden="true" tabindex="-1"></a><span class="co">        `area`: pd.Series</span></span>
-<span id="cb8-22"><a href="#cb8-22" aria-hidden="true" tabindex="-1"></a><span class="co">            Серия данных содержащих маску точек которые должны быть учтены при расчете метрики.</span></span>
+<span id="cb8-22"><a href="#cb8-22" aria-hidden="true" tabindex="-1"></a><span class="co">            Серия данных, содержащая маску точек, которые должны быть учтены при расчёте метрики.</span></span>
 <span id="cb8-23"><a href="#cb8-23" aria-hidden="true" tabindex="-1"></a><span class="co">        '''</span></span>
 <span id="cb8-24"><a href="#cb8-24" aria-hidden="true" tabindex="-1"></a>        </span>
 <span id="cb8-25"><a href="#cb8-25" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> <span class="kw">not</span> <span class="bu">isinstance</span>(state, (<span class="bu">list</span>, pd.Series)):</span>
@@ -884,7 +884,7 @@ square 6 - 9107440367, 33.01580309454325
 <span id="cb8-28"><a href="#cb8-28" aria-hidden="true" tabindex="-1"></a>                <span class="ss">f" Имеется </span><span class="sc">{</span><span class="bu">type</span>(state)<span class="sc">}</span><span class="ss">"</span></span>
 <span id="cb8-29"><a href="#cb8-29" aria-hidden="true" tabindex="-1"></a>                )</span>
 <span id="cb8-30"><a href="#cb8-30" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-31"><a href="#cb8-31" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Отбор узлов по area (списку узлов которые следует учесть в расчете)</span></span>
+<span id="cb8-31"><a href="#cb8-31" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Отбор узлов по area (списку узлов, которые следует учесть в расчёте)</span></span>
 <span id="cb8-32"><a href="#cb8-32" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> <span class="kw">not</span> area <span class="kw">is</span> <span class="va">None</span>:</span>
 <span id="cb8-33"><a href="#cb8-33" aria-hidden="true" tabindex="-1"></a>            <span class="cf">if</span> <span class="bu">isinstance</span>(state, pd.Series):</span>
 <span id="cb8-34"><a href="#cb8-34" aria-hidden="true" tabindex="-1"></a>                state_c <span class="op">=</span> state.loc[area]</span>
@@ -893,7 +893,7 @@ square 6 - 9107440367, 33.01580309454325
 <span id="cb8-37"><a href="#cb8-37" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>:</span>
 <span id="cb8-38"><a href="#cb8-38" aria-hidden="true" tabindex="-1"></a>            state_c <span class="op">=</span> state</span>
 <span id="cb8-39"><a href="#cb8-39" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-40"><a href="#cb8-40" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Расчет количества узлов прикрываемых каждым подразделением</span></span>
+<span id="cb8-40"><a href="#cb8-40" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Расчёт количества узлов, прикрываемых каждым подразделением</span></span>
 <span id="cb8-41"><a href="#cb8-41" aria-hidden="true" tabindex="-1"></a>        values <span class="op">=</span> state.value_counts()</span>
 <span id="cb8-42"><a href="#cb8-42" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> values.std()</span>
 <span id="cb8-43"><a href="#cb8-43" aria-hidden="true" tabindex="-1"></a></span>
@@ -911,7 +911,7 @@ square 6 - 9107440367, 33.01580309454325
 <span id="cb8-55"><a href="#cb8-55" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-56"><a href="#cb8-56" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Метрика неравномерности нагрузки на ПСЧ:"</span>, StdIndex()(nearest))</span>
 <span id="cb8-57"><a href="#cb8-57" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Количество прикрываемых ПСЧ узлов (нагрузка):'</span>)</span>
-<span id="cb8-58"><a href="#cb8-58" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(nearest.value_counts())</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb8-58"><a href="#cb8-58" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(nearest.value_counts())</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>Метрика неравномерности нагрузки на ПСЧ: 5333.579621917473
 Количество прикрываемых ПСЧ узлов (нагрузка):
@@ -923,9 +923,9 @@ nearest
 Name: count, dtype: int64</code></pre>
 </div>
 </div>
-<p>Чем меньше данный показатель, тем лучше - это значит, что нагрузка на подразделения распределена равномерно. Рассмотрим несколько вариантов расстановки.</p>
+<p>Чем меньше данный показатель, тем лучше, то есть тем равномернее нагрузка распределена между подразделениями. Рассмотрим несколько вариантов расстановки.</p>
 <div id="cell-19" class="cell" data-execution_count="49">
-<div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Вариант расстановки №1'</span>)</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Вариант расстановки №1'</span>)</span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>start_points <span class="op">=</span> {</span>
 <span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>    g_nodes[<span class="dv">1000</span>]: <span class="st">'псч 1'</span>,</span>
 <span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>    g_nodes[<span class="dv">2000</span>]: <span class="st">'псч 2'</span>,</span>
@@ -963,7 +963,7 @@ Name: count, dtype: int64</code></pre>
 <span id="cb10-36"><a href="#cb10-36" aria-hidden="true" tabindex="-1"></a>    g_nodes[<span class="dv">15000</span>]: <span class="st">'псч 4'</span>,</span>
 <span id="cb10-37"><a href="#cb10-37" aria-hidden="true" tabindex="-1"></a>}</span>
 <span id="cb10-38"><a href="#cb10-38" aria-hidden="true" tabindex="-1"></a>times, nearest <span class="op">=</span> FirstArrivalUnitState()(env<span class="op">=</span>G, points<span class="op">=</span>start_points)</span>
-<span id="cb10-39"><a href="#cb10-39" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Неравномерность нагрузки на ПСЧ:"</span>, StdIndex()(nearest))</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb10-39"><a href="#cb10-39" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Неравномерность нагрузки на ПСЧ:"</span>, StdIndex()(nearest))</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>Вариант расстановки №1
 Неравномерность нагрузки на ПСЧ: 5333.579621917473
@@ -975,14 +975,14 @@ Name: count, dtype: int64</code></pre>
 Неравномерность нагрузки на ПСЧ: 3621.3004455121736</code></pre>
 </div>
 </div>
-<p>Видно, что с точки зрения равномерности нагрузки наилучшим вариантом является <strong>Вариант №2</strong>.</p>
+<p>Видно, что с точки зрения равномерности нагрузки наилучшим вариантом является <strong>вариант №2</strong>.</p>
 </section>
 <section id="модификация-существующего-алгоритма-mclp" class="level2" data-number="20.3">
 <h2 data-number="20.3" class="anchored" data-anchor-id="модификация-существующего-алгоритма-mclp"><span class="header-section-number">20.3</span> Модификация существующего алгоритма MCLP</h2>
-<p>Однако, логика алгоритмов Генезис подразумевает передачи в функции метрик только серии времен <code>times</code>. Серия идентификаторов ближайших подразделений <code>nearest</code> не реализована, поэтому для ее корректного использования необходимо также внести изменения и в алгоритм расчета.</p>
-<p>Сделаем это на примере Генетического алгоритма. Для модификации достаточно изменить функцию расчета приспособленности <code>_fit_function</code>.</p>
+<p>Однако логика алгоритмов Генезис подразумевает передачу в функции метрик только серии времён <code>times</code>. Серия идентификаторов ближайших подразделений <code>nearest</code> не реализована, поэтому для её корректного использования необходимо также внести изменения и в алгоритм расчёта.</p>
+<p>Сделаем это на примере генетического алгоритма. Для модификации достаточно изменить функцию расчёта приспособленности <code>_fit_function</code>.</p>
 <div id="cell-23" class="cell">
-<div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.core <span class="im">import</span> MCLPBase, PointSelectorBase</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.core <span class="im">import</span> MCLPBase, PointSelectorBase</span>
 <span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.tools <span class="im">import</span> list_dict_concat</span>
 <span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a></span>
@@ -1029,12 +1029,12 @@ Name: count, dtype: int64</code></pre>
 <span id="cb12-45"><a href="#cb12-45" aria-hidden="true" tabindex="-1"></a>        <span class="bu">super</span>().<span class="fu">__init__</span>(state_function, metric_function, <span class="op">**</span>kwargs)</span>
 <span id="cb12-46"><a href="#cb12-46" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb12-47"><a href="#cb12-47" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-48"><a href="#cb12-48" aria-hidden="true" tabindex="-1"></a><span class="co"># Достаточно внести изменения в функцию расчета приспособленности</span></span>
+<span id="cb12-48"><a href="#cb12-48" aria-hidden="true" tabindex="-1"></a><span class="co"># Достаточно внести изменения в функцию расчёта приспособленности</span></span>
 <span id="cb12-49"><a href="#cb12-49" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> _fit_function(<span class="va">self</span>, env, nodes, area<span class="op">=</span><span class="va">None</span>, <span class="op">**</span>kwargs):</span>
 <span id="cb12-50"><a href="#cb12-50" aria-hidden="true" tabindex="-1"></a>        <span class="co">'''</span></span>
-<span id="cb12-51"><a href="#cb12-51" aria-hidden="true" tabindex="-1"></a><span class="co">        Расчет функции приспособленности</span></span>
+<span id="cb12-51"><a href="#cb12-51" aria-hidden="true" tabindex="-1"></a><span class="co">        Расчёт функции приспособленности</span></span>
 <span id="cb12-52"><a href="#cb12-52" aria-hidden="true" tabindex="-1"></a><span class="co">        '''</span></span>
-<span id="cb12-53"><a href="#cb12-53" aria-hidden="true" tabindex="-1"></a>        <span class="co"># 2.1. Расчет состояния</span></span>
+<span id="cb12-53"><a href="#cb12-53" aria-hidden="true" tabindex="-1"></a>        <span class="co"># 2.1. Расчёт состояния</span></span>
 <span id="cb12-54"><a href="#cb12-54" aria-hidden="true" tabindex="-1"></a>        times, nearest <span class="op">=</span> <span class="va">self</span>.state_function(env<span class="op">=</span>env, points<span class="op">=</span>nodes, area<span class="op">=</span>area, <span class="op">**</span>kwargs)</span>
 <span id="cb12-55"><a href="#cb12-55" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb12-56"><a href="#cb12-56" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> <span class="kw">not</span> area <span class="kw">is</span> <span class="va">None</span>:</span>
@@ -1044,8 +1044,8 @@ Name: count, dtype: int64</code></pre>
 <span id="cb12-60"><a href="#cb12-60" aria-hidden="true" tabindex="-1"></a>                <span class="bu">print</span>(<span class="st">'Расстановка не обеспечивает требуемую степень прикрытия территории area'</span>)</span>
 <span id="cb12-61"><a href="#cb12-61" aria-hidden="true" tabindex="-1"></a>                <span class="cf">return</span> <span class="va">self</span>.bad_val_in_area</span>
 <span id="cb12-62"><a href="#cb12-62" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-63"><a href="#cb12-63" aria-hidden="true" tabindex="-1"></a>        <span class="co"># 2.2. Расчет стартовой метрики состояния и определение стартового размещения</span></span>
-<span id="cb12-64"><a href="#cb12-64" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчет метрики неравномерности нагрузки на ПСЧ</span></span>
+<span id="cb12-63"><a href="#cb12-63" aria-hidden="true" tabindex="-1"></a>        <span class="co"># 2.2. Расчёт стартовой метрики состояния и определение стартового размещения</span></span>
+<span id="cb12-64"><a href="#cb12-64" aria-hidden="true" tabindex="-1"></a><span class="co"># Расчёт метрики неравномерности нагрузки на ПСЧ</span></span>
 <span id="cb12-65"><a href="#cb12-65" aria-hidden="true" tabindex="-1"></a><span class="co"># Здесь заменяем `times` на `nearest` </span></span>
 <span id="cb12-66"><a href="#cb12-66" aria-hidden="true" tabindex="-1"></a>        best_metric <span class="op">=</span> <span class="va">self</span>.metric_function(nearest, <span class="op">**</span>kwargs)</span>
 <span id="cb12-67"><a href="#cb12-67" aria-hidden="true" tabindex="-1"></a></span>
@@ -1175,22 +1175,22 @@ Name: count, dtype: int64</code></pre>
 <span id="cb12-191"><a href="#cb12-191" aria-hidden="true" tabindex="-1"></a>                weights <span class="op">=</span> bot_fit</span>
 <span id="cb12-192"><a href="#cb12-192" aria-hidden="true" tabindex="-1"></a>                cur_metric <span class="op">=</span> <span class="bu">max</span>(bot_fit)</span>
 <span id="cb12-193"><a href="#cb12-193" aria-hidden="true" tabindex="-1"></a>            </span>
-<span id="cb12-194"><a href="#cb12-194" aria-hidden="true" tabindex="-1"></a>            <span class="co"># 2.5 Нормализация весов (для более выраженной точности расчета)</span></span>
+<span id="cb12-194"><a href="#cb12-194" aria-hidden="true" tabindex="-1"></a>            <span class="co"># 2.5 Нормализация весов (для более выраженной точности расчёта)</span></span>
 <span id="cb12-195"><a href="#cb12-195" aria-hidden="true" tabindex="-1"></a>            weights <span class="op">=</span> (weights <span class="op">-</span> np.<span class="bu">min</span>(weights)) <span class="op">/</span> (np.<span class="bu">max</span>(weights) <span class="op">-</span> np.<span class="bu">min</span>(weights))</span>
 <span id="cb12-196"><a href="#cb12-196" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-197"><a href="#cb12-197" aria-hidden="true" tabindex="-1"></a>            <span class="co"># 2.6 Определяем лучше ли лучшее на эпохе решение чем имеющееся</span></span>
+<span id="cb12-197"><a href="#cb12-197" aria-hidden="true" tabindex="-1"></a>            <span class="co"># 2.6 Определяем, лучше ли лучшее на эпохе решение, чем имеющееся</span></span>
 <span id="cb12-198"><a href="#cb12-198" aria-hidden="true" tabindex="-1"></a>            <span class="cf">if</span> <span class="va">self</span>.metric_function.compare(best_metric, cur_metric) <span class="op">==</span> cur_metric:</span>
 <span id="cb12-199"><a href="#cb12-199" aria-hidden="true" tabindex="-1"></a>                best_bot <span class="op">=</span> population[bot_fit.index(cur_metric)]</span>
 <span id="cb12-200"><a href="#cb12-200" aria-hidden="true" tabindex="-1"></a>                best_metric  <span class="op">=</span> cur_metric</span>
 <span id="cb12-201"><a href="#cb12-201" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-202"><a href="#cb12-202" aria-hidden="true" tabindex="-1"></a>            <span class="co"># 2.7 Выполнение функции окончания расчета на эпохе</span></span>
+<span id="cb12-202"><a href="#cb12-202" aria-hidden="true" tabindex="-1"></a>            <span class="co"># 2.7 Выполнение функции окончания расчёта на эпохе</span></span>
 <span id="cb12-203"><a href="#cb12-203" aria-hidden="true" tabindex="-1"></a>            <span class="cf">if</span> <span class="va">self</span>.epoch_end_function:</span>
 <span id="cb12-204"><a href="#cb12-204" aria-hidden="true" tabindex="-1"></a>                <span class="va">self</span>.epoch_end_function(epoch<span class="op">=</span>epoch,</span>
 <span id="cb12-205"><a href="#cb12-205" aria-hidden="true" tabindex="-1"></a>                                        best_metric<span class="op">=</span>best_metric,</span>
 <span id="cb12-206"><a href="#cb12-206" aria-hidden="true" tabindex="-1"></a>                                        cur_metric<span class="op">=</span>cur_metric,</span>
 <span id="cb12-207"><a href="#cb12-207" aria-hidden="true" tabindex="-1"></a>                                        best_bot<span class="op">=</span>best_bot)</span>
 <span id="cb12-208"><a href="#cb12-208" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-209"><a href="#cb12-209" aria-hidden="true" tabindex="-1"></a>            <span class="co"># 2.8 Если достигнута цель расчета, выходим из цикла</span></span>
+<span id="cb12-209"><a href="#cb12-209" aria-hidden="true" tabindex="-1"></a>            <span class="co"># 2.8 Если достигнута цель расчёта, выходим из цикла</span></span>
 <span id="cb12-210"><a href="#cb12-210" aria-hidden="true" tabindex="-1"></a>            <span class="cf">if</span> <span class="va">self</span>.stop_case_function:</span>
 <span id="cb12-211"><a href="#cb12-211" aria-hidden="true" tabindex="-1"></a>                <span class="cf">if</span> <span class="va">self</span>.stop_case_function(value<span class="op">=</span>best_metric,</span>
 <span id="cb12-212"><a href="#cb12-212" aria-hidden="true" tabindex="-1"></a>                            iteration<span class="op">=</span>epoch,</span>
@@ -1199,11 +1199,11 @@ Name: count, dtype: int64</code></pre>
 <span id="cb12-215"><a href="#cb12-215" aria-hidden="true" tabindex="-1"></a>                            static_nodes<span class="op">=</span>static_nodes):</span>
 <span id="cb12-216"><a href="#cb12-216" aria-hidden="true" tabindex="-1"></a>                    <span class="cf">break</span></span>
 <span id="cb12-217"><a href="#cb12-217" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-218"><a href="#cb12-218" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> best_bot, best_metric</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb12-218"><a href="#cb12-218" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> best_bot, best_metric</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p>Проверим работоспособность функции</p>
+<p>Проверим работоспособность функции.</p>
 <div id="cell-25" class="cell" data-execution_count="83">
-<div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.point_selectors <span class="im">import</span> RandomNodesSelector</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> genesis.point_selectors <span class="im">import</span> RandomNodesSelector</span>
 <span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>state <span class="op">=</span> FirstArrivalUnitState()</span>
 <span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>selector <span class="op">=</span> RandomNodesSelector()</span>
@@ -1266,7 +1266,7 @@ Name: count, dtype: int64</code></pre>
 <span id="cb13-61"><a href="#cb13-61" aria-hidden="true" tabindex="-1"></a>g_nodes1.plot(ax<span class="op">=</span>ax2, column<span class="op">=</span><span class="st">'nearest'</span>, markersize<span class="op">=</span><span class="dv">1</span>) </span>
 <span id="cb13-62"><a href="#cb13-62" aria-hidden="true" tabindex="-1"></a>g_nodes1.loc[best_nodes.keys()].plot(ax<span class="op">=</span>ax2, facecolors<span class="op">=</span><span class="st">'r'</span>, edgecolors<span class="op">=</span><span class="st">'k'</span>, markersize<span class="op">=</span><span class="dv">50</span>)</span>
 <span id="cb13-63"><a href="#cb13-63" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-64"><a href="#cb13-64" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb13-64"><a href="#cb13-64" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>Эпоха: 0, Лучшее значение метрики: 1837.1226369878887
 Эпоха: 1, Лучшее значение метрики: 1837.1226369878887
@@ -1352,13 +1352,14 @@ Name: count, dtype: int64</code></pre>
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy
@@ -1702,8 +1703,8 @@ Name: count, dtype: int64</code></pre>
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../pages/465_tools.html" class="pagination-link" aria-label="Инструменты обработки используемые в расчетах">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки используемые в расчетах</span></span>
+      <a href="../pages/465_tools.html" class="pagination-link" aria-label="Инструменты обработки, используемые в расчётах">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Инструменты обработки, используемые в расчётах</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
